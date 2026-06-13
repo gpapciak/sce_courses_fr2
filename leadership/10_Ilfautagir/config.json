@@ -1,0 +1,594 @@
+{
+	"config": {
+		"background": "fit_content_assets/UN_Woman_Background_wvnnci.jpg",
+		"colors": {
+			"background": "#FFFFFF",
+			"experimental": false,
+			"text": "#19486A"
+		},
+		"enableCustomCSS": true,
+		"customCSS": "@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\n/* EDIT THE “MAIN COLORS” BELOW TO APPLY YOUR ORGANISATION’S COLORS */\n/* Add your primary, secondary and tertiary colours by typing colour names such as \"white\" etc. or by replacing the hex color codes below. */\n:root {\n  --primary-palette-colour: #FFFFFF;\n  --secondary-palette-colour: #FFFFFF;\n  --primary-font-colour: #19486A;\n  --secondary-font-colour: #19486A;\n}\n\n/* No need to touch the code below*/\n#slides-view, #slides-view-inner, #lesson-menu {\n  color: var(--secondary-font-colour) !important;\n  background-color: var(--secondary-palette-colour) !important;\n}\n/*/ Buttons /*/\n.btn.btn-muted,\n.btn.btn-solid,\n.btn.btn-primary {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n.btn.btn-muted.__active,\n.btn.btn-muted:hover,\n.btn.btn-solid.__active,\n.btn.btn-solid:hover,\n.btn.btn-primary__active,\n.btn.btn-primary:hover {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n  filter: brightness(90%);\n}\n/* exclude game memory */\n.slide-game-memory .game-tiles .btn.btn-solid {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/ Header & Slides /*/\n/*/ Corner Box /*/\n#lesson-header-nav {\n  background: #00000040;\n  color: #fff;\n}\n/*/ Menu Button /*/\n#lesson-header-nav-menu-btn {\n  border-left: 1px solid var(--secondary-palette-colour);\n}\n/*/ Line at the Top/*/\n#lesson-header-title-content {\n  border-bottom: 1px solid var(--secondary-font-colour);\n  color: var(--secondary-font-colour);\n}\n/*/ Progress Bar /*/\n#indicator {\n  background-color: #00000040;\n  color: var(--primary-palette-colour);\n}\n/*/ Line at the bottom/*/\n#slides {\n  border-bottom: 1px solid var(--secondary-font-colour);\n}\n/*/ Image Background Color When You Zoom in/*/\n.pswp__item {\n  background: var(--primary-palette-colour);\n}\n\n/*/----- Multiple Choice Slides ------/*/\n/*/Multiple Choice Slides Selected Button/*/\n.selectable.active .btn {\n  background-color: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Incorrect/*/\n.slide-multiple-choice-game.state-complete .selectable.incorrect .btn {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Correct/*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/-----------------------------------/*/\n\n/*/Chat Bubble on selected/*/\n.slide-chat.show-msg-true .message--answer.active {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/Chat Bubble, the Pointy Part/*/\n.slide-chat.show-msg-true .message--answer.active:after {\n  border-color: var(--primary-palette-colour) transparent transparent;\n}\n/*/Expandable List/*/\n.slide-expandable-list .item.active .item-button,\n.slide-expandable-list .item.active .item-button:after {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n\n@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\nh1 {\nfont-family: 'Mulish', sans-serif;\n}\n\n\n/*Line at top of the screen*/\n#lesson-header-title-content {\n  border-bottom: 3px solid  transparent;\n  color: #fff;\n}\n\n#lesson-header-nav-menu-btn {\nborder-left: 1px solid #C5192D;\n}\n\n/*Header block colour*/\n#lesson-header  {\n   background: #C5192D;\n   box-shadow: 0px 12px 10px -10px rgba(0,0,0,0.4);\n}\n\n/*Progress Bar*/\n#indicator {\n  background: #19486A;\n  color: #DDA63A;\n}\n  \n/*Top right rectangle*/\n#lesson-header-nav {\n color: #C5192D; \nbackground: #fff;\n  -webkit-clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\n  clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\nfont-size: 85%;\n  height: 120%;\n  width: auto;\n  font-weight: bold;\n  margin-right: 10px;\n   padding: 10px;\n  padding-left: 0px;\n  margin-top: -5px;\n  margin-left: 10px;\nmargin-bottom: -5px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted {\n color: #fff; \n background: #C5192D;\n border-radius: 0px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted:hover {\n color: #19486A; \n background: #DDA63A;\n border-radius: 0px;\n  opacity: 1;\n}\n\n/*Multiple Choice Front Block*/\n/*Also Controls Exit Lesson Button*/\n/*Also Controls Title Slide Button*/\n.btn.btn-solid {\n  background: #0A97D9;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n.btn.btn-solid:hover {\n  background: #19486A;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n/*Multiple Choice Selected Answer*/\n.selectable.active .btn {\n  background: #628086; \n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Multiple Choice Reveal Correct Answer*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background-color: #0A97D9;\n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Image Slider*/\n.slide-image-slider .style-default .caption-content {\n  background: #C5192D;\n\n  color: #fff;\n\n}\n\n.slide-image-slider .style-dark .caption-content {\n  background-color: #19486A; \n  color: #fff;\n  border-radius: 0px;\n \n}\n\n.slide-image-slider .style-light .caption-content {\n  background-color: #DDA63A; \n  color: #fff;\n  border-radius: 0px;\n  \n}\n\n.slide-scratch-to-reveal.state-touched .btn-replay {\n    background: ;\n}\n\n.btn.btn-solid .btn-block {\n  color: #86BC25; \n  background: #ffffff00;\n  border: 5px solid #86BC25;\n  border-radius: 8px;\n}\n\n.slide-expandable-list .item-button:after {\ncolor: #fff;\n}\n\n.slide-expandable-list .item.active .item-button:after {\nbackground: none;\n  color: #fff;\n}\n\n/*Expandable List (Accordion)*/\n.slide-expandable-list .btn.btn-solid {\n   background-color: #DDA63A;\n  \n   color: #fff;\n   border-radius: 0px;\n  margin-bottom: 3px;\n}\n\n/*Expandable List (Accordion)*/\n .slide-expandable-list .item.active .item-button {\n   background: #C5192D;\n  \n   color: #fff;\n   border-radius: 0px;\n}\n\n/* Backside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title, .slide-reveal .btn-reveal-desc {\n  background:#003B5D;\n  \n  color: #fff;\n  border-radius: 0px;\n}\n\n/* Frontside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title {\n  background: #C5192D;\n  color: #fff;\n  border-radius: 0px;\n}\n\n/*Connect Template*/\n.slide-connect .connect-box {\n  font-weight: bold;\n  background:  #fff;\n  border: 3px solid #003B5D;\n  border-radius: 5px;\n  color: #003B5D;\n}\n\n.slide-connect .connect-box.complete {\n  background: #C5192D;\n  border: 3px solid #fff;\n  color: #fff;\n}\n  \n/*Image Gallery Dots (not visited)*/\n.slide-image-gallery .pagination .dot {\n background:#003B5D;\n  border-radius: 2px;\n  color:  #fff;\n}\n\n/*Image Gallery Dots (visited)*/\n.slide-image-gallery .pagination .dot.active {\n  background: #fff;\n  border-radius: 10px;\n  color:  #C5192D;\n    animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*(background is the fill in, color is the outline, opposite for non-active)*/ \n\n\n.slide-image-waypoints .next-wp {\n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n.slide-image-waypoints .prev-wp  { \n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n/*Chat Multiple Choice*/\n/*Left Screen*/\n.slide-chat .chat-msg.pull-left {\n  background:#003B5D;\n  color: #fff;\n}\n\n/*Right Screen*/\n.slide-chat .message--answer {\n  background: #C5192D;\n  color: #fff;\n  border: 2px solid #fff;\n}\n\n.slide-chat.show-msg-true .message--answer.active {\nbackground: #fff;\n  border: 2px solid #C5192D;\ncolor: #C5192D;\n}\n\n/*Incorrect Answer*/ \n.slide-chat.state-complete .chat-msg.incorrect {\n   background: #2b2b2b;\n  color: #fff;\n}\n\n/*Correct Answer*/ \n.slide-chat.state-complete .chat-msg.correct {\n  background: #C5192D;\n  color: #fff;\n  border: 3px solid #fff;\n}\n.slide-chat .message--question:after {\nborder-color: rgba(0, 59, 93,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat .message--answer:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n.slide-chat.state-complete .chat-msg.correct:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-game-true-or-false .game-statement {\n  \tbackground: #C5192D;\n  \n    border-radius: 0px;\n  \tcolor: #fff;\n}\n\n/*External URL*/\n.slide-url .exit-btn {\n  background: #433a6f;\n  color: #fff;\n}\n\n/*Comparison*/\n   /*Bar*/ .slider .slider-knob {\n     background: #C5192D;\n}\n\n/*Knob (top)*/ .slider .slider-knob::before {\n   Background: #fff;\n   Border: 1px solid #C5192D;\nanimation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*Knob (bottom)*/ .slider .slider-knob::after {\n   Background: #fff;\n   Border: 1px solid #C5192D;\n  animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n.quote.quote-dk .quote-bg {\nbackground: #003B5D;\n  opacity: 1;\n}\n\n\n.slide-ratio .ratio-bar-container {\nbackground: #C5192D;\n  color: #C5192D;\n}\n\n/*Memory Game*/\n.slide-game-memory .game-tiles .btn.btn-solid {\nbackground: #C5192D;\nborder: 2px solid #fff;\nborder-radius: 0px;\n  color: #fff;\n}\n\n.slide-game-memory .tile.active .tile-back {\nbackground: #fff;\nborder: 2px solid #C5192D;\nborder-radius: 0px;\ncolor: #003b5d;\n}\n/*LIKERT SURVEY TEMPLATE*/\n/*Numbers under bar*/\n.slide-slider-survey .slider-label {\ncolor: #00313c;\nfont-weight: bold;\n}\n\n.slide-slider-survey .slider-bar{\nbackground: #00313c;\n}\n\n/*Instruction over the bar*/\n.slider-knob-value.text-md.text-nowrap {\nbackground: #C5192D;\n  color: #fff;\nfont-size: 18px;\n}\n\n\n/*Circle*/\n.slide-slider-survey .slider-knob-input {\nbackground: #fff;\n  border: 2px solid #C5192D;\n}\n\n/*Left legend*/\n.slider-label-min.pull-left {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n/*Right legend*/\n.slider-label-max.pull-right {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n.slide-slider-survey .slider-notch::before {\nbackground: #00313c;\n}\n\n.slide-slider-survey .slider-notch::after {\nbackground: #00313c;\n}\n\n\n.slide-speech-bubble .quote.pull-left.quote-dk:after {\n    content: \"\";\n    position: absolute;\n    top: 100%;\n    border-style: solid;\n    border-color: rgba(25,72,106,1) transparent transparent;\n    right: auto;\n    left: 22%;\n    border-width: 20px 20px 20px 0;\n}\n\n@keyframes pulse {\n0% {\ntransform: scale(0.95);\n}\n\n90% {\ntransform: scale(1);\nbox-shadow: 0 0 0 4px #DDA63A;\n}\n\n100% {\ntransform: scale(0.95);\n}\n}\n  \n.slide-video .slide-footer .slide-footer-prompt-content {\ncolor: #fff;\n}",
+		"direction": "ltr",
+		"disableInteractionSummary": true,
+		"disableLessonScore": false,
+		"hasAnswerFeedback": true,
+		"hasScormExitButton": false,
+		"preventLogoutOnExit": false,
+		"indicator": true,
+		"logo": "fit_content_assets/SCE_logowhite_auvz0l.png",
+		"minimumScore": 0,
+		"pageNumbers": true,
+		"pagination": false,
+		"soundDisabled": false,
+		"language": "fr"
+	},
+	"slides": [
+		{
+			"id": "a0f71a0f-c412-4424-bc88-c7fa87af7135",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 0,
+			"displayIndex": 1,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "a0f71a0f-c412-4424-bc88-c7fa87af7135"
+			},
+			"data": {
+				"prompt": "Faites glisser votre doigt vers le haut pour voir plus",
+				"items": [
+					{
+						"content": "fit_content_assets/Leadership_M3_L1C_jati1c.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "",
+						"caption": "# **Il faut agir !**",
+						"imagePosition": "Cover",
+						"captionStyle": "Default"
+					}
+				],
+				"arrows": true,
+				"doneText": "Continuer",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "37bfedc1-9b88-456c-bc60-7e8962ac564b",
+			"type": "image-map",
+			"subtype": "multiple-regions",
+			"name": 1,
+			"displayIndex": 2,
+			"templateName": "Image map",
+			"templateDescription": "Map out details through a series of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "37bfedc1-9b88-456c-bc60-7e8962ac564b"
+			},
+			"data": {
+				"doneText": "Continuer",
+				"zoom": true,
+				"stickyCaptions": true,
+				"url": "fit_content_assets/LE_Mod3_ART01_k4xbjt.jpg",
+				"prompt": "<p class=\",text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase\">Cliquez sur chaque zone de l’image pour en savoir plus</p>",
+				"appearance": {
+					"waypointColor": "White"
+				},
+				"lightbox": {
+					"background": "#DDA63A",
+					"textColor": "Black"
+				},
+				"waypoints": [
+					{
+						"image": "fit_content_assets/LE_Mod3_ART01VSa_gfgt13.jpg",
+						"caption": "<h2>Comme nous l'avons vu dans les sessions en direct et dans les cours précédents sur le développement personnelle et le genre, les femmes sont puissantes, capables et peuvent transformer non seulement leur vie mais aussi celle des autres.</h2>",
+						"narration": "",
+						"region": {
+							"yMax": 1,
+							"xMax": 0.268791318359375,
+							"yMin": 0,
+							"xMin": 0.013694574042426225
+						}
+					},
+					{
+						"image": "fit_content_assets/LE_Mod3_ART01VSb_bfnfii.jpg",
+						"caption": "<h2>Une femme peut faire des choses extraordinaires toute seule, mais lorsqu'elle s'associe à d'autres, rien ne l'arrête.</h2><h2>Les groupes de femmes, quelle que soit la forme qu'ils prennent, qu'ils soient petits, autonomes, créés spontanément et occasionnellement, ou qu'ils deviennent de grandes organisations de femmes menant des activités à grande échelle, ont un impact positif profond sur notre monde.</h2>",
+						"narration": "",
+						"region": {
+							"yMax": 0.9981742069639009,
+							"xMax": 0.5456766742621528,
+							"yMin": 0,
+							"xMin": 0.2820073952907986
+						}
+					},
+					{
+						"image": "fit_content_assets/LE_Mod3_ART01VSc_hw0f4u.jpg",
+						"caption": "<h2>Comme son nom l'indique, l'organisation féministe est fondée sur des principes et idéaux féministes tels que l'égalité, l'inclusion, la valeur de soi, l'empathie et l'intersectionnalité, entre autres.</h2><h2>L'organisation féministe est le moyen le plus efficace d'habiliter collectivement les femmes à générer des changements transformateurs, quel que soit leur contexte.</h2>",
+						"narration": "",
+						"region": {
+							"yMax": 1,
+							"xMax": 0.7721770979817711,
+							"yMin": 0,
+							"xMin": 0.5521801643880208
+						}
+					},
+					{
+						"image": "fit_content_assets/LE_Mod3_ART01VSd_fdwunp.jpg",
+						"caption": "<h2>Les organisations de femmes les plus puissantes et les plus inspirantes sont souvent celles qui comptent les membres les plus diversifiés. </h2><h2>Elles promeuvent la diversité et l’inclusion, en particulier en accueillant et en travaillant avec et pour les femmes les plus marginalisées de la société.</h2>",
+						"narration": "",
+						"region": {
+							"yMax": 1,
+							"xMax": 1,
+							"yMin": 0,
+							"xMin": 0.7737362495930991
+						}
+					},
+					{
+						"image": "fit_content_assets/LE_Mod3_ART01_zdisdb.jpg",
+						"caption": "<h3>L'organisation féministe revêt plusieurs formes dans différents contextes. Il peut s’agir d’un petit club de lecture composé de trois membres qui se réunissent chaque mois pour discuter des livres qu’elles ont lus et des enseignements qu’elles peuvent en tirer. </h2><h3>L’organisation féministe peut également inclure un groupe d’adolescentes se réunissant pour soutenir une de leurs amies qui traverse des moments difficiles. </h2><h3>Il peut également s’agir d’une association de mères qui unissent leurs forces pour apporter des changements dans l’école de leurs enfants.</h2>",
+						"narration": "",
+						"region": {
+							"yMax": 1,
+							"xMax": 1,
+							"yMin": 0.626391917261584,
+							"xMin": 0.0046614990234375
+						}
+					}
+				],
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "7af06c68-df4d-4c16-8b17-9e6bb7fff3eb",
+			"type": "scrolling-media",
+			"subtype": "scrolling-media",
+			"name": 2,
+			"displayIndex": 3,
+			"templateName": "Scrolling mix",
+			"templateDescription": "Display long form content of any type",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "7af06c68-df4d-4c16-8b17-9e6bb7fff3eb"
+			},
+			"data": {
+				"content": [
+					{
+						"content": "<h2>Vous pouvez écouter les versions audio de ce que vous venez de lire ici (facultatif) :</h2>",
+						"contentType": "text"
+					},
+					{
+						"content": "fit_content_assets/LE_Mod3_AUD01_Charlotte_Garcia_zvcul9.mp3",
+						"contentType": "audio"
+					},
+					{
+						"content": "fit_content_assets/LE_Mod3_AUD02_Charlotte_Garcia_g0bcdn.mp3",
+						"contentType": "audio"
+					},
+					{
+						"content": "fit_content_assets/LE_Mod3_AUD03_Charlotte_Garcia_jsttvw.mp3",
+						"contentType": "audio"
+					},
+					{
+						"content": "fit_content_assets/LE_Mod3_AUD04_Charlotte_Garcia_icp8zy.mp3",
+						"contentType": "audio"
+					},
+					{
+						"content": "fit_content_assets/LE_Mod3_AUD05_Charlotte_Garcia_cadbq9.mp3",
+						"contentType": "audio"
+					}
+				],
+				"prompt": "Faites défiler pour voir plus",
+				"doneText": "Continuer",
+				"preventFocus": false,
+				"title": "",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "2719a07d-e03d-49b0-95db-0c84a6c8a684",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 3,
+			"displayIndex": 4,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "2719a07d-e03d-49b0-95db-0c84a6c8a684"
+			},
+			"data": {
+				"prompt": "Faites glisser votre doigt vers le haut pour voir plus",
+				"items": [
+					{
+						"content": "",
+						"contentType": "image",
+						"position": "Middle",
+						"color": "#ffffff",
+						"caption": "<h2>Appliquons maintenant certaines de ces idées à un autre exemple.</h2>",
+						"imagePosition": "Middle",
+						"captionStyle": "Dark"
+					}
+				],
+				"arrows": true,
+				"doneText": "Continuer",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "bcc2451b-82bf-4cae-a7d6-d1947d046ee0",
+			"type": "image-gallery",
+			"subtype": "image-gallery",
+			"name": 4,
+			"displayIndex": 5,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "bcc2451b-82bf-4cae-a7d6-d1947d046ee0"
+			},
+			"data": {
+				"prompt": "Faites glisser pour continuer",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": "fit_content_assets/LE_NEW_Mod3_laila-lucy_1_1_bbdzuf.jpg",
+						"caption": "## Laila et Lucy sont des femmes d’une quarantaine d’années qui ont remarqué qu’à l’approche de l’hiver, l’une des rues principales du quartier où elles habitent devient sombre très tôt."
+					},
+					{
+						"image": "",
+						"caption": "## Il semble que les lampes solaires qui fournissaient l’éclairage le soir fonctionnent mal. Elles savent que l’obscurité crée un environnement très dangereux, en particulier pour les femmes et les filles qui rentrent chez elles après l’école ou le travail."
+					},
+					{
+						"image": "fit_content_assets/LE_Mod3_ART02_kw1fd4.jpg",
+						"caption": "## Laila et Lucy ont décidé de lancer une marche pour sensibiliser leurs voisins et recueillir leur soutien pour se rendre auprès de leurs autorités et demander que les lampes solaires soient réparées ou remplacées."
+					},
+					{
+						"image": "fit_content_assets/LE_Mod3_ART03_icvhnp.jpg",
+						"caption": "<h2>Elles ont créé des affiches et se promènent dans le quartier en scandant « Réparez les lampes, protégez-nous ! »</h2>"
+					}
+				],
+				"doneText": "Continuer",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "619cc17c-9b88-4a7d-8054-6a8c76f9dc15",
+			"type": "chat",
+			"subtype": "one-of-three",
+			"name": 5,
+			"displayIndex": 6,
+			"templateName": "Chat",
+			"templateDescription": "",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"content": "## Selon vous, qu'est-ce qui les a motivées à se réunir ?",
+							"questionId": "77ee332e-4d27-4fab-939f-d7d7750d498b",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "Elles s’ennuient et cherchent quelque chose à faire pour passer leur temps.",
+								"correct": false,
+								"answerId": "a5cc84e6-31bb-4865-95ef-61b65f008e5a",
+								"type": "text"
+							},
+							{
+								"content": "Elles veulent organiser une fête de quartier dans la rue sombre.",
+								"correct": false,
+								"answerId": "c074799f-3dc8-4393-a37a-fec961581c6c",
+								"type": "text"
+							},
+							{
+								"content": "Elles veulent assurer la sécurité de tout le monde, en particulier des femmes et des filles qui rentrent chez elles.",
+								"correct": true,
+								"answerId": "c1eb358a-16a2-41e1-b64f-a18bb0c14be1",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "619cc17c-9b88-4a7d-8054-6a8c76f9dc15"
+			},
+			"data": {
+				"message": {
+					"responder": "Quelle est votre réponse ?",
+					"sender": "",
+					"content": "## Selon vous, qu'est-ce qui les a motivées à se réunir ?"
+				},
+				"answers": {
+					"correct": "Elles veulent assurer la sécurité de tout le monde, en particulier des femmes et des filles qui rentrent chez elles.",
+					"incorrect": [
+						"Elles s’ennuient et cherchent quelque chose à faire pour passer leur temps.",
+						"Elles veulent organiser une fête de quartier dans la rue sombre."
+					]
+				},
+				"doneText": "Continuer",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Pas tout à fait...",
+					"correct": "C’est correct !",
+					"text": "Elles s'inquiètent pour la sécurité de tous les habitants du quartier, en particulier des femmes et des filles qui rentrent chez elles à la fin de la journée. \n<br/><br/>Comme vous l’avez appris lors du cours sur le genre, les femmes et les filles sont plus susceptibles d’être victimes de violence dans les espaces publics, en particulier ceux mal éclairés.",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Sélectionnez la bonne réponse",
+				"title": null,
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "a056a07f-f7a5-492c-8946-577c7c055778",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 6,
+			"displayIndex": 7,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<br/>Choisissez tout ce qui correspond.",
+							"content": "<br/>Quels idéaux féministes reconnaissez-vous dans ce qu’elles prévoient ?",
+							"questionId": "57455dac-adbf-41dd-bce7-01f9560209fd",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "Créer un espace sûr et promouvoir la sécurité",
+								"correct": true,
+								"answerId": "9e8af49c-7f23-4ca2-b463-166a8d51b66a",
+								"type": "text"
+							},
+							{
+								"content": "Promouvoir les droits des femmes",
+								"correct": true,
+								"answerId": "55c83ff5-3e18-4926-9900-4b9353d90e00",
+								"type": "text"
+							},
+							{
+								"content": "Garder les fenêtres propres",
+								"correct": false,
+								"answerId": "9bcd1474-91f2-45b1-89fe-13dccce9d8a3",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "a056a07f-f7a5-492c-8946-577c7c055778"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 5,
+				"randomize": true,
+				"doneText": "Continuer",
+				"answers": [
+					{
+						"id": "d2daa9e7-4e56-438c-b53b-29fe7ef48ab0",
+						"content": "Créer un espace sûr et promouvoir la sécurité",
+						"correct": true
+					},
+					{
+						"id": "b60f3942-e118-43a4-808f-98d6e4ba8a7b",
+						"content": "Promouvoir les droits des femmes",
+						"correct": true
+					},
+					{
+						"id": "aedc2d4a-efed-4cfa-8ffc-248e22d5796e",
+						"content": "Garder les fenêtres propres",
+						"correct": false
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Pas tout à fait...",
+					"correct": "C’est correct !",
+					"text": "Nous pouvons supposer qu’elles tentent de créer un environnement sûr et sécurisé pour tous les habitants du quartier. Elles promeuvent donc le droit des femmes à vivre une vie sans violence et à avoir la liberté de mouvement dans les espaces publics.",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Sélectionnez la bonne réponse",
+				"title": "<br/>Quels idéaux féministes reconnaissez-vous dans ce qu’elles prévoient ?",
+				"titleType": "text",
+				"subtitle": "<br/>Choisissez tout ce qui correspond.",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "7df5b6df-5ece-4aa4-b3bd-83c51860f139",
+			"type": "circle-the-answer",
+			"subtype": "circle-the-answer",
+			"name": 7,
+			"displayIndex": 8,
+			"templateName": "Circle the answer",
+			"templateDescription": "",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"content": "<p>Est-ce un bon exemple d’organisation féministe ?</p>",
+							"questionId": "b18f45be-b38a-444c-94be-e3e4106cd427",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "## Non",
+								"correct": false,
+								"answerId": "c61f4523-6b8b-4f7a-a3e3-fa9f83c2324a",
+								"type": "text"
+							},
+							{
+								"content": "## Oui",
+								"correct": true,
+								"answerId": "f385b6d0-7bd6-4ec8-b1bf-1272d3cbef94",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "7df5b6df-5ece-4aa4-b3bd-83c51860f139"
+			},
+			"data": {
+				"answers": {
+					"correct": "## Oui",
+					"incorrect": [
+						"## Non"
+					]
+				},
+				"doneText": "Continuer",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Pas tout à fait...",
+					"correct": "C’est correct !",
+					"text": "Oui ! C’est en effet un bon exemple d’organisation féministe.",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Entourez la bonne réponse",
+				"title": "<p>Est-ce un bon exemple d’organisation féministe ?</p>",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "d90fd893-9414-4be7-ad3a-e9ddf65f503e",
+			"type": "exit",
+			"subtype": "default",
+			"name": 8,
+			"displayIndex": 9,
+			"templateName": "Exit Lesson",
+			"templateDescription": "",
+			"permanent": true,
+			"metadata": {
+				"questions": [],
+				"slideId": "d90fd893-9414-4be7-ad3a-e9ddf65f503e"
+			},
+			"data": {
+				"content": "## Dans la prochaine leçon, nous examinerons un autre exemple de leadership en pratique.",
+				"buttonText": "Quitter la leçon",
+				"title": "Bon travail !",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": null
+			}
+		}
+	],
+	"title": "Il faut agir !",
+	"index": 0,
+	"scorm": true,
+	"id": "66d61184905a65ae83140d2f"
+}

@@ -1,0 +1,684 @@
+{
+	"config": {
+		"background": "fit_content_assets/UN_Woman_Background_wvnnci.jpg",
+		"colors": {
+			"background": "#FFFFFF",
+			"experimental": false,
+			"text": "#19486A"
+		},
+		"enableCustomCSS": true,
+		"customCSS": "@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\n/* EDIT THE “MAIN COLORS” BELOW TO APPLY YOUR ORGANISATION’S COLORS */\n/* Add your primary, secondary and tertiary colours by typing colour names such as \"white\" etc. or by replacing the hex color codes below. */\n:root {\n  --primary-palette-colour: #FFFFFF;\n  --secondary-palette-colour: #FFFFFF;\n  --primary-font-colour: #19486A;\n  --secondary-font-colour: #19486A;\n}\n\n/* No need to touch the code below*/\n#slides-view, #slides-view-inner, #lesson-menu {\n  color: var(--secondary-font-colour) !important;\n  background-color: var(--secondary-palette-colour) !important;\n}\n/*/ Buttons /*/\n.btn.btn-muted,\n.btn.btn-solid,\n.btn.btn-primary {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n.btn.btn-muted.__active,\n.btn.btn-muted:hover,\n.btn.btn-solid.__active,\n.btn.btn-solid:hover,\n.btn.btn-primary__active,\n.btn.btn-primary:hover {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n  filter: brightness(90%);\n}\n/* exclude game memory */\n.slide-game-memory .game-tiles .btn.btn-solid {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/ Header & Slides /*/\n/*/ Corner Box /*/\n#lesson-header-nav {\n  background: #00000040;\n  color: #fff;\n}\n/*/ Menu Button /*/\n#lesson-header-nav-menu-btn {\n  border-left: 1px solid var(--secondary-palette-colour);\n}\n/*/ Line at the Top/*/\n#lesson-header-title-content {\n  border-bottom: 1px solid var(--secondary-font-colour);\n  color: var(--secondary-font-colour);\n}\n/*/ Progress Bar /*/\n#indicator {\n  background-color: #00000040;\n  color: var(--primary-palette-colour);\n}\n/*/ Line at the bottom/*/\n#slides {\n  border-bottom: 1px solid var(--secondary-font-colour);\n}\n/*/ Image Background Color When You Zoom in/*/\n.pswp__item {\n  background: var(--primary-palette-colour);\n}\n\n/*/----- Multiple Choice Slides ------/*/\n/*/Multiple Choice Slides Selected Button/*/\n.selectable.active .btn {\n  background-color: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Incorrect/*/\n.slide-multiple-choice-game.state-complete .selectable.incorrect .btn {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Correct/*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/-----------------------------------/*/\n\n/*/Chat Bubble on selected/*/\n.slide-chat.show-msg-true .message--answer.active {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/Chat Bubble, the Pointy Part/*/\n.slide-chat.show-msg-true .message--answer.active:after {\n  border-color: var(--primary-palette-colour) transparent transparent;\n}\n/*/Expandable List/*/\n.slide-expandable-list .item.active .item-button,\n.slide-expandable-list .item.active .item-button:after {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n\n@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\nh1 {\nfont-family: 'Mulish', sans-serif;\n}\n\n\n/*Line at top of the screen*/\n#lesson-header-title-content {\n  border-bottom: 3px solid  transparent;\n  color: #fff;\n}\n\n#lesson-header-nav-menu-btn {\nborder-left: 1px solid #C5192D;\n}\n\n/*Header block colour*/\n#lesson-header  {\n   background: #C5192D;\n   box-shadow: 0px 12px 10px -10px rgba(0,0,0,0.4);\n}\n\n/*Progress Bar*/\n#indicator {\n  background: #19486A;\n  color: #DDA63A;\n}\n  \n/*Top right rectangle*/\n#lesson-header-nav {\n color: #C5192D; \nbackground: #fff;\n  -webkit-clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\n  clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\nfont-size: 85%;\n  height: 120%;\n  width: auto;\n  font-weight: bold;\n  margin-right: 10px;\n   padding: 10px;\n  padding-left: 0px;\n  margin-top: -5px;\n  margin-left: 10px;\nmargin-bottom: -5px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted {\n color: #fff; \n background: #C5192D;\n border-radius: 0px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted:hover {\n color: #19486A; \n background: #DDA63A;\n border-radius: 0px;\n  opacity: 1;\n}\n\n/*Multiple Choice Front Block*/\n/*Also Controls Exit Lesson Button*/\n/*Also Controls Title Slide Button*/\n.btn.btn-solid {\n  background: #0A97D9;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n.btn.btn-solid:hover {\n  background: #19486A;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n/*Multiple Choice Selected Answer*/\n.selectable.active .btn {\n  background: #628086; \n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Multiple Choice Reveal Correct Answer*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background-color: #0A97D9;\n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Image Slider*/\n.slide-image-slider .style-default .caption-content {\n  background: #C5192D;\n\n  color: #fff;\n\n}\n\n.slide-image-slider .style-dark .caption-content {\n  background-color: #19486A; \n  color: #fff;\n  border-radius: 0px;\n \n}\n\n.slide-image-slider .style-light .caption-content {\n  background-color: #DDA63A; \n  color: #fff;\n  border-radius: 0px;\n  \n}\n\n.slide-scratch-to-reveal.state-touched .btn-replay {\n    background: ;\n}\n\n.btn.btn-solid .btn-block {\n  color: #86BC25; \n  background: #ffffff00;\n  border: 5px solid #86BC25;\n  border-radius: 8px;\n}\n\n.slide-expandable-list .item-button:after {\ncolor: #fff;\n}\n\n.slide-expandable-list .item.active .item-button:after {\nbackground: none;\n  color: #fff;\n}\n\n/*Expandable List (Accordion)*/\n.slide-expandable-list .btn.btn-solid {\n   background-color: #DDA63A;\n  \n   color: #fff;\n   border-radius: 0px;\n  margin-bottom: 3px;\n}\n\n/*Expandable List (Accordion)*/\n .slide-expandable-list .item.active .item-button {\n   background: #C5192D;\n  \n   color: #fff;\n   border-radius: 0px;\n}\n\n/* Backside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title, .slide-reveal .btn-reveal-desc {\n  background:#003B5D;\n  \n  color: #fff;\n  border-radius: 0px;\n}\n\n/* Frontside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title {\n  background: #C5192D;\n  color: #fff;\n  border-radius: 0px;\n}\n\n/*Connect Template*/\n.slide-connect .connect-box {\n  font-weight: bold;\n  background:  #fff;\n  border: 3px solid #003B5D;\n  border-radius: 5px;\n  color: #003B5D;\n}\n\n.slide-connect .connect-box.complete {\n  background: #C5192D;\n  border: 3px solid #fff;\n  color: #fff;\n}\n  \n/*Image Gallery Dots (not visited)*/\n.slide-image-gallery .pagination .dot {\n background:#003B5D;\n  border-radius: 2px;\n  color:  #fff;\n}\n\n/*Image Gallery Dots (visited)*/\n.slide-image-gallery .pagination .dot.active {\n  background: #fff;\n  border-radius: 10px;\n  color:  #C5192D;\n    animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*(background is the fill in, color is the outline, opposite for non-active)*/ \n\n\n.slide-image-waypoints .next-wp {\n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n.slide-image-waypoints .prev-wp  { \n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n/*Chat Multiple Choice*/\n/*Left Screen*/\n.slide-chat .chat-msg.pull-left {\n  background:#003B5D;\n  color: #fff;\n}\n\n/*Right Screen*/\n.slide-chat .message--answer {\n  background: #C5192D;\n  color: #fff;\n  border: 2px solid #fff;\n}\n\n.slide-chat.show-msg-true .message--answer.active {\nbackground: #fff;\n  border: 2px solid #C5192D;\ncolor: #C5192D;\n}\n\n/*Incorrect Answer*/ \n.slide-chat.state-complete .chat-msg.incorrect {\n   background: #2b2b2b;\n  color: #fff;\n}\n\n/*Correct Answer*/ \n.slide-chat.state-complete .chat-msg.correct {\n  background: #C5192D;\n  color: #fff;\n  border: 3px solid #fff;\n}\n.slide-chat .message--question:after {\nborder-color: rgba(0, 59, 93,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat .message--answer:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n.slide-chat.state-complete .chat-msg.correct:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-game-true-or-false .game-statement {\n  \tbackground: #C5192D;\n  \n    border-radius: 0px;\n  \tcolor: #fff;\n}\n\n/*External URL*/\n.slide-url .exit-btn {\n  background: #433a6f;\n  color: #fff;\n}\n\n/*Comparison*/\n   /*Bar*/ .slider .slider-knob {\n     background: #C5192D;\n}\n\n/*Knob (top)*/ .slider .slider-knob::before {\n   Background: #fff;\n   Border: 1px solid #C5192D;\nanimation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*Knob (bottom)*/ .slider .slider-knob::after {\n   Background: #fff;\n   Border: 1px solid #C5192D;\n  animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n.quote.quote-dk .quote-bg {\nbackground: #003B5D;\n  opacity: 1;\n}\n\n\n.slide-ratio .ratio-bar-container {\nbackground: #C5192D;\n  color: #C5192D;\n}\n\n/*Memory Game*/\n.slide-game-memory .game-tiles .btn.btn-solid {\nbackground: #C5192D;\nborder: 2px solid #fff;\nborder-radius: 0px;\n  color: #fff;\n}\n\n.slide-game-memory .tile.active .tile-back {\nbackground: #fff;\nborder: 2px solid #C5192D;\nborder-radius: 0px;\ncolor: #003b5d;\n}\n/*LIKERT SURVEY TEMPLATE*/\n/*Numbers under bar*/\n.slide-slider-survey .slider-label {\ncolor: #00313c;\nfont-weight: bold;\n}\n\n.slide-slider-survey .slider-bar{\nbackground: #00313c;\n}\n\n/*Instruction over the bar*/\n.slider-knob-value.text-md.text-nowrap {\nbackground: #C5192D;\n  color: #fff;\nfont-size: 18px;\n}\n\n\n/*Circle*/\n.slide-slider-survey .slider-knob-input {\nbackground: #fff;\n  border: 2px solid #C5192D;\n}\n\n/*Left legend*/\n.slider-label-min.pull-left {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n/*Right legend*/\n.slider-label-max.pull-right {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n.slide-slider-survey .slider-notch::before {\nbackground: #00313c;\n}\n\n.slide-slider-survey .slider-notch::after {\nbackground: #00313c;\n}\n\n\n.slide-speech-bubble .quote.pull-left.quote-dk:after {\n    content: \"\";\n    position: absolute;\n    top: 100%;\n    border-style: solid;\n    border-color: rgba(25,72,106,1) transparent transparent;\n    right: auto;\n    left: 22%;\n    border-width: 20px 20px 20px 0;\n}\n\n@keyframes pulse {\n0% {\ntransform: scale(0.95);\n}\n\n90% {\ntransform: scale(1);\nbox-shadow: 0 0 0 4px #DDA63A;\n}\n\n100% {\ntransform: scale(0.95);\n}\n}\n  \n.slide-video .slide-footer .slide-footer-prompt-content {\ncolor: #fff;\n}",
+		"direction": "ltr",
+		"disableInteractionSummary": true,
+		"disableLessonScore": false,
+		"hasAnswerFeedback": true,
+		"hasScormExitButton": false,
+		"preventLogoutOnExit": false,
+		"indicator": true,
+		"logo": "fit_content_assets/SCE_logowhite_auvz0l.png",
+		"minimumScore": 0,
+		"pageNumbers": true,
+		"pagination": false,
+		"soundDisabled": false,
+		"language": "fr"
+	},
+	"slides": [
+		{
+			"id": "5cae95e3-4c00-4ff9-ba26-03cead5d07e5",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 0,
+			"displayIndex": 1,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "5cae95e3-4c00-4ff9-ba26-03cead5d07e5"
+			},
+			"data": {
+				"prompt": "Faites glisser votre doigt vers le haut pour voir plus",
+				"items": [
+					{
+						"content": "fit_content_assets/GE_Mod4_AS10c-gender_dub69s.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "",
+						"caption": "# **Inégalité des chances**",
+						"imagePosition": "Cover",
+						"captionStyle": "Default"
+					}
+				],
+				"arrows": true,
+				"doneText": "Continuer",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "ba8a8c49-24c2-41fe-9468-118337c80a67",
+			"type": "image-gallery",
+			"subtype": "image-gallery",
+			"name": 1,
+			"displayIndex": 2,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "ba8a8c49-24c2-41fe-9468-118337c80a67"
+			},
+			"data": {
+				"prompt": "Faites glisser pour continuer",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": "fit_content_assets/GE_Mod4_AS10c-gender_dub69s.jpg",
+						"caption": "<h2>Passons maintenant à Halima.</h2><h2>Il s'agit de la fille d'Animatou, âgée de 13 ans, qui est harcelée sur le chemin de l'école.</h2>"
+					},
+					{
+						"image": "",
+						"caption": "<h2>Ce n’est pas le seul problème auquel Halima et ses amies sont confrontées en matière d’éducation."
+					},
+					{
+						"image": "fit_content_assets/GE_Mod4_ART32_tcpgkk.jpg",
+						"caption": "<h2>Tout d’abord, les installations sanitaires de l’école ne sont pas adaptées aux filles."
+					},
+					{
+						"image": "",
+						"caption": "<h2>Il y a toujours une longue file d'attente pour les toilettes.</h2><h2>Les filles ont besoin d'installations plus nombreuses et différentes de celles des garçons car elles doivent gérer  leurs règles.</h2>"
+					},
+					{
+						"image": "",
+						"caption": "<h2>Les toilettes doivent également être sûres et sécurisées afin que les filles aient de l’intimité et se sentent toujours en sécurité."
+					}
+				],
+				"doneText": "Continuer",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "5b0bb371-19db-46b6-b0cd-72cb8e3021dc",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 2,
+			"displayIndex": 3,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<p class=\"text-sm\"><br>Choisissez tout ce qui correspond.</p>",
+							"content": "<p class=\"text-sm\"><br>Selon vous, quelles sont les conséquences du manque d'installations décentes ?</p>",
+							"questionId": "9e2d0d17-c8bf-46a1-b522-c0e17df44ec1",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>Les filles manquent l’école parce qu’elles se sentent mal à l’aise et en danger.</p>",
+								"correct": true,
+								"answerId": "6c2a3c0c-fefc-4d7b-9366-7504bc159dd4",
+								"type": "text"
+							},
+							{
+								"content": "<p>Les filles rentrent chez elles lorsqu’elles ont besoin d’aller aux toilettes.</p>",
+								"correct": true,
+								"answerId": "5dcf8e25-141f-4287-9fb2-6eb8a191b9b5",
+								"type": "text"
+							},
+							{
+								"content": "<p>Les filles restent à la maison lorsqu’elles ont leurs règles.</p>",
+								"correct": true,
+								"answerId": "f72ccf0c-1072-49f5-82cc-ab24adec411c",
+								"type": "text"
+							},
+							{
+								"content": "Les filles réussissent très bien aux tests.",
+								"correct": false,
+								"answerId": "8ba3dc3d-08ce-4668-8db0-b8feb01f9cf0",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "5b0bb371-19db-46b6-b0cd-72cb8e3021dc"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 3,
+				"randomize": true,
+				"doneText": "Continuer",
+				"answers": [
+					{
+						"id": "33603940-e8ed-4b92-a02c-39fd3615fca0",
+						"content": "<p>Les filles manquent l’école parce qu’elles se sentent mal à l’aise et en danger.</p>",
+						"correct": true
+					},
+					{
+						"id": "d4246c2f-b6b4-46aa-a878-30f3f1f7021c",
+						"content": "<p>Les filles rentrent chez elles lorsqu’elles ont besoin d’aller aux toilettes.</p>",
+						"correct": true
+					},
+					{
+						"id": "96d17409-6e0d-498a-bf62-3cc4dd6a4c38",
+						"content": "<p>Les filles restent à la maison lorsqu’elles ont leurs règles.</p>",
+						"correct": true
+					},
+					{
+						"id": "bbcc39f5-c9a0-4a4f-896e-88dc2efd5f7f",
+						"content": "Les filles réussissent très bien aux tests.",
+						"correct": false
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Pas tout à fait...",
+					"correct": "C'est correct !",
+					"text": "<p>Lorsque les écoles ne disposent pas d'installations sanitaires décentes offrant aux filles intimité et sécurité, celles-ci peuvent manquer l'école parce qu'elles se sentent mal à l'aise et en danger, ou peuvent rester à la maison lorsqu'elles ont leurs règles, ou quitter l'école lorsqu'elles ont besoin d'aller aux toilettes. Cela ne les aident pas à réussir très bien aux tests !</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Sélectionnez la bonne réponse",
+				"title": "<p class=\"text-sm\"><br>Selon vous, quelles sont les conséquences du manque d'installations décentes ?</p>",
+				"titleType": "text",
+				"subtitle": "<p class=\"text-sm\"><br>Choisissez tout ce qui correspond.</p>",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "48def2e3-deed-4f8a-ba59-270a6684d126",
+			"type": "image-collection",
+			"subtype": "image-collection",
+			"name": 3,
+			"displayIndex": 4,
+			"templateName": "Image collection",
+			"templateDescription": "Select an image to see more detail",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "48def2e3-deed-4f8a-ba59-270a6684d126"
+			},
+			"data": {
+				"prompt": "Sélectionnez l’image pour plus de détails",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"content": "<h2>Comme beaucoup de ses amies, Halima doit rester à la maison lorsqu’elle a ses règles. <h2> Elle n’a pas beaucoup de serviettes menstruelles et est gênée en cas de fuite. <h2>Cela signifie qu’elle manque près d’une semaine d’école chaque mois.",
+						"image": "fit_content_assets/GE_Mod4_AS10f-gender_ag4bcs.jpg",
+						"narration": null
+					},
+					{
+						"content": "\n",
+						"image": "",
+						"narration": null
+					}
+				],
+				"doneText": "Continuer",
+				"title": "",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "38fa6c9f-b9f6-4502-afa6-973b70e16612",
+			"type": "image-collection",
+			"subtype": "image-collection",
+			"name": 4,
+			"displayIndex": 5,
+			"templateName": "Image collection",
+			"templateDescription": "Select an image to see more detail",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "38fa6c9f-b9f6-4502-afa6-973b70e16612"
+			},
+			"data": {
+				"prompt": "Sélectionnez chaque image pour plus de détails",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"content": "<div><h2>Il existe d'autres raisons pour lesquelles les filles s'absentent de l'école.</h2><h2>Comme le dit le professeur : Où sont les filles ? </h2><h2>Pourquoi y a-t-il tant de chaises vides ?</h2></div>",
+						"image": "fit_content_assets/GE_Mod4_ART35_gvbama.jpg",
+						"narration": null
+					},
+					{
+						"content": "La nouvelle fonctionnalité offre un nouveau niveau de retour d’information pour l’utilisateur.",
+						"image": "",
+						"narration": null
+					}
+				],
+				"doneText": "Continuer",
+				"title": "",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "015042b3-8c43-4e10-9740-6072b0b98a5f",
+			"type": "scratch-to-reveal",
+			"subtype": "scratch-to-reveal",
+			"name": 5,
+			"displayIndex": 6,
+			"templateName": "Scratch to reveal",
+			"templateDescription": "Scratch to reveal the content",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "015042b3-8c43-4e10-9740-6072b0b98a5f"
+			},
+			"data": {
+				"before": {
+					"label": "\n",
+					"content": "fit_content_assets/GE_Mod4_ART35_y0z1uf.jpg",
+					"contentType": "image"
+				},
+				"after": {
+					"label": "<h2><strong>Pensez-vous que les garçons seraient absents pour les mêmes raisons ?</strong></h2>",
+					"content": "* ### Elles ont quitté l’école pour se marier.\n* ### Elles ont quitté l’école parce qu’elles sont enceintes.\n* ### Elles sont restées à la maison pour s'occuper d'un frère ou d'une sœur qui venait de naître.\n* ### Elles aident aux tâches ménagères.",
+					"contentType": "text"
+				},
+				"canvasBackground": null,
+				"prompt": "Grattez pour révéler le contenu",
+				"doneText": "Continuer",
+				"title": "<p>À votre avis, que font les filles qui ne sont pas là ?</p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "ab315dbc-1a32-4bab-a6d5-36420b5989f7",
+			"type": "image-gallery",
+			"subtype": "image-gallery",
+			"name": 6,
+			"displayIndex": 7,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "ab315dbc-1a32-4bab-a6d5-36420b5989f7"
+			},
+			"data": {
+				"prompt": "Faites glisser pour continuer",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": "fit_content_assets/GE_Mod4_ART37_pl8qyt.jpg",
+						"caption": "<h2>Halima et ses amies ont commencé à remarquer davantage de différences entre la vie scolaire des filles et celle des garçons."
+					},
+					{
+						"image": "",
+						"caption": "<h2>\n* Les garçons se voient proposer des cours de sciences et les filles des cours de cuisine.\n* Les filles ne bénéficient pas de cours de football.\n* Les filles doivent porter des jupes, même en hiver, et les garçons des pantalons."
+					},
+					{
+						"image": "fit_content_assets/GE_Mod4_ART38_lo7npl.jpg",
+						"caption": "<h2>Halima se demande pourquoi ces différences existent.</h2><h2>Pourquoi les garçons et les filles sont-ils traités si différemment alors qu'ils et elles sont tous et toutes autant <br>capables ?</h2>"
+					}
+				],
+				"doneText": "Continuer",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "80b52d1a-5249-4b63-90e8-1823e4d8414f",
+			"type": "connect",
+			"subtype": "connect-three",
+			"name": 7,
+			"displayIndex": 8,
+			"templateName": "Connect",
+			"templateDescription": "Draw a line between each pair",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<br>C’est à cause des normes de genre. \n<br/><br/> **Liez la « règle scolaire » ci-dessous à la norme de genre dans la société.**\n<br/><br/>",
+							"content": "Les filles ne jouent pas au football",
+							"questionId": "aea1335b-6cec-4df5-9443-221b4295000d",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "Les femmes ont leur place à la maison",
+								"correct": false,
+								"answerId": "bfc19777-38b2-41ff-9505-7148e24a98bd",
+								"type": "text"
+							},
+							{
+								"content": "Les femmes devraient avoir l'air féminines",
+								"correct": false,
+								"answerId": "d25bda10-a8ff-41dd-a52d-58234f5efcb0",
+								"type": "text"
+							},
+							{
+								"content": "Le football est un jeu d’hommes",
+								"correct": true,
+								"answerId": "5e77bd78-ed12-47b4-a0a8-c608244d652e",
+								"type": "text"
+							}
+						]
+					},
+					{
+						"question": {
+							"category": "<br>C’est à cause des normes de genre. \n<br/><br/> **Liez la « règle scolaire » ci-dessous à la norme de genre dans la société.**\n<br/><br/>",
+							"content": "Les filles font de la cuisine, pas de la science",
+							"questionId": "559cccd8-965f-4b93-bff2-bb0e699f79cb",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "Le football est un jeu d’hommes",
+								"correct": false,
+								"answerId": "a185c721-2370-40fc-a1e7-992a74504b0e",
+								"type": "text"
+							},
+							{
+								"content": "Les femmes devraient avoir l'air féminines",
+								"correct": false,
+								"answerId": "c28b6a9a-b9b1-4fc8-9d07-cdd3a5f82de3",
+								"type": "text"
+							},
+							{
+								"content": "Les femmes ont leur place à la maison",
+								"correct": true,
+								"answerId": "f16c9704-a3ce-4b2a-b87e-f11a4b22508e",
+								"type": "text"
+							}
+						]
+					},
+					{
+						"question": {
+							"category": "<br>C’est à cause des normes de genre. \n<br/><br/> **Liez la « règle scolaire » ci-dessous à la norme de genre dans la société.**\n<br/><br/>",
+							"content": "Les filles ne portent pas de pantalons",
+							"questionId": "40326245-5731-4681-9ce2-6e8e4bc7d7c5",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "Le football est un jeu d’hommes",
+								"correct": false,
+								"answerId": "02d168c3-0b8f-40d5-90fb-f547cef67979",
+								"type": "text"
+							},
+							{
+								"content": "Les femmes ont leur place à la maison",
+								"correct": false,
+								"answerId": "428e7e8f-4d64-4b9a-bd62-8c22b0ec97f9",
+								"type": "text"
+							},
+							{
+								"content": "Les femmes devraient avoir l'air féminines",
+								"correct": true,
+								"answerId": "0cf22bfe-9eff-415c-8b8b-d5a29e756170",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "80b52d1a-5249-4b63-90e8-1823e4d8414f"
+			},
+			"data": {
+				"pairs": [
+					{
+						"right": "Le football est un jeu d’hommes",
+						"rightType": "text",
+						"left": "Les filles ne jouent pas au football",
+						"leftType": "text"
+					},
+					{
+						"right": "Les femmes ont leur place à la maison",
+						"rightType": "text",
+						"left": "Les filles font de la cuisine, pas de la science",
+						"leftType": "text"
+					},
+					{
+						"right": "Les femmes devraient avoir l'air féminines",
+						"rightType": "text",
+						"left": "Les filles ne portent pas de pantalons",
+						"leftType": "text"
+					}
+				],
+				"doneText": "Continuer",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Pas tout à fait...",
+					"correct": "C'est correct !",
+					"text": "* Les filles ne jouent pas au football → Le football est un jeu d’hommes\n* Les filles font de la cuisine, pas de la science → Les femmes ont leur place à la maison\n* Les filles ne portent pas de pantalons → Les femmes doivent avoir l’air féminines",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Tracez une ligne entre chaque paire",
+				"title": "<br>C’est à cause des normes de genre. \n<br/><br/> **Liez la « règle scolaire » ci-dessous à la norme de genre dans la société.**\n<br/><br/>",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "9eee19eb-dbf2-4292-a76a-709b0bec1df9",
+			"type": "image-gallery",
+			"subtype": "image-gallery",
+			"name": 8,
+			"displayIndex": 9,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "9eee19eb-dbf2-4292-a76a-709b0bec1df9"
+			},
+			"data": {
+				"prompt": "Faites glisser pour continuer",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": "fit_content_assets/GE_Mod4_ART40_fap1sa.jpg",
+						"caption": "<h2>Halima sait que sa mère prend des mesures pour essayer au moins de les protéger, elle et ses amies, du harcèlement sur le chemin de l'école.</h2><h2><em>Nous verrons ce qui se va se passer dans le prochain cours.</em></h2>"
+					},
+					{
+						"image": "fit_content_assets/GE_Mod4_ART39_w2hlk9.jpg",
+						"caption": "<h2>Mais Halima et ses amies suivent déjà l'exemple d'Animatou. Elles ont commencé à faire campagne pour que les choses changent dans leur école.</h2>"
+					},
+					{
+						"image": "fit_content_assets/GE_Mod4_AS10c-gender_dub69s.jpg",
+						"caption": "# Bonne chance à Halima et à ses amies !"
+					},
+					{
+						"image": "",
+						"caption": "<h2>C'est la fin de cet épisode de l'histoire d'Animatou.</h2><h2>Nous la retrouverons à la fin du cours de Leadership.</h2>"
+					}
+				],
+				"doneText": "Continuer",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "89d62a38-c2ce-4820-a04a-9112821bcffe",
+			"type": "scrolling-media",
+			"subtype": "scrolling-media",
+			"name": 9,
+			"displayIndex": 10,
+			"templateName": "Scrolling mix",
+			"templateDescription": "Display long form content of any type",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "89d62a38-c2ce-4820-a04a-9112821bcffe"
+			},
+			"data": {
+				"content": [
+					{
+						"content": "<h2 class=\"text-lg\"><strong>Toutes les illustrations</strong> : ONU Femmes/María Fernanda Novelo Duarte et Charlotte Garcia</h2><p class=\"text-lg\"><strong>Quiz photo</strong>: ONU Femmes/Christopher Herwig</p>",
+						"contentType": "text"
+					}
+				],
+				"prompt": "Faites défiler pour voir plus",
+				"doneText": "Continuer",
+				"preventFocus": false,
+				"title": "<p><br>Crédits images : Module 4 <br></p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "efb662e7-ddc6-45a2-a70e-33513fbc1f63",
+			"type": "exit",
+			"subtype": "default",
+			"name": 10,
+			"displayIndex": 11,
+			"templateName": "Exit Lesson",
+			"templateDescription": "",
+			"permanent": true,
+			"metadata": {
+				"questions": [],
+				"slideId": "efb662e7-ddc6-45a2-a70e-33513fbc1f63"
+			},
+			"data": {
+				"content": "<h2>Par la suite, nous aurons un quiz. Assurez-vous de revenir en arrière pour revoir les modules précédents.</h2>",
+				"buttonText": "Quitter la leçon",
+				"title": "Bien joué !",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": null
+			}
+		}
+	],
+	"title": "Inégalité des chances",
+	"index": 0,
+	"scorm": true,
+	"id": "66d61182905a65ae831402d6"
+}

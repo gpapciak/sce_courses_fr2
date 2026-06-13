@@ -1,0 +1,1719 @@
+{
+	"config": {
+		"background": "fit_content_assets/UN_Woman_Background_wvnnci.jpg",
+		"colors": {
+			"background": "#FFFFFF",
+			"experimental": false,
+			"text": "#19486A"
+		},
+		"enableCustomCSS": true,
+		"customCSS": "@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\n/* EDIT THE “MAIN COLORS” BELOW TO APPLY YOUR ORGANISATION’S COLORS */\n/* Add your primary, secondary and tertiary colours by typing colour names such as \"white\" etc. or by replacing the hex color codes below. */\n:root {\n  --primary-palette-colour: #FFFFFF;\n  --secondary-palette-colour: #FFFFFF;\n  --primary-font-colour: #19486A;\n  --secondary-font-colour: #19486A;\n}\n\n/* No need to touch the code below*/\n#slides-view, #slides-view-inner, #lesson-menu {\n  color: var(--secondary-font-colour) !important;\n  background-color: var(--secondary-palette-colour) !important;\n}\n/*/ Buttons /*/\n.btn.btn-muted,\n.btn.btn-solid,\n.btn.btn-primary {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n.btn.btn-muted.__active,\n.btn.btn-muted:hover,\n.btn.btn-solid.__active,\n.btn.btn-solid:hover,\n.btn.btn-primary__active,\n.btn.btn-primary:hover {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n  filter: brightness(90%);\n}\n/* exclude game memory */\n.slide-game-memory .game-tiles .btn.btn-solid {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/ Header & Slides /*/\n/*/ Corner Box /*/\n#lesson-header-nav {\n  background: #00000040;\n  color: #fff;\n}\n/*/ Menu Button /*/\n#lesson-header-nav-menu-btn {\n  border-left: 1px solid var(--secondary-palette-colour);\n}\n/*/ Line at the Top/*/\n#lesson-header-title-content {\n  border-bottom: 1px solid var(--secondary-font-colour);\n  color: var(--secondary-font-colour);\n}\n/*/ Progress Bar /*/\n#indicator {\n  background-color: #00000040;\n  color: var(--primary-palette-colour);\n}\n/*/ Line at the bottom/*/\n#slides {\n  border-bottom: 1px solid var(--secondary-font-colour);\n}\n/*/ Image Background Color When You Zoom in/*/\n.pswp__item {\n  background: var(--primary-palette-colour);\n}\n\n/*/----- Multiple Choice Slides ------/*/\n/*/Multiple Choice Slides Selected Button/*/\n.selectable.active .btn {\n  background-color: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Incorrect/*/\n.slide-multiple-choice-game.state-complete .selectable.incorrect .btn {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Correct/*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/-----------------------------------/*/\n\n/*/Chat Bubble on selected/*/\n.slide-chat.show-msg-true .message--answer.active {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/Chat Bubble, the Pointy Part/*/\n.slide-chat.show-msg-true .message--answer.active:after {\n  border-color: var(--primary-palette-colour) transparent transparent;\n}\n/*/Expandable List/*/\n.slide-expandable-list .item.active .item-button,\n.slide-expandable-list .item.active .item-button:after {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n\n@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\nh1 {\nfont-family: 'Mulish', sans-serif;\n}\n\n\n/*Line at top of the screen*/\n#lesson-header-title-content {\n  border-bottom: 3px solid  transparent;\n  color: #fff;\n}\n\n#lesson-header-nav-menu-btn {\nborder-left: 1px solid #C5192D;\n}\n\n/*Header block colour*/\n#lesson-header  {\n   background: #C5192D;\n   box-shadow: 0px 12px 10px -10px rgba(0,0,0,0.4);\n}\n\n/*Progress Bar*/\n#indicator {\n  background: #19486A;\n  color: #DDA63A;\n}\n  \n/*Top right rectangle*/\n#lesson-header-nav {\n color: #C5192D; \nbackground: #fff;\n  -webkit-clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\n  clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\nfont-size: 85%;\n  height: 120%;\n  width: auto;\n  font-weight: bold;\n  margin-right: 10px;\n   padding: 10px;\n  padding-left: 0px;\n  margin-top: -5px;\n  margin-left: 10px;\nmargin-bottom: -5px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted {\n color: #fff; \n background: #C5192D;\n border-radius: 0px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted:hover {\n color: #19486A; \n background: #DDA63A;\n border-radius: 0px;\n  opacity: 1;\n}\n\n/*Multiple Choice Front Block*/\n/*Also Controls Exit Lesson Button*/\n/*Also Controls Title Slide Button*/\n.btn.btn-solid {\n  background: #0A97D9;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n.btn.btn-solid:hover {\n  background: #19486A;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n/*Multiple Choice Selected Answer*/\n.selectable.active .btn {\n  background: #628086; \n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Multiple Choice Reveal Correct Answer*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background-color: #0A97D9;\n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Image Slider*/\n.slide-image-slider .style-default .caption-content {\n  background: #C5192D;\n\n  color: #fff;\n\n}\n\n.slide-image-slider .style-dark .caption-content {\n  background-color: #19486A; \n  color: #fff;\n  border-radius: 0px;\n \n}\n\n.slide-image-slider .style-light .caption-content {\n  background-color: #DDA63A; \n  color: #fff;\n  border-radius: 0px;\n  \n}\n\n.slide-scratch-to-reveal.state-touched .btn-replay {\n    background: ;\n}\n\n.btn.btn-solid .btn-block {\n  color: #86BC25; \n  background: #ffffff00;\n  border: 5px solid #86BC25;\n  border-radius: 8px;\n}\n\n.slide-expandable-list .item-button:after {\ncolor: #fff;\n}\n\n.slide-expandable-list .item.active .item-button:after {\nbackground: none;\n  color: #fff;\n}\n\n/*Expandable List (Accordion)*/\n.slide-expandable-list .btn.btn-solid {\n   background-color: #DDA63A;\n  \n   color: #fff;\n   border-radius: 0px;\n  margin-bottom: 3px;\n}\n\n/*Expandable List (Accordion)*/\n .slide-expandable-list .item.active .item-button {\n   background: #C5192D;\n  \n   color: #fff;\n   border-radius: 0px;\n}\n\n/* Backside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title, .slide-reveal .btn-reveal-desc {\n  background:#003B5D;\n  \n  color: #fff;\n  border-radius: 0px;\n}\n\n/* Frontside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title {\n  background: #C5192D;\n  color: #fff;\n  border-radius: 0px;\n}\n\n/*Connect Template*/\n.slide-connect .connect-box {\n  font-weight: bold;\n  background:  #fff;\n  border: 3px solid #003B5D;\n  border-radius: 5px;\n  color: #003B5D;\n}\n\n.slide-connect .connect-box.complete {\n  background: #C5192D;\n  border: 3px solid #fff;\n  color: #fff;\n}\n  \n/*Image Gallery Dots (not visited)*/\n.slide-image-gallery .pagination .dot {\n background:#003B5D;\n  border-radius: 2px;\n  color:  #fff;\n}\n\n/*Image Gallery Dots (visited)*/\n.slide-image-gallery .pagination .dot.active {\n  background: #fff;\n  border-radius: 10px;\n  color:  #C5192D;\n    animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*(background is the fill in, color is the outline, opposite for non-active)*/ \n\n\n.slide-image-waypoints .next-wp {\n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n.slide-image-waypoints .prev-wp  { \n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n/*Chat Multiple Choice*/\n/*Left Screen*/\n.slide-chat .chat-msg.pull-left {\n  background:#003B5D;\n  color: #fff;\n}\n\n/*Right Screen*/\n.slide-chat .message--answer {\n  background: #C5192D;\n  color: #fff;\n  border: 2px solid #fff;\n}\n\n.slide-chat.show-msg-true .message--answer.active {\nbackground: #fff;\n  border: 2px solid #C5192D;\ncolor: #C5192D;\n}\n\n/*Incorrect Answer*/ \n.slide-chat.state-complete .chat-msg.incorrect {\n   background: #2b2b2b;\n  color: #fff;\n}\n\n/*Correct Answer*/ \n.slide-chat.state-complete .chat-msg.correct {\n  background: #C5192D;\n  color: #fff;\n  border: 3px solid #fff;\n}\n.slide-chat .message--question:after {\nborder-color: rgba(0, 59, 93,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat .message--answer:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n.slide-chat.state-complete .chat-msg.correct:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-game-true-or-false .game-statement {\n  \tbackground: #C5192D;\n  \n    border-radius: 0px;\n  \tcolor: #fff;\n}\n\n/*External URL*/\n.slide-url .exit-btn {\n  background: #433a6f;\n  color: #fff;\n}\n\n/*Comparison*/\n   /*Bar*/ .slider .slider-knob {\n     background: #C5192D;\n}\n\n/*Knob (top)*/ .slider .slider-knob::before {\n   Background: #fff;\n   Border: 1px solid #C5192D;\nanimation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*Knob (bottom)*/ .slider .slider-knob::after {\n   Background: #fff;\n   Border: 1px solid #C5192D;\n  animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n.quote.quote-dk .quote-bg {\nbackground: #003B5D;\n  opacity: 1;\n}\n\n\n.slide-ratio .ratio-bar-container {\nbackground: #C5192D;\n  color: #C5192D;\n}\n\n/*Memory Game*/\n.slide-game-memory .game-tiles .btn.btn-solid {\nbackground: #C5192D;\nborder: 2px solid #fff;\nborder-radius: 0px;\n  color: #fff;\n}\n\n.slide-game-memory .tile.active .tile-back {\nbackground: #fff;\nborder: 2px solid #C5192D;\nborder-radius: 0px;\ncolor: #003b5d;\n}\n/*LIKERT SURVEY TEMPLATE*/\n/*Numbers under bar*/\n.slide-slider-survey .slider-label {\ncolor: #00313c;\nfont-weight: bold;\n}\n\n.slide-slider-survey .slider-bar{\nbackground: #00313c;\n}\n\n/*Instruction over the bar*/\n.slider-knob-value.text-md.text-nowrap {\nbackground: #C5192D;\n  color: #fff;\nfont-size: 18px;\n}\n\n\n/*Circle*/\n.slide-slider-survey .slider-knob-input {\nbackground: #fff;\n  border: 2px solid #C5192D;\n}\n\n/*Left legend*/\n.slider-label-min.pull-left {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n/*Right legend*/\n.slider-label-max.pull-right {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n.slide-slider-survey .slider-notch::before {\nbackground: #00313c;\n}\n\n.slide-slider-survey .slider-notch::after {\nbackground: #00313c;\n}\n\n\n.slide-speech-bubble .quote.pull-left.quote-dk:after {\n    content: \"\";\n    position: absolute;\n    top: 100%;\n    border-style: solid;\n    border-color: rgba(25,72,106,1) transparent transparent;\n    right: auto;\n    left: 22%;\n    border-width: 20px 20px 20px 0;\n}\n\n@keyframes pulse {\n0% {\ntransform: scale(0.95);\n}\n\n90% {\ntransform: scale(1);\nbox-shadow: 0 0 0 4px #DDA63A;\n}\n\n100% {\ntransform: scale(0.95);\n}\n}\n  \n.slide-video .slide-footer .slide-footer-prompt-content {\ncolor: #fff;\n}",
+		"direction": "ltr",
+		"disableInteractionSummary": true,
+		"disableLessonScore": false,
+		"hasAnswerFeedback": true,
+		"hasScormExitButton": false,
+		"preventLogoutOnExit": false,
+		"indicator": true,
+		"logo": "fit_content_assets/SCE_logowhite_auvz0l.png",
+		"minimumScore": 70,
+		"pageNumbers": true,
+		"pagination": false,
+		"soundDisabled": false,
+		"language": "fr"
+	},
+	"slides": [
+		{
+			"id": "e8ab4158-ad89-4a90-8be3-da51002ab44e",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 0,
+			"displayIndex": 1,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "e8ab4158-ad89-4a90-8be3-da51002ab44e"
+			},
+			"data": {
+				"prompt": "Faites glisser votre doigt vers le haut pour voir plus",
+				"items": [
+					{
+						"content": "fit_content_assets/UN_Women_Christopher_Herwig_7_-1000_c9hcmn.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "",
+						"caption": "<h1><strong>Quiz de cours</strong></h1>",
+						"imagePosition": "Cover",
+						"captionStyle": "Default"
+					}
+				],
+				"arrows": true,
+				"doneText": "Continuer",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "949b84b3-badc-4403-9925-80f04d198ab1",
+			"type": "image-gallery",
+			"subtype": "text-gallery",
+			"name": 1,
+			"displayIndex": 2,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "949b84b3-badc-4403-9925-80f04d198ab1"
+			},
+			"data": {
+				"prompt": "Faites glisser pour continuer",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": null,
+						"caption": "<h1>Il est temps de voir ce que vous avez appris !</h1><h2>Vous devez obtenir au moins 70 % à ce quiz pour terminer le cours. </h2><h2>Vous pouvez répondre au quiz autant de fois que vous le souhaitez.</h2>"
+					}
+				],
+				"doneText": "Continuer",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "8e13b59a-1094-4fd8-b1b0-34cbc522c9b3",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 2,
+			"displayIndex": 3,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "",
+							"content": "<p>Vrai ou faux ? Les idées sur le genre sont socialement construites. Cela signifie que la société les crée.</p>",
+							"questionId": "05c58a3d-1c59-47f8-89d9-2064cf2ec2ba",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "Vrai",
+								"correct": true,
+								"answerId": "7212cb62-f46a-421d-8f94-fb5420f8598f",
+								"type": "text"
+							},
+							{
+								"content": "Faux",
+								"correct": false,
+								"answerId": "e941ced7-953e-413e-9d54-14df1f1b6c5f",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "8e13b59a-1094-4fd8-b1b0-34cbc522c9b3"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 1,
+				"randomize": false,
+				"doneText": "Continuer",
+				"answers": [
+					{
+						"id": "1e365639-f795-449d-a203-d3ed892d03d2",
+						"content": "Vrai",
+						"correct": true
+					},
+					{
+						"id": "a4559b51-5878-467c-a515-e2f4462029e4",
+						"content": "Faux",
+						"correct": false
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "<p>Non, c'est vrai !</p>",
+					"correct": "C'est correct !",
+					"text": "<p>Ces idées sont créées par la société. Elles peuvent évoluer avec le temps et varier d’une société à l’autre.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Sélectionnez la bonne réponse",
+				"title": "<p>Vrai ou faux ? Les idées sur le genre sont socialement construites. Cela signifie que la société les crée.</p>",
+				"titleType": "text",
+				"subtitle": "",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "ecfc22fa-24ed-4942-b9d0-46f397813e62",
+			"type": "circle-the-answer",
+			"subtype": "circle-the-answer",
+			"name": 3,
+			"displayIndex": 4,
+			"templateName": "Circle the answer",
+			"templateDescription": "",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"content": "Vrai ou faux ? Les hommes sont moins capables que les femmes de s’occuper des enfants.",
+							"questionId": "4841b1fe-d7bf-4201-a53b-e02302c38ec9",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "## Vrai",
+								"correct": false,
+								"answerId": "56140632-1b25-4bd3-805b-f527c6b32bc1",
+								"type": "text"
+							},
+							{
+								"content": "## Faux",
+								"correct": true,
+								"answerId": "9bdd3126-9aa6-4345-beb1-b237c7c33edd",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "ecfc22fa-24ed-4942-b9d0-46f397813e62"
+			},
+			"data": {
+				"answers": {
+					"correct": "## Faux",
+					"incorrect": [
+						"## Vrai"
+					]
+				},
+				"doneText": "Continuer",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "<p>Non, c'est faux !</p>",
+					"correct": "C'est correct !",
+					"text": "<p>Les femmes et les hommes sont tout aussi capables de s’occuper des enfants. Ils sont également tout aussi capables d’aller travailler.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Entourez la bonne réponse",
+				"title": "Vrai ou faux ? Les hommes sont moins capables que les femmes de s’occuper des enfants.",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "a1237ed5-3025-4281-845b-5e3373338765",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 4,
+			"displayIndex": 5,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "",
+							"content": "Que sont les normes de genre ?",
+							"questionId": "d4a15776-66c8-491d-8b77-56ee163f0c5d",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "Des règles informelles qui nous indiquent comment penser et agir en fonction des attentes de la société.",
+								"correct": true,
+								"answerId": "110a03ae-ed37-47e7-9208-8285618b7415",
+								"type": "text"
+							},
+							{
+								"content": "Des lois établies par les gouvernements qui disent aux gens ce qu'ils sont autorisés à faire.",
+								"correct": false,
+								"answerId": "d074f9b3-f053-473b-99fc-5c2afc845c86",
+								"type": "text"
+							},
+							{
+								"content": "Un style vestimentaire que les femmes portent lorsqu’elles sont enceintes.",
+								"correct": false,
+								"answerId": "cd1f891e-ec4f-4181-ab5a-e3fbd5fecda2",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "a1237ed5-3025-4281-845b-5e3373338765"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 1,
+				"randomize": false,
+				"doneText": "Continuer",
+				"answers": [
+					{
+						"id": "d87163d3-e310-4135-88ec-1d36f119886b",
+						"content": "Des règles informelles qui nous indiquent comment penser et agir en fonction des attentes de la société.",
+						"correct": true
+					},
+					{
+						"id": "f31ee9d7-47cf-4020-827f-b1ca1ac5de82",
+						"content": "Des lois établies par les gouvernements qui disent aux gens ce qu'ils sont autorisés à faire.",
+						"correct": false
+					},
+					{
+						"id": "32b88db0-e11c-42c3-aa84-7885a9caa021",
+						"content": "Un style vestimentaire que les femmes portent lorsqu’elles sont enceintes.",
+						"correct": false
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Pas tout à fait...",
+					"correct": "C'est correct !",
+					"text": "Les normes de genre sont des règles informelles qui nous indiquent comment les femmes et les hommes sont censés se comporter. Elles ne sont pas inscrites dans la loi : ce sont des hypothèses invisibles et tacites. Ce n’est pas un style vestimentaire pour les femmes enceintes !",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Sélectionnez la bonne réponse",
+				"title": "Que sont les normes de genre ?",
+				"titleType": "text",
+				"subtitle": "",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "ffa47f7b-0cf7-4693-b633-2dc3da344795",
+			"type": "circle-the-answer",
+			"subtype": "circle-the-answer",
+			"name": 5,
+			"displayIndex": 6,
+			"templateName": "Circle the answer",
+			"templateDescription": "",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"content": "Vrai ou faux ? Les attentes en matière de genre ne nuisent qu’aux femmes.",
+							"questionId": "06b8fd38-2a1a-4b7c-8a8e-9bf31ad09008",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "## Vrai",
+								"correct": false,
+								"answerId": "34f6b3f3-a72f-496a-966f-c9bc4dc9b030",
+								"type": "text"
+							},
+							{
+								"content": "## Faux",
+								"correct": true,
+								"answerId": "b3cf0053-0678-49f1-b8e6-317ddccc0db2",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "ffa47f7b-0cf7-4693-b633-2dc3da344795"
+			},
+			"data": {
+				"answers": {
+					"correct": "## Faux",
+					"incorrect": [
+						"## Vrai"
+					]
+				},
+				"doneText": "Continuer",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "<p>Non, c'est faux !</p>",
+					"correct": "C'est correct !",
+					"text": "<p>Les attentes en matière de genre sont préjudiciables aux hommes comme aux femmes, car les stéréotypes de genre limitent ce que les hommes pensent pouvoir faire eux aussi.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Entourez la bonne réponse",
+				"title": "Vrai ou faux ? Les attentes en matière de genre ne nuisent qu’aux femmes.",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "7debedff-587c-48bc-be2e-75fa000f0bc1",
+			"type": "circle-the-answer",
+			"subtype": "circle-the-answer",
+			"name": 6,
+			"displayIndex": 7,
+			"templateName": "Circle the answer",
+			"templateDescription": "",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"content": "Les stéréotypes de genre sont :",
+							"questionId": "62abc897-8a18-453e-98c1-9ce7cff630ce",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "## Des faits sur ce que sont les femmes et les hommes et sur ce dont ils sont capables.",
+								"correct": false,
+								"answerId": "28b54561-4989-4d5f-8698-7cc9e27b51b7",
+								"type": "text"
+							},
+							{
+								"content": "## Des croyances ou des généralisations largement répandues sur ce que sont les femmes et les hommes et ce dont ils sont capables.",
+								"correct": true,
+								"answerId": "3d76f16d-aca3-44c2-b868-346c7d22ff87",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "7debedff-587c-48bc-be2e-75fa000f0bc1"
+			},
+			"data": {
+				"answers": {
+					"correct": "## Des croyances ou des généralisations largement répandues sur ce que sont les femmes et les hommes et ce dont ils sont capables.",
+					"incorrect": [
+						"## Des faits sur ce que sont les femmes et les hommes et sur ce dont ils sont capables."
+					]
+				},
+				"doneText": "Continuer",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Pas tout à fait...",
+					"correct": "C'est correct !",
+					"text": "<p>Les stéréotypes sont des croyances ou des généralisations. Les stéréotypes de genre ont tendance à être nuisibles car ils limitent les capacités et les aspirations des femmes et des hommes.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Entourez la bonne réponse",
+				"title": "Les stéréotypes de genre sont :",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "90d96379-35e7-448c-8af5-0bb4f391216d",
+			"type": "chat",
+			"subtype": "one-of-three",
+			"name": 7,
+			"displayIndex": 8,
+			"templateName": "Chat",
+			"templateDescription": "",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"content": "## Vrai ou faux ? Les femmes s’occupent des enfants et devraient donc être les principales personnes à charge.",
+							"questionId": "a27c2658-81f7-4d88-b3c6-9e08a2213764",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "Vrai",
+								"correct": false,
+								"answerId": "b1974fe0-b332-4d79-a4f5-83d5dbafe3b7",
+								"type": "text"
+							},
+							{
+								"content": "Faux",
+								"correct": true,
+								"answerId": "0646d011-d289-4f7e-9979-a5787f628d1d",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "90d96379-35e7-448c-8af5-0bb4f391216d"
+			},
+			"data": {
+				"message": {
+					"responder": "Quelle est votre réponse ?",
+					"sender": "Votre amie demande",
+					"content": "## Vrai ou faux ? Les femmes s’occupent des enfants et devraient donc être les principales personnes à charge."
+				},
+				"answers": {
+					"correct": "Faux",
+					"incorrect": [
+						"Vrai"
+					]
+				},
+				"doneText": "Continuer",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "<p>Non, c'est faux !</p>",
+					"correct": "C'est correct !",
+					"text": "<p>Ceci est un exemple de stéréotype nuisible. Les femmes et les hommes sont tout aussi capables d'être la principale personne en charge.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Sélectionnez la bonne réponse",
+				"title": null,
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "333a52c1-fd50-4112-b035-a992903bfb09",
+			"type": "drag-to-match",
+			"subtype": "classify-three",
+			"name": 8,
+			"displayIndex": 9,
+			"templateName": "Drag to match",
+			"templateDescription": "",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<p><br/>Associez chaque image stéréotypée à sa description</p>",
+							"content": "fit_content_assets/public_sphere_sqpxsr.jpg",
+							"questionId": "45df1291-c716-47e9-bf16-04f6528b4101",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>A la maison, s'occuper de la famille et assumer la responsabilité des tâches domestiques.</p>",
+								"correct": false,
+								"answerId": "32f82f8d-b758-4da1-b908-d5f27841b808",
+								"type": "text"
+							},
+							{
+								"content": "Hors de la maison, aller travailler, socialiser, participer à la vie publique, assumer la responsabilité de gagner un revenu.",
+								"correct": true,
+								"answerId": "ea64a9aa-6907-4fd4-b588-49b955d5e3b8",
+								"type": "text"
+							}
+						]
+					},
+					{
+						"question": {
+							"category": "<p><br/>Associez chaque image stéréotypée à sa description</p>",
+							"content": "fit_content_assets/private_sphere_mhdios.jpg",
+							"questionId": "8678a3a7-1b09-414e-a1d0-f5e3b6ebae0e",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "Hors de la maison, aller travailler, socialiser, participer à la vie publique, assumer la responsabilité de gagner un revenu.",
+								"correct": false,
+								"answerId": "f3eee320-3ebb-4c76-9d05-412eb4c1ea7d",
+								"type": "text"
+							},
+							{
+								"content": "<p>A la maison, s'occuper de la famille et assumer la responsabilité des tâches domestiques.</p>",
+								"correct": true,
+								"answerId": "b7aab341-b8cf-466c-a054-1f820fa20d4f",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "333a52c1-fd50-4112-b035-a992903bfb09"
+			},
+			"data": {
+				"reject": false,
+				"list": [
+					{
+						"name": "Hors de la maison, aller travailler, socialiser, participer à la vie publique, assumer la responsabilité de gagner un revenu.",
+						"nameType": "text",
+						"image": "fit_content_assets/public_sphere_sqpxsr.jpg",
+						"imageType": "text"
+					},
+					{
+						"name": "<p>A la maison, s'occuper de la famille et assumer la responsabilité des tâches domestiques.</p>",
+						"nameType": "text",
+						"image": "fit_content_assets/private_sphere_mhdios.jpg",
+						"imageType": "text"
+					}
+				],
+				"doneText": "Continuer",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Pas tout à fait...",
+					"correct": "C'est correct !",
+					"text": "La **sphère privée** → la maison, s'occuper de la famille et assumer la responsabilité des tâches domestiques.\n\nLa **sphère publique** → hors de la maison, aller travailler, socialiser, s'engager dans la vie publique, assumer la responsabilité de gagner un revenu.",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Faites glisser les images vers leurs descriptions",
+				"title": "<p><br/>Associez chaque image stéréotypée à sa description</p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "010ae874-e0db-47b7-9eac-358007b9efa3",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 9,
+			"displayIndex": 10,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "",
+							"content": "Vrai ou faux ? Les femmes appartiennent à la sphère privée et les hommes à la sphère publique.",
+							"questionId": "4fd6c88b-62e3-4503-86ad-b1021795f872",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "Vrai",
+								"correct": false,
+								"answerId": "12c4da6a-06d4-490d-9ec2-31a2b321b983",
+								"type": "text"
+							},
+							{
+								"content": "Faux",
+								"correct": true,
+								"answerId": "3273bcae-e34e-4945-bd7c-a2deb5ed645f",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "010ae874-e0db-47b7-9eac-358007b9efa3"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 1,
+				"randomize": false,
+				"doneText": "Continuer",
+				"answers": [
+					{
+						"id": "807c7159-071d-40d3-9670-ae67ac7bdc48",
+						"content": "Vrai",
+						"correct": false
+					},
+					{
+						"id": "6ee10c9c-051b-4f2a-bf67-eeb651ff3cdf",
+						"content": "Faux",
+						"correct": true
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "<p>Non, c'est faux !</p>",
+					"correct": "C'est correct !",
+					"text": "<p>C’est un stéréotype nuisible. Les femmes participent avec succès à la vie publique, tout comme les hommes accomplissent avec succès les tâches domestiques à la maison. </p><p>Les femmes et les hommes ont leur place dans les deux domaines !</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Sélectionnez la bonne réponse",
+				"title": "Vrai ou faux ? Les femmes appartiennent à la sphère privée et les hommes à la sphère publique.",
+				"titleType": "text",
+				"subtitle": "",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "f2324428-2466-41a2-980e-125536e230df",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 10,
+			"displayIndex": 11,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<p>Choisissez une option.</p>",
+							"content": "<p class=\"text-sm\"><br>D'où recevons-nous des informations sur <br>le genre ?</p>",
+							"questionId": "323089dc-1994-4e99-8389-df0ee12699d0",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "Images des femmes et des hommes dans les médias",
+								"correct": false,
+								"answerId": "a08bb09f-d0de-43a1-9165-22650e2e98ee",
+								"type": "text"
+							},
+							{
+								"content": "Comment on parle des femmes et des hommes dans les médias",
+								"correct": false,
+								"answerId": "be16072b-774b-4777-a6c0-e236ddfc877e",
+								"type": "text"
+							},
+							{
+								"content": "Les rôles que jouent les femmes et les hommes dans les films et les publicités",
+								"correct": false,
+								"answerId": "717681a4-6aae-4001-bcea-478178c95cfa",
+								"type": "text"
+							},
+							{
+								"content": "Comment les membres de la famille parlent des femmes et des hommes",
+								"correct": false,
+								"answerId": "a1038df5-52a9-4dc0-9498-08721e457f6d",
+								"type": "text"
+							},
+							{
+								"content": "<p>Toutes les réponses sont vraies .</p>",
+								"correct": true,
+								"answerId": "650af68d-6350-4564-b3d0-dc08697ad150",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "f2324428-2466-41a2-980e-125536e230df"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 1,
+				"randomize": true,
+				"doneText": "Continuer",
+				"answers": [
+					{
+						"id": "a3ad2cc0-4066-41c8-b9d4-87f365ddc441",
+						"content": "Images des femmes et des hommes dans les médias",
+						"correct": false
+					},
+					{
+						"id": "5cccde0e-9f19-4c02-845b-5adffc9cbf7f",
+						"content": "Comment on parle des femmes et des hommes dans les médias",
+						"correct": false
+					},
+					{
+						"id": "01d23e5b-6316-4442-9540-9916d5e512c9",
+						"content": "Les rôles que jouent les femmes et les hommes dans les films et les publicités",
+						"correct": false
+					},
+					{
+						"id": "a98f4710-b55b-494e-a09c-73cffa1b9278",
+						"content": "Comment les membres de la famille parlent des femmes et des hommes",
+						"correct": false
+					},
+					{
+						"id": "6e61e29a-8be9-410c-ba59-354a9a9b9b0a",
+						"content": "<p>Toutes les réponses sont vraies .</p>",
+						"correct": true
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Pas tout à fait...",
+					"correct": "C'est correct !",
+					"text": "Nous recevons des informations sur le genre de tous les éléments précédents.",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Sélectionnez la bonne réponse",
+				"title": "<p class=\"text-sm\"><br>D'où recevons-nous des informations sur <br>le genre ?</p>",
+				"titleType": "text",
+				"subtitle": "<p>Choisissez une option.</p>",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "cd0d3890-3f25-44ce-8802-d1ca9b07b343",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 11,
+			"displayIndex": 12,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "",
+							"content": "<p>Vrai ou faux ? La socialisation de genre est le processus par lequel nous apprenons à jouer notre rôle de fille ou de garçon dès le plus jeune âge.</p>",
+							"questionId": "93f06d06-be48-48b2-8baa-ccbfa9ddc7b7",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "Vrai",
+								"correct": true,
+								"answerId": "9dc31898-b335-4a03-a92f-5aa7085a355f",
+								"type": "text"
+							},
+							{
+								"content": "Faux",
+								"correct": false,
+								"answerId": "6a20bf7e-cb09-4a25-ace7-ae4c4f7a9b92",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "cd0d3890-3f25-44ce-8802-d1ca9b07b343"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 1,
+				"randomize": false,
+				"doneText": "Continuer",
+				"answers": [
+					{
+						"id": "18610785-583c-4dc3-9c23-280e5d918a47",
+						"content": "Vrai",
+						"correct": true
+					},
+					{
+						"id": "9e32c5ca-2808-4115-b064-c96f9051738e",
+						"content": "Faux",
+						"correct": false
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "<p>Non, c'est vrai !</p>",
+					"correct": "C'est correct !",
+					"text": "<p>Nous apprenons tous à jouer le rôle de fille ou de garçon dès le plus jeune âge. Ce processus d’apprentissage est appelé la socialisation de genre.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Sélectionnez la bonne réponse",
+				"title": "<p>Vrai ou faux ? La socialisation de genre est le processus par lequel nous apprenons à jouer notre rôle de fille ou de garçon dès le plus jeune âge.</p>",
+				"titleType": "text",
+				"subtitle": "",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "0c84303e-a3e1-4f1c-95a6-05082b9e3fdf",
+			"type": "circle-the-answer",
+			"subtype": "circle-the-answer",
+			"name": 12,
+			"displayIndex": 13,
+			"templateName": "Circle the answer",
+			"templateDescription": "",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"content": "<p>Vrai ou faux ? Il est impossible de changer les idées nuisibles sur le genre telles que nous les avons apprises dès notre plus jeune âge.</p>",
+							"questionId": "c2c09c63-fd4a-403d-86b2-f7e0435a8ea8",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "## Vrai",
+								"correct": false,
+								"answerId": "22037e94-1f53-415f-9979-e4ed0a3044d5",
+								"type": "text"
+							},
+							{
+								"content": "## Faux",
+								"correct": true,
+								"answerId": "875820bb-e1ea-4231-b38f-146f2849f321",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "0c84303e-a3e1-4f1c-95a6-05082b9e3fdf"
+			},
+			"data": {
+				"answers": {
+					"correct": "## Faux",
+					"incorrect": [
+						"## Vrai"
+					]
+				},
+				"doneText": "Continuer",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "<p>Non, c'est faux !</p>",
+					"correct": "<p>C'est correct !</p>",
+					"text": "<p>Comme Bladimir dans la vidéo, nous <strong>pouvons</strong> changer les idées nuisibles sur le genre, même si nous les avons assimilées dès notre plus jeune âge. </p><p>Nous pouvons revoir nos suppositions et nos attentes à l’égard des hommes et des femmes.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Entourez la bonne réponse",
+				"title": "<p>Vrai ou faux ? Il est impossible de changer les idées nuisibles sur le genre telles que nous les avons apprises dès notre plus jeune âge.</p>",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "d8b062e5-0af4-43a2-9c7e-06de641e47c9",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 13,
+			"displayIndex": 14,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<p></p>",
+							"content": "<p>Après avoir grandi en entendant les mêmes choses sur les femmes et en voyant d’autres femmes faire ces choses, que se passe-t-il ?</p>",
+							"questionId": "2010bf35-3f75-463f-98d8-a5ad04a2fd97",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>Vous commencez à croire ces choses sur vous-même. Vous intériorisez ces croyances.</p>",
+								"correct": true,
+								"answerId": "f9224239-19f1-4372-9600-c0146eac5057",
+								"type": "text"
+							},
+							{
+								"content": "<p>Rien. Vous n'êtes pas affectée par ce que les autres vous disent.</p>",
+								"correct": false,
+								"answerId": "bc02ecba-7a76-428f-a654-fa8375dec272",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "d8b062e5-0af4-43a2-9c7e-06de641e47c9"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 2,
+				"randomize": true,
+				"doneText": "Continuer",
+				"answers": [
+					{
+						"id": "ad83e3b3-01aa-4141-b3d9-da2223f78682",
+						"content": "<p>Vous commencez à croire ces choses sur vous-même. Vous intériorisez ces croyances.</p>",
+						"correct": true
+					},
+					{
+						"id": "1c2c11a6-df3d-48f6-a7aa-621cb08fefb2",
+						"content": "<p>Rien. Vous n'êtes pas affectée par ce que les autres vous disent.</p>",
+						"correct": false
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Pas tout à fait...",
+					"correct": "C'est correct !",
+					"text": "<p>Lorsque vous êtes entourée de gens qui vous disent les mêmes choses et que vous voyez d’autres femmes faire ces choses dans les médias et dans la vraie vie, vous commencez généralement à croire ces choses à votre sujet : vous les intériorisez.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Sélectionnez la bonne réponse",
+				"title": "<p>Après avoir grandi en entendant les mêmes choses sur les femmes et en voyant d’autres femmes faire ces choses, que se passe-t-il ?</p>",
+				"titleType": "text",
+				"subtitle": "<p></p>",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "3ab30612-e66b-4b80-bca3-1a14f52c08b3",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 14,
+			"displayIndex": 15,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "",
+							"content": "<p>Vrai ou faux ? L’une des pires expressions de l’inégalité entre les sexes prend la forme de la violence contre les femmes et les filles.</p>",
+							"questionId": "660e5421-64fe-4f17-b69a-189e2887b405",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "Vrai",
+								"correct": true,
+								"answerId": "cf9461a7-d277-4af9-aaa3-13c2ce96f056",
+								"type": "text"
+							},
+							{
+								"content": "Faux",
+								"correct": false,
+								"answerId": "55be1ca8-c806-49d2-8e61-550eb3b21476",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "3ab30612-e66b-4b80-bca3-1a14f52c08b3"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 1,
+				"randomize": false,
+				"doneText": "Continuer",
+				"answers": [
+					{
+						"id": "0d709522-fe41-4ba8-8541-24d33311a77b",
+						"content": "Vrai",
+						"correct": true
+					},
+					{
+						"id": "ece7e318-e65c-49d7-8dde-4914e6f2bb3c",
+						"content": "Faux",
+						"correct": false
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "<p>Non, c'est vrai.</p>",
+					"correct": "C'est correct !",
+					"text": "<p>L’une des pires expressions de l’inégalité entre les genres prend la forme de la violence contre les femmes et les filles. C’est ce qu’on appelle aussi la violence basée sur le genre.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Sélectionnez la bonne réponse",
+				"title": "<p>Vrai ou faux ? L’une des pires expressions de l’inégalité entre les sexes prend la forme de la violence contre les femmes et les filles.</p>",
+				"titleType": "text",
+				"subtitle": "",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "1f384b45-1887-4c0d-960d-25f775b5f71e",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 15,
+			"displayIndex": 16,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<br/> Choisissez tout ce qui correspond.",
+							"content": "<p>Qu’est-ce qui peut rendre difficile pour les femmes de travailler et de gagner un revenu ? </p>",
+							"questionId": "8d56218c-1ca4-4e75-9443-e657fe5971d6",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>Responsabilités de garde d'enfants</p>",
+								"correct": true,
+								"answerId": "751918ed-a167-4b8a-8f6e-149f3a1900c6",
+								"type": "text"
+							},
+							{
+								"content": "<p>Travaux ménagers non rémunérés</p>",
+								"correct": true,
+								"answerId": "c4147451-bdab-4c93-95b7-ff294bd45fb2",
+								"type": "text"
+							},
+							{
+								"content": "<p>Des choix de carrière restreints</p>",
+								"correct": true,
+								"answerId": "79a23bd4-4b5d-4b55-b41e-f20a155b076c",
+								"type": "text"
+							},
+							{
+								"content": "Trop d'opportunités",
+								"correct": false,
+								"answerId": "fdde7b96-b019-46ad-a6a9-462a0a00757f",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "1f384b45-1887-4c0d-960d-25f775b5f71e"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 3,
+				"randomize": true,
+				"doneText": "Continuer",
+				"answers": [
+					{
+						"id": "6f04bd12-313a-4a5b-b169-b554861ce284",
+						"content": "<p>Responsabilités de garde d'enfants</p>",
+						"correct": true
+					},
+					{
+						"id": "efdfbb0b-9ae9-4828-8922-c00195aa5496",
+						"content": "<p>Travaux ménagers non rémunérés</p>",
+						"correct": true
+					},
+					{
+						"id": "62064cec-ec04-4565-aea9-2a595bb636cc",
+						"content": "<p>Des choix de carrière restreints</p>",
+						"correct": true
+					},
+					{
+						"id": "4793a606-ae9f-4ef9-8d9e-6f2b362d91ac",
+						"content": "Trop d'opportunités",
+						"correct": false
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Pas tout à fait...",
+					"correct": "C'est correct !",
+					"text": "<p>Voici tous les obstacles à  l'emploi et au revenu en tant que femme :</p><ul><li><p>Responsabilités de garde d'enfants</p></li><li><p>Travaux ménagers non rémunérés</p></li><li><p>Des choix de carrière restreints.</p></li></ul>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Sélectionnez les bonnes réponses",
+				"title": "<p>Qu’est-ce qui peut rendre difficile pour les femmes de travailler et de gagner un revenu ? </p>",
+				"titleType": "text",
+				"subtitle": "<br/> Choisissez tout ce qui correspond.",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "3341ef49-1b97-4935-a7a8-9c3ddb28359b",
+			"type": "chat",
+			"subtype": "one-of-three",
+			"name": 16,
+			"displayIndex": 17,
+			"templateName": "Chat",
+			"templateDescription": "",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"content": "<h2>Les femmes gagnent-elles généralement autant que les hommes ?</h2>",
+							"questionId": "f229dfcc-5a3f-40df-a449-94ef1d0032ef",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>Oui, pour le même travail, le salaire est toujours égal.</p>",
+								"correct": false,
+								"answerId": "40755fd7-d13c-4ecb-a987-0480aee0879d",
+								"type": "text"
+							},
+							{
+								"content": "<p>Malgré les lois sur l'égalité des genres dans plusieurs pays, les femmes ne gagnent en général qu'une partie de ce que gagnent les hommes.</p>",
+								"correct": true,
+								"answerId": "54a4e250-5823-48a8-9a64-97d97c5533d0",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "3341ef49-1b97-4935-a7a8-9c3ddb28359b"
+			},
+			"data": {
+				"message": {
+					"responder": "Quelle est votre réponse ?",
+					"sender": "Votre amie demande",
+					"content": "<h2>Les femmes gagnent-elles généralement autant que les hommes ?</h2>"
+				},
+				"answers": {
+					"correct": "<p>Malgré les lois sur l'égalité des genres dans plusieurs pays, les femmes ne gagnent en général qu'une partie de ce que gagnent les hommes.</p>",
+					"incorrect": [
+						"<p>Oui, pour le même travail, le salaire est toujours égal.</p>"
+					]
+				},
+				"doneText": "Continuer",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Pas tout à fait...",
+					"correct": "C'est correct !",
+					"text": "<p>Partout dans le monde, les femmes ne gagnent en général   qu'une fraction de ce que gagnent les hommes.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Sélectionnez la bonne réponse",
+				"title": "",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "bf3bc93d-d9ba-42e1-b3a3-9a1e0b6d2573",
+			"type": "categorise",
+			"subtype": "true-or-false",
+			"name": 17,
+			"displayIndex": 18,
+			"templateName": "Categorize",
+			"templateDescription": "Drag to the correct category",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<p>La vie des femmes se détériore-t-elle ou s'améliore-t-elle généralement lorsqu'elles entrent dans la sphère publique et travaillent ?</p>",
+							"content": "<br>\n<p>Pire ou mieux ?</p>",
+							"questionId": "5f4f5354-9c78-4d31-8c7a-ad2bf25c9c90",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>Se détériore</p>",
+								"correct": false,
+								"answerId": "e714344d-fc9f-4c88-a96d-084f7361f220",
+								"type": "text"
+							},
+							{
+								"content": "<p>S’améliore</p>",
+								"correct": true,
+								"answerId": "2c0c5815-ff5b-4a01-838b-3d37553df281",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "bf3bc93d-d9ba-42e1-b3a3-9a1e0b6d2573"
+			},
+			"data": {
+				"buttonText": "<p>La vie des femmes se détériore-t-elle ou s'améliore-t-elle généralement lorsqu'elles entrent dans la sphère publique et travaillent ?</p>",
+				"categories": [
+					{
+						"text": "<p>Se détériore</p>",
+						"correct": false
+					},
+					{
+						"text": "<p>S’améliore</p>",
+						"correct": true
+					}
+				],
+				"doneText": "Continuer",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "<p>Non, c'est faux !</p>",
+					"correct": "C'est correct !",
+					"text": "<p>La vie des femmes tend généralement à s'améliorer, pour de nombreuses raisons, lorsqu'elles entrent dans la sphère publique pour travailler.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Faites glisser vers la bonne catégorie",
+				"title": "<br>\n<p>Pire ou mieux ?</p>",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "8a10f292-3514-4a12-be42-bb5dca1bc563",
+			"type": "image-gallery",
+			"subtype": "text-gallery",
+			"name": 18,
+			"displayIndex": 19,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "8a10f292-3514-4a12-be42-bb5dca1bc563"
+			},
+			"data": {
+				"prompt": "Swipe to continue",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": null,
+						"caption": "<h1 class=\"text-xl\"><strong>Vous avez terminé le quiz !</strong></h1><h1 class=\"text-xl\"><strong>Avant de partir, dites-nous ce que vous pensez de ce cours.</strong></h1>"
+					}
+				],
+				"doneText": "<p>Continuer</p>",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "1fad5d22-d0fd-4af8-b296-e0867f5e3e2c",
+			"type": "slider-survey",
+			"subtype": "slider",
+			"name": 19,
+			"displayIndex": 20,
+			"templateName": "Slider",
+			"templateDescription": "Gather numerical feedback",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "1fad5d22-d0fd-4af8-b296-e0867f5e3e2c"
+			},
+			"data": {
+				"slider": {
+					"min": 1,
+					"max": 5,
+					"prefix": "",
+					"suffix": "",
+					"increment": 1,
+					"decimals": 0,
+					"labels": 5,
+					"minLabel": "<p>Pas du tout utile</p>",
+					"maxLabel": "<p>Très utile </p>"
+				},
+				"prompt": "<p class=\"text-transform-uppercase\">Faites glisser pour sélectionner une réponse</p>",
+				"question": {
+					"min": null,
+					"content": "<p>Dans quelle mesure ce cours vous a-t-il été utile ?</p>",
+					"contentType": "html",
+					"id": "ebf7f8c0-ab2d-930c-05ad-bf7c1a872a17"
+				},
+				"doneText": "Continue",
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": null
+			}
+		},
+		{
+			"id": "3a9fec30-fda8-462e-9df5-6bf9b3357dcb",
+			"type": "multiple-choice-survey",
+			"subtype": "yes-no",
+			"name": 20,
+			"displayIndex": 21,
+			"templateName": "Survey",
+			"templateDescription": "Ask a multiple choice question",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "3a9fec30-fda8-462e-9df5-6bf9b3357dcb"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 1,
+				"randomize": false,
+				"answers": [
+					{
+						"id": "20bd150f-8a4d-e5ef-64a2-5367e301b648",
+						"content": "<p>Oui</p>"
+					},
+					{
+						"id": "793941cf-3d0a-b78e-56c0-130cebf3cd38",
+						"content": "<p>Non</p>"
+					}
+				],
+				"prompt": "<p class=\"text-transform-uppercase\">Sélectionnez la bonne réponse</p>",
+				"question": {
+					"min": null,
+					"content": "<p>Recommanderiez-vous ce cours à une amie ?</p>",
+					"contentType": "text",
+					"id": "908f1fdd-fb3f-2e6b-94b6-cac495006e54"
+				},
+				"doneText": "Continue",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "3b683e7c-833e-4ccf-8d80-14dbfb72a4e7",
+			"type": "free-text-survey",
+			"subtype": "free-text",
+			"name": 21,
+			"displayIndex": 22,
+			"templateName": "Free text",
+			"templateDescription": "Free text input for user feedback",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "3b683e7c-833e-4ccf-8d80-14dbfb72a4e7"
+			},
+			"data": {
+				"prompt": "<p class=\"text-transform-uppercase\"></p>",
+				"question": {
+					"min": 0,
+					"content": "<p>Veuillez partager tout autre commentaire sur le cours en tapant et en écrivant dans la case ci-dessous.</p><p><strong>Nous vous remercions !</strong></p>",
+					"contentType": "html",
+					"id": "3b7df36b-a46b-cfcb-859b-3e0fca521924"
+				},
+				"doneText": "<p>Continuer</p>",
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": null
+			}
+		},
+		{
+			"id": "8b494deb-2928-4e4a-9ce5-2d2cbf67bcef",
+			"type": "image-gallery",
+			"subtype": "text-gallery",
+			"name": 22,
+			"displayIndex": 23,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "8b494deb-2928-4e4a-9ce5-2d2cbf67bcef"
+			},
+			"data": {
+				"prompt": "Faites glisser pour continuer",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": "fit_content_assets/SCE_logo_transparent_o6gskg.png",
+						"caption": "<p></p>"
+					},
+					{
+						"image": "fit_content_assets/UN_Women_partnership_logo_blue_zhmr27.png",
+						"caption": "<p></p>"
+					},
+					{
+						"image": "fit_content_assets/UNW_3_rq34rn.png",
+						"caption": "<p></p>"
+					}
+				],
+				"doneText": "Continuer",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "863e45d9-99ce-49dc-a31f-4531352e6ff0",
+			"type": "exit",
+			"subtype": "default",
+			"name": 23,
+			"displayIndex": 24,
+			"templateName": "Exit Lesson",
+			"templateDescription": "",
+			"permanent": true,
+			"metadata": {
+				"questions": [],
+				"slideId": "863e45d9-99ce-49dc-a31f-4531352e6ff0"
+			},
+			"data": {
+				"content": "<h2>Vous avez terminé ce cours.</h2><p><br/>Crédit photo : ONU Femmes/Ruhani Kaur.</p>",
+				"buttonText": "Quitter la leçon",
+				"title": "Félicitations !",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": null
+			}
+		}
+	],
+	"title": "Quiz de cours",
+	"index": 0,
+	"scorm": true,
+	"id": "66d61182905a65ae831402d7"
+}

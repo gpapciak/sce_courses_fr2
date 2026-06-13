@@ -1,0 +1,581 @@
+{
+	"config": {
+		"background": "fit_content_assets/UN_Woman_Background_wvnnci.jpg",
+		"colors": {
+			"background": "#FFFFFF",
+			"experimental": false,
+			"text": "#19486A"
+		},
+		"enableCustomCSS": true,
+		"customCSS": "@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\n/* EDIT THE “MAIN COLORS” BELOW TO APPLY YOUR ORGANISATION’S COLORS */\n/* Add your primary, secondary and tertiary colours by typing colour names such as \"white\" etc. or by replacing the hex color codes below. */\n:root {\n  --primary-palette-colour: #FFFFFF;\n  --secondary-palette-colour: #FFFFFF;\n  --primary-font-colour: #19486A;\n  --secondary-font-colour: #19486A;\n}\n\n/* No need to touch the code below*/\n#slides-view, #slides-view-inner, #lesson-menu {\n  color: var(--secondary-font-colour) !important;\n  background-color: var(--secondary-palette-colour) !important;\n}\n/*/ Buttons /*/\n.btn.btn-muted,\n.btn.btn-solid,\n.btn.btn-primary {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n.btn.btn-muted.__active,\n.btn.btn-muted:hover,\n.btn.btn-solid.__active,\n.btn.btn-solid:hover,\n.btn.btn-primary__active,\n.btn.btn-primary:hover {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n  filter: brightness(90%);\n}\n/* exclude game memory */\n.slide-game-memory .game-tiles .btn.btn-solid {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/ Header & Slides /*/\n/*/ Corner Box /*/\n#lesson-header-nav {\n  background: #00000040;\n  color: #fff;\n}\n/*/ Menu Button /*/\n#lesson-header-nav-menu-btn {\n  border-left: 1px solid var(--secondary-palette-colour);\n}\n/*/ Line at the Top/*/\n#lesson-header-title-content {\n  border-bottom: 1px solid var(--secondary-font-colour);\n  color: var(--secondary-font-colour);\n}\n/*/ Progress Bar /*/\n#indicator {\n  background-color: #00000040;\n  color: var(--primary-palette-colour);\n}\n/*/ Line at the bottom/*/\n#slides {\n  border-bottom: 1px solid var(--secondary-font-colour);\n}\n/*/ Image Background Color When You Zoom in/*/\n.pswp__item {\n  background: var(--primary-palette-colour);\n}\n\n/*/----- Multiple Choice Slides ------/*/\n/*/Multiple Choice Slides Selected Button/*/\n.selectable.active .btn {\n  background-color: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Incorrect/*/\n.slide-multiple-choice-game.state-complete .selectable.incorrect .btn {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Correct/*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/-----------------------------------/*/\n\n/*/Chat Bubble on selected/*/\n.slide-chat.show-msg-true .message--answer.active {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/Chat Bubble, the Pointy Part/*/\n.slide-chat.show-msg-true .message--answer.active:after {\n  border-color: var(--primary-palette-colour) transparent transparent;\n}\n/*/Expandable List/*/\n.slide-expandable-list .item.active .item-button,\n.slide-expandable-list .item.active .item-button:after {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n\n@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\nh1 {\nfont-family: 'Mulish', sans-serif;\n}\n\n\n/*Line at top of the screen*/\n#lesson-header-title-content {\n  border-bottom: 3px solid  transparent;\n  color: #fff;\n}\n\n#lesson-header-nav-menu-btn {\nborder-left: 1px solid #C5192D;\n}\n\n/*Header block colour*/\n#lesson-header  {\n   background: #C5192D;\n   box-shadow: 0px 12px 10px -10px rgba(0,0,0,0.4);\n}\n\n/*Progress Bar*/\n#indicator {\n  background: #19486A;\n  color: #DDA63A;\n}\n  \n/*Top right rectangle*/\n#lesson-header-nav {\n color: #C5192D; \nbackground: #fff;\n  -webkit-clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\n  clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\nfont-size: 85%;\n  height: 120%;\n  width: auto;\n  font-weight: bold;\n  margin-right: 10px;\n   padding: 10px;\n  padding-left: 0px;\n  margin-top: -5px;\n  margin-left: 10px;\nmargin-bottom: -5px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted {\n color: #fff; \n background: #C5192D;\n border-radius: 0px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted:hover {\n color: #19486A; \n background: #DDA63A;\n border-radius: 0px;\n  opacity: 1;\n}\n\n/*Multiple Choice Front Block*/\n/*Also Controls Exit Lesson Button*/\n/*Also Controls Title Slide Button*/\n.btn.btn-solid {\n  background: #0A97D9;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n.btn.btn-solid:hover {\n  background: #19486A;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n/*Multiple Choice Selected Answer*/\n.selectable.active .btn {\n  background: #628086; \n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Multiple Choice Reveal Correct Answer*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background-color: #0A97D9;\n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Image Slider*/\n.slide-image-slider .style-default .caption-content {\n  background: #C5192D;\n\n  color: #fff;\n\n}\n\n.slide-image-slider .style-dark .caption-content {\n  background-color: #19486A; \n  color: #fff;\n  border-radius: 0px;\n \n}\n\n.slide-image-slider .style-light .caption-content {\n  background-color: #DDA63A; \n  color: #fff;\n  border-radius: 0px;\n  \n}\n\n.slide-scratch-to-reveal.state-touched .btn-replay {\n    background: ;\n}\n\n.btn.btn-solid .btn-block {\n  color: #86BC25; \n  background: #ffffff00;\n  border: 5px solid #86BC25;\n  border-radius: 8px;\n}\n\n.slide-expandable-list .item-button:after {\ncolor: #fff;\n}\n\n.slide-expandable-list .item.active .item-button:after {\nbackground: none;\n  color: #fff;\n}\n\n/*Expandable List (Accordion)*/\n.slide-expandable-list .btn.btn-solid {\n   background-color: #DDA63A;\n  \n   color: #fff;\n   border-radius: 0px;\n  margin-bottom: 3px;\n}\n\n/*Expandable List (Accordion)*/\n .slide-expandable-list .item.active .item-button {\n   background: #C5192D;\n  \n   color: #fff;\n   border-radius: 0px;\n}\n\n/* Backside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title, .slide-reveal .btn-reveal-desc {\n  background:#003B5D;\n  \n  color: #fff;\n  border-radius: 0px;\n}\n\n/* Frontside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title {\n  background: #C5192D;\n  color: #fff;\n  border-radius: 0px;\n}\n\n/*Connect Template*/\n.slide-connect .connect-box {\n  font-weight: bold;\n  background:  #fff;\n  border: 3px solid #003B5D;\n  border-radius: 5px;\n  color: #003B5D;\n}\n\n.slide-connect .connect-box.complete {\n  background: #C5192D;\n  border: 3px solid #fff;\n  color: #fff;\n}\n  \n/*Image Gallery Dots (not visited)*/\n.slide-image-gallery .pagination .dot {\n background:#003B5D;\n  border-radius: 2px;\n  color:  #fff;\n}\n\n/*Image Gallery Dots (visited)*/\n.slide-image-gallery .pagination .dot.active {\n  background: #fff;\n  border-radius: 10px;\n  color:  #C5192D;\n    animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*(background is the fill in, color is the outline, opposite for non-active)*/ \n\n\n.slide-image-waypoints .next-wp {\n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n.slide-image-waypoints .prev-wp  { \n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n/*Chat Multiple Choice*/\n/*Left Screen*/\n.slide-chat .chat-msg.pull-left {\n  background:#003B5D;\n  color: #fff;\n}\n\n/*Right Screen*/\n.slide-chat .message--answer {\n  background: #C5192D;\n  color: #fff;\n  border: 2px solid #fff;\n}\n\n.slide-chat.show-msg-true .message--answer.active {\nbackground: #fff;\n  border: 2px solid #C5192D;\ncolor: #C5192D;\n}\n\n/*Incorrect Answer*/ \n.slide-chat.state-complete .chat-msg.incorrect {\n   background: #2b2b2b;\n  color: #fff;\n}\n\n/*Correct Answer*/ \n.slide-chat.state-complete .chat-msg.correct {\n  background: #C5192D;\n  color: #fff;\n  border: 3px solid #fff;\n}\n.slide-chat .message--question:after {\nborder-color: rgba(0, 59, 93,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat .message--answer:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n.slide-chat.state-complete .chat-msg.correct:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-game-true-or-false .game-statement {\n  \tbackground: #C5192D;\n  \n    border-radius: 0px;\n  \tcolor: #fff;\n}\n\n/*External URL*/\n.slide-url .exit-btn {\n  background: #433a6f;\n  color: #fff;\n}\n\n/*Comparison*/\n   /*Bar*/ .slider .slider-knob {\n     background: #C5192D;\n}\n\n/*Knob (top)*/ .slider .slider-knob::before {\n   Background: #fff;\n   Border: 1px solid #C5192D;\nanimation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*Knob (bottom)*/ .slider .slider-knob::after {\n   Background: #fff;\n   Border: 1px solid #C5192D;\n  animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n.quote.quote-dk .quote-bg {\nbackground: #003B5D;\n  opacity: 1;\n}\n\n\n.slide-ratio .ratio-bar-container {\nbackground: #C5192D;\n  color: #C5192D;\n}\n\n/*Memory Game*/\n.slide-game-memory .game-tiles .btn.btn-solid {\nbackground: #C5192D;\nborder: 2px solid #fff;\nborder-radius: 0px;\n  color: #fff;\n}\n\n.slide-game-memory .tile.active .tile-back {\nbackground: #fff;\nborder: 2px solid #C5192D;\nborder-radius: 0px;\ncolor: #003b5d;\n}\n/*LIKERT SURVEY TEMPLATE*/\n/*Numbers under bar*/\n.slide-slider-survey .slider-label {\ncolor: #00313c;\nfont-weight: bold;\n}\n\n.slide-slider-survey .slider-bar{\nbackground: #00313c;\n}\n\n/*Instruction over the bar*/\n.slider-knob-value.text-md.text-nowrap {\nbackground: #C5192D;\n  color: #fff;\nfont-size: 18px;\n}\n\n\n/*Circle*/\n.slide-slider-survey .slider-knob-input {\nbackground: #fff;\n  border: 2px solid #C5192D;\n}\n\n/*Left legend*/\n.slider-label-min.pull-left {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n/*Right legend*/\n.slider-label-max.pull-right {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n.slide-slider-survey .slider-notch::before {\nbackground: #00313c;\n}\n\n.slide-slider-survey .slider-notch::after {\nbackground: #00313c;\n}\n\n\n.slide-speech-bubble .quote.pull-left.quote-dk:after {\n    content: \"\";\n    position: absolute;\n    top: 100%;\n    border-style: solid;\n    border-color: rgba(25,72,106,1) transparent transparent;\n    right: auto;\n    left: 22%;\n    border-width: 20px 20px 20px 0;\n}\n\n@keyframes pulse {\n0% {\ntransform: scale(0.95);\n}\n\n90% {\ntransform: scale(1);\nbox-shadow: 0 0 0 4px #DDA63A;\n}\n\n100% {\ntransform: scale(0.95);\n}\n}\n  \n.slide-video .slide-footer .slide-footer-prompt-content {\ncolor: #fff;\n}",
+		"direction": "ltr",
+		"disableInteractionSummary": true,
+		"disableLessonScore": false,
+		"hasAnswerFeedback": true,
+		"hasScormExitButton": false,
+		"preventLogoutOnExit": false,
+		"indicator": true,
+		"logo": "fit_content_assets/SCE_logowhite_auvz0l.png",
+		"minimumScore": 0,
+		"pageNumbers": true,
+		"pagination": false,
+		"soundDisabled": false,
+		"language": "fr"
+	},
+	"slides": [
+		{
+			"id": "c667837b-76f7-4e29-9915-ff2050c8fda7",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 0,
+			"displayIndex": 1,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "c667837b-76f7-4e29-9915-ff2050c8fda7"
+			},
+			"data": {
+				"prompt": "Faites glisser votre doigt vers le haut pour voir plus",
+				"items": [
+					{
+						"content": "fit_content_assets/E79A3142-1000v2_ydwaup.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "",
+						"caption": "<h1><strong>Le pouvoir de la solidarité</strong></h1>",
+						"imagePosition": "Cover",
+						"captionStyle": "Default"
+					}
+				],
+				"arrows": true,
+				"doneText": "Continuer",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "641320ee-c3fc-460f-aab6-55fbf6cc16b5",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 1,
+			"displayIndex": 2,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "641320ee-c3fc-460f-aab6-55fbf6cc16b5"
+			},
+			"data": {
+				"prompt": "Faites glisser votre doigt vers le haut pour voir plus",
+				"items": [
+					{
+						"content": "",
+						"contentType": "image",
+						"position": "Middle",
+						"color": "#ffffff",
+						"caption": "## Examinons quelques-uns des concepts que nous avons appris, appliqués dans la vie de leadeuses féministes.",
+						"imagePosition": "Middle",
+						"captionStyle": "Dark"
+					},
+					{
+						"content": "",
+						"contentType": "image",
+						"position": "Middle",
+						"color": "#ffffff",
+						"caption": "# Rencontrez **Ana Rosa**, <br/>une leadeuse féministe déplacée à l'intérieur du pays en Colombie.",
+						"imagePosition": "Middle",
+						"captionStyle": "Dark"
+					},
+					{
+						"content": "",
+						"contentType": "image",
+						"position": "Middle",
+						"color": "#ffffff",
+						"caption": "<h2>Ana Rosa travaille dans le département « genre » d'une organisation locale à El Choco, en Colombie.</h2><h2>L’ambition d’Ana Rosa est de travailler pour d’autres femmes. </h2><h2>Elle se considère comme une femme forte et une battante.</h2>",
+						"imagePosition": "Middle",
+						"captionStyle": "Dark"
+					},
+					{
+						"content": "",
+						"contentType": "image",
+						"position": "Middle",
+						"color": "#ffffff",
+						"caption": "## En regardant la vidéo suivante, **faites attention à la manière dont elle soutient les autres femmes et à ce qui la motive.**",
+						"imagePosition": "Middle",
+						"captionStyle": "Dark"
+					}
+				],
+				"arrows": true,
+				"doneText": "Continuer",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "c1b3c0bf-6ef1-4a74-b8a1-e13484955fcf",
+			"type": "video",
+			"subtype": "default",
+			"name": 2,
+			"displayIndex": 3,
+			"templateName": "Single video",
+			"templateDescription": "Play a video",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "c1b3c0bf-6ef1-4a74-b8a1-e13484955fcf"
+			},
+			"data": {
+				"prompt": "Regardez la vidéo pour continuer",
+				"url": "fit_content_assets/LE_Mod2_VID01_FR_Compressed_hge9el.mp4",
+				"streamUrl": null,
+				"showSkipButton": false,
+				"stream": false,
+				"autoplay": false,
+				"autoprogress": false,
+				"duration": 133.502676,
+				"doneText": "Continuer",
+				"title": "[Ana Rosa]",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "e85e06f6-8156-4f9a-9cb0-c7a575efe0b2",
+			"type": "scrolling-media",
+			"subtype": "scrolling-media",
+			"name": 3,
+			"displayIndex": 4,
+			"templateName": "Scrolling mix",
+			"templateDescription": "Display long form content of any type",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "e85e06f6-8156-4f9a-9cb0-c7a575efe0b2"
+			},
+			"data": {
+				"content": [
+					{
+						"content": "<h2>[Ana Rosa est membre de la commission pour l’égalité des genres de la plus grande collectivité territoriale afro-colombienne du Chocó : COCOMACIA] </h2><h2>Merci de m’avoir invitée. Je suis Ana Rosa Heredia Cuesta. Je viens de Bojayá, d’une communauté appelée San José de las Calles.<br/></h2><h2>Depuis que j'ai été déplacée de force, je travaille à Cocomacia dans la section « genre » qui travaille pour les droits des femmes.</h2><h2>Je suis une femme forte, une battante et mon ambition est de travailler pour d’autres femmes.</h2><h2>[Quel a été l'impact du conflit armé et des déplacements sur les femmes dans leurs communautés ?] </h2><h2>Elles sont déplacées, au fur et à mesure, parce que la violence au sein de la communauté est très forte. Alors, qu'allons-nous faire ? </h2><h2>Pour ce qui est de la situation des femmes déplacées, nous allons les chercher au bord de la rivière, mais nous n'avons pas d’endroit où les emmener, pas de refuge où les reloger. S’il existe une agence prête à s'engager à travailler avec nous et à nous aider à mettre en place ce refuge où les femmes pourraient séjourner, s’il y a une personne prête à nous donner un coup de main pour cela. Nous voulons avoir une maison, un abri pour les femmes de la rivière Atrato dans le Chocó, afin qu’elles puissent disposer d’un endroit où loger lorsqu’elles sont déplacées. </h2><h2>Après la maison, l’abri, nous avons besoin d’un bateau rapide. Avec un bateau de ce type, chaque fois qu'une crise survient dans les communautés, nous pouvons nous rendre rapidement sur place et ramener la personne malade ou ces femmes et les mettre en sécurité ici.</h2><h2>[Intervieweur] Parce qu’en fin de compte, nous sommes toutes des femmes et nous devons nous entraider.</h2><h2>[AR] Nous devons continuer : la plupart des femmes n’ont pas de mari parce qu’ils ont été tués.</h2><h2>[intervieweur] Et beaucoup d’entre elles ont des maris, mais c’est comme si elles n’en avaient pas parce qu’elles doivent s’occuper seules de leurs enfants, même si elles vivent avec leur mari.</h2><h2>[AR] Oui, c’est ce qui se passe.</h2><h2>[En cas de crise, comment la Commission Genre de la COCOMACIA réagit-elle ?] </h2><h2>Nous commençons par leur demander si elles ont une famille, un endroit où vivre, un logement ou non. Pour celles qui n’ont pas d’endroit où loger, j’ai dû les amener chez moi. Elles sentent notre soutien et notre accompagnement tout au long du processus.</h2>",
+						"contentType": "text"
+					},
+					{
+						"content": "fit_content_assets/LE_Mod2_VID01_Charlotte_Garcia_nhrura.mp3",
+						"contentType": "audio"
+					}
+				],
+				"prompt": "Faites défiler pour voir plus",
+				"doneText": "Continuer",
+				"preventFocus": false,
+				"title": "<br/>Si vous avez eu du mal à lire les sous-titres, lisez ou écoutez la transcription ici.",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "da3c7203-e077-4385-924b-01c90ae57776",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 4,
+			"displayIndex": 5,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<p>Choisissez tout ce qui correspond.</p>",
+							"content": "<p class=\"text-sm\"><br>Comment Ana Rosa montre-t-elle à quel point elle se soucie des femmes avec et pour lesquelles elle travaille ?</p>",
+							"questionId": "7eec55c3-38cd-49f5-88f4-2fa9096fe736",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "Elle va chercher les femmes au bord de la rivière.",
+								"correct": true,
+								"answerId": "9398c18d-2faa-4081-8e21-4835863302f9",
+								"type": "text"
+							},
+							{
+								"content": "Elle les renvoie dans leurs communautés le jour même.",
+								"correct": false,
+								"answerId": "da4447c9-8b26-44d3-b7e9-29d9c81cdc40",
+								"type": "text"
+							},
+							{
+								"content": "Elle leur trouve un endroit sûr pour passer la nuit, même dans sa propre maison.",
+								"correct": true,
+								"answerId": "69bad44f-8eac-4204-b78b-3a09804495e2",
+								"type": "text"
+							},
+							{
+								"content": "Elle apporte un soutien étroit aux femmes.",
+								"correct": true,
+								"answerId": "6b671251-6173-46d8-b11a-954ebbeee6ba",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "da3c7203-e077-4385-924b-01c90ae57776"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 4,
+				"randomize": true,
+				"doneText": "Continuer",
+				"answers": [
+					{
+						"id": "47730d05-3499-446c-9c63-edd4819cc499",
+						"content": "Elle va chercher les femmes au bord de la rivière.",
+						"correct": true
+					},
+					{
+						"id": "b6b09c57-6e97-48c5-ae94-aa6cee19f30d",
+						"content": "Elle les renvoie dans leurs communautés le jour même.",
+						"correct": false
+					},
+					{
+						"id": "6947275b-7b84-4ecd-96b6-8c74fc6169ad",
+						"content": "Elle leur trouve un endroit sûr pour passer la nuit, même dans sa propre maison.",
+						"correct": true
+					},
+					{
+						"id": "03ff6c77-2ae2-4aa0-a44f-d9bff7519b66",
+						"content": "Elle apporte un soutien étroit aux femmes.",
+						"correct": true
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Pas tout à fait...",
+					"correct": "C’est correct !",
+					"text": "<p>Ana Rosa descend à la rivière pour récupérer les femmes déplacées. Elle leur trouve un logement et a même amené quelques femmes chez elle et fait en sorte qu'elles se sentent soutenues. <br>Les leadeuses féministes soutiennent les autres de toutes les manières possibles, allant au-delà de ce que feraient d'autres types de leaders.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Sélectionnez la bonne réponse",
+				"title": "<p class=\"text-sm\"><br>Comment Ana Rosa montre-t-elle à quel point elle se soucie des femmes avec et pour lesquelles elle travaille ?</p>",
+				"titleType": "text",
+				"subtitle": "<p>Choisissez tout ce qui correspond.</p>",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "44effd9e-c1c2-4d71-8483-9b0fc33ec5c8",
+			"type": "chat",
+			"subtype": "one-of-three",
+			"name": 5,
+			"displayIndex": 6,
+			"templateName": "Chat",
+			"templateDescription": "",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"content": "## Qu’est-ce qui motive Ana Rosa à faire le travail qu’elle fait ?",
+							"questionId": "64802574-2942-4371-85c6-0cb7b6187619",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "La possibilité de gagner de l'argent.",
+								"correct": false,
+								"answerId": "f6db42e4-e161-4b58-a150-574a4add5b7a",
+								"type": "text"
+							},
+							{
+								"content": "Le désir d’être admirée par les autres.",
+								"correct": false,
+								"answerId": "51831f69-6bd1-4ee9-b585-16c37ad72af7",
+								"type": "text"
+							},
+							{
+								"content": "Elle est elle-même une femme déplacée et se soucie profondément des autres femmes.",
+								"correct": true,
+								"answerId": "697b2ba2-9c30-49ce-85d0-8ac5234406ef",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "44effd9e-c1c2-4d71-8483-9b0fc33ec5c8"
+			},
+			"data": {
+				"message": {
+					"responder": "Quelle est votre réponse ?",
+					"sender": "",
+					"content": "## Qu’est-ce qui motive Ana Rosa à faire le travail qu’elle fait ?"
+				},
+				"answers": {
+					"correct": "Elle est elle-même une femme déplacée et se soucie profondément des autres femmes.",
+					"incorrect": [
+						"La possibilité de gagner de l'argent.",
+						"Le désir d’être admirée par les autres."
+					]
+				},
+				"doneText": "Continuer",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Pas tout à fait...",
+					"correct": "C’est correct !",
+					"text": "Ana Rosa a elle-même été déplacée. Elle mentionne à quel point elle se soucie des autres femmes et son ambition de les soutenir. Les leadeuses féministes s’engagent à faire progresser les droits des femmes et l’égalité des genres.",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Sélectionnez la bonne réponse",
+				"title": null,
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "0fbb0b6b-05f3-4180-9a80-2f6cbb8e038e",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 6,
+			"displayIndex": 7,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "",
+							"content": "<p class=\"text-sm\"><br>Ana Rosa mentionne que les femmes avec lesquelles elle travaille se sentent soutenues et accompagnées. <br><strong>Quelle caractéristique du leadership féministe cela reflète-t-il ?</strong></p>",
+							"questionId": "50651f9a-8519-4723-b7b8-7363da17d8b2",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "Empathie",
+								"correct": true,
+								"answerId": "829b60d9-65f6-4e83-929f-1681fdd8668f",
+								"type": "text"
+							},
+							{
+								"content": "Commentaires constructifs",
+								"correct": false,
+								"answerId": "472de171-aa8c-48d1-a070-2565776cbe65",
+								"type": "text"
+							},
+							{
+								"content": "Prendre soin de soi",
+								"correct": false,
+								"answerId": "cfaeb2f8-9e84-4579-9dcd-2f8db323d4f2",
+								"type": "text"
+							},
+							{
+								"content": "Création d’espaces sécurisés",
+								"correct": false,
+								"answerId": "7b6837f8-eaca-4ad2-b422-7d9d88a465fa",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "0fbb0b6b-05f3-4180-9a80-2f6cbb8e038e"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 1,
+				"randomize": true,
+				"doneText": "Continuer",
+				"answers": [
+					{
+						"id": "ef7d2933-4e13-4b1c-8bd0-066c12080dea",
+						"content": "Empathie",
+						"correct": true
+					},
+					{
+						"id": "8ba94cd0-70da-43a0-b6fe-a83ed54874d4",
+						"content": "Commentaires constructifs",
+						"correct": false
+					},
+					{
+						"id": "4b79fa66-28da-4dd2-9a14-3b0b76022152",
+						"content": "Prendre soin de soi",
+						"correct": false
+					},
+					{
+						"id": "887bc3dd-5ca2-4768-909a-c35a7d6ae812",
+						"content": "Création d’espaces sécurisés",
+						"correct": false
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Pas tout à fait...",
+					"correct": "C’est correct !",
+					"text": "Ana Rosa montre à quel point elle est empathique envers la situation des femmes déplacées et leur offre un espace sûr pour arriver et échapper à la violence. \n<br/><br/>**Le leadership féministe repose sur l’empathie** et une leadeuse féministe qui réussit construit et protège des espaces sûrs pour que les personnes qui l’entourent puissent s’épanouir.",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Sélectionnez la bonne réponse",
+				"title": "<p class=\"text-sm\"><br>Ana Rosa mentionne que les femmes avec lesquelles elle travaille se sentent soutenues et accompagnées. <br><strong>Quelle caractéristique du leadership féministe cela reflète-t-il ?</strong></p>",
+				"titleType": "text",
+				"subtitle": "",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "9a44acce-69bc-40bb-ab58-0f997ca740de",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 7,
+			"displayIndex": 8,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "9a44acce-69bc-40bb-ab58-0f997ca740de"
+			},
+			"data": {
+				"prompt": "Faites glisser votre doigt vers le haut pour voir plus",
+				"items": [
+					{
+						"content": "fit_content_assets/UNW-S37_ddz6oq.jpg",
+						"contentType": "image",
+						"position": "Middle",
+						"color": "#ffffff",
+						"caption": "# **Réflexion :** \n## Imaginez que vous ayez l’opportunité de travailler avec Ana Rosa. \n## Comment décririez-vous le type de leadership féministe dont elle fait preuve ? Qu’est-ce qui le rend unique ? \n## **Notez vos réflexions dans votre journal SCE.**",
+						"imagePosition": "Cover",
+						"captionStyle": "Dark"
+					}
+				],
+				"arrows": true,
+				"doneText": "Continuer",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "bdf74cc9-0ea5-4683-b3d3-fb5074e54cc2",
+			"type": "exit",
+			"subtype": "default",
+			"name": 8,
+			"displayIndex": 9,
+			"templateName": "Exit Lesson",
+			"templateDescription": "",
+			"permanent": true,
+			"metadata": {
+				"questions": [],
+				"slideId": "bdf74cc9-0ea5-4683-b3d3-fb5074e54cc2"
+			},
+			"data": {
+				"content": "<h2>Dans la dernière leçon, nous examinerons à nouveau toutes les femmes inspirantes que vous avez rencontrées dans ce module.</h2>",
+				"buttonText": "Quitter la leçon",
+				"title": "Bon travail !",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": null
+			}
+		}
+	],
+	"title": "Le pouvoir de la solidarité",
+	"index": 0,
+	"scorm": true,
+	"id": "66d61184905a65ae83140d2d"
+}

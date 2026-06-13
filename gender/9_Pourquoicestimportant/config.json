@@ -1,0 +1,558 @@
+{
+	"config": {
+		"background": "fit_content_assets/UN_Woman_Background_wvnnci.jpg",
+		"colors": {
+			"background": "#FFFFFF",
+			"experimental": false,
+			"text": "#19486A"
+		},
+		"enableCustomCSS": true,
+		"customCSS": "@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\n/* EDIT THE “MAIN COLORS” BELOW TO APPLY YOUR ORGANISATION’S COLORS */\n/* Add your primary, secondary and tertiary colours by typing colour names such as \"white\" etc. or by replacing the hex color codes below. */\n:root {\n  --primary-palette-colour: #FFFFFF;\n  --secondary-palette-colour: #FFFFFF;\n  --primary-font-colour: #19486A;\n  --secondary-font-colour: #19486A;\n}\n\n/* No need to touch the code below*/\n#slides-view, #slides-view-inner, #lesson-menu {\n  color: var(--secondary-font-colour) !important;\n  background-color: var(--secondary-palette-colour) !important;\n}\n/*/ Buttons /*/\n.btn.btn-muted,\n.btn.btn-solid,\n.btn.btn-primary {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n.btn.btn-muted.__active,\n.btn.btn-muted:hover,\n.btn.btn-solid.__active,\n.btn.btn-solid:hover,\n.btn.btn-primary__active,\n.btn.btn-primary:hover {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n  filter: brightness(90%);\n}\n/* exclude game memory */\n.slide-game-memory .game-tiles .btn.btn-solid {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/ Header & Slides /*/\n/*/ Corner Box /*/\n#lesson-header-nav {\n  background: #00000040;\n  color: #fff;\n}\n/*/ Menu Button /*/\n#lesson-header-nav-menu-btn {\n  border-left: 1px solid var(--secondary-palette-colour);\n}\n/*/ Line at the Top/*/\n#lesson-header-title-content {\n  border-bottom: 1px solid var(--secondary-font-colour);\n  color: var(--secondary-font-colour);\n}\n/*/ Progress Bar /*/\n#indicator {\n  background-color: #00000040;\n  color: var(--primary-palette-colour);\n}\n/*/ Line at the bottom/*/\n#slides {\n  border-bottom: 1px solid var(--secondary-font-colour);\n}\n/*/ Image Background Color When You Zoom in/*/\n.pswp__item {\n  background: var(--primary-palette-colour);\n}\n\n/*/----- Multiple Choice Slides ------/*/\n/*/Multiple Choice Slides Selected Button/*/\n.selectable.active .btn {\n  background-color: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Incorrect/*/\n.slide-multiple-choice-game.state-complete .selectable.incorrect .btn {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Correct/*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/-----------------------------------/*/\n\n/*/Chat Bubble on selected/*/\n.slide-chat.show-msg-true .message--answer.active {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/Chat Bubble, the Pointy Part/*/\n.slide-chat.show-msg-true .message--answer.active:after {\n  border-color: var(--primary-palette-colour) transparent transparent;\n}\n/*/Expandable List/*/\n.slide-expandable-list .item.active .item-button,\n.slide-expandable-list .item.active .item-button:after {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n\n@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\nh1 {\nfont-family: 'Mulish', sans-serif;\n}\n\n\n/*Line at top of the screen*/\n#lesson-header-title-content {\n  border-bottom: 3px solid  transparent;\n  color: #fff;\n}\n\n#lesson-header-nav-menu-btn {\nborder-left: 1px solid #C5192D;\n}\n\n/*Header block colour*/\n#lesson-header  {\n   background: #C5192D;\n   box-shadow: 0px 12px 10px -10px rgba(0,0,0,0.4);\n}\n\n/*Progress Bar*/\n#indicator {\n  background: #19486A;\n  color: #DDA63A;\n}\n  \n/*Top right rectangle*/\n#lesson-header-nav {\n color: #C5192D; \nbackground: #fff;\n  -webkit-clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\n  clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\nfont-size: 85%;\n  height: 120%;\n  width: auto;\n  font-weight: bold;\n  margin-right: 10px;\n   padding: 10px;\n  padding-left: 0px;\n  margin-top: -5px;\n  margin-left: 10px;\nmargin-bottom: -5px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted {\n color: #fff; \n background: #C5192D;\n border-radius: 0px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted:hover {\n color: #19486A; \n background: #DDA63A;\n border-radius: 0px;\n  opacity: 1;\n}\n\n/*Multiple Choice Front Block*/\n/*Also Controls Exit Lesson Button*/\n/*Also Controls Title Slide Button*/\n.btn.btn-solid {\n  background: #0A97D9;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n.btn.btn-solid:hover {\n  background: #19486A;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n/*Multiple Choice Selected Answer*/\n.selectable.active .btn {\n  background: #628086; \n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Multiple Choice Reveal Correct Answer*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background-color: #0A97D9;\n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Image Slider*/\n.slide-image-slider .style-default .caption-content {\n  background: #C5192D;\n\n  color: #fff;\n\n}\n\n.slide-image-slider .style-dark .caption-content {\n  background-color: #19486A; \n  color: #fff;\n  border-radius: 0px;\n \n}\n\n.slide-image-slider .style-light .caption-content {\n  background-color: #DDA63A; \n  color: #fff;\n  border-radius: 0px;\n  \n}\n\n.slide-scratch-to-reveal.state-touched .btn-replay {\n    background: ;\n}\n\n.btn.btn-solid .btn-block {\n  color: #86BC25; \n  background: #ffffff00;\n  border: 5px solid #86BC25;\n  border-radius: 8px;\n}\n\n.slide-expandable-list .item-button:after {\ncolor: #fff;\n}\n\n.slide-expandable-list .item.active .item-button:after {\nbackground: none;\n  color: #fff;\n}\n\n/*Expandable List (Accordion)*/\n.slide-expandable-list .btn.btn-solid {\n   background-color: #DDA63A;\n  \n   color: #fff;\n   border-radius: 0px;\n  margin-bottom: 3px;\n}\n\n/*Expandable List (Accordion)*/\n .slide-expandable-list .item.active .item-button {\n   background: #C5192D;\n  \n   color: #fff;\n   border-radius: 0px;\n}\n\n/* Backside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title, .slide-reveal .btn-reveal-desc {\n  background:#003B5D;\n  \n  color: #fff;\n  border-radius: 0px;\n}\n\n/* Frontside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title {\n  background: #C5192D;\n  color: #fff;\n  border-radius: 0px;\n}\n\n/*Connect Template*/\n.slide-connect .connect-box {\n  font-weight: bold;\n  background:  #fff;\n  border: 3px solid #003B5D;\n  border-radius: 5px;\n  color: #003B5D;\n}\n\n.slide-connect .connect-box.complete {\n  background: #C5192D;\n  border: 3px solid #fff;\n  color: #fff;\n}\n  \n/*Image Gallery Dots (not visited)*/\n.slide-image-gallery .pagination .dot {\n background:#003B5D;\n  border-radius: 2px;\n  color:  #fff;\n}\n\n/*Image Gallery Dots (visited)*/\n.slide-image-gallery .pagination .dot.active {\n  background: #fff;\n  border-radius: 10px;\n  color:  #C5192D;\n    animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*(background is the fill in, color is the outline, opposite for non-active)*/ \n\n\n.slide-image-waypoints .next-wp {\n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n.slide-image-waypoints .prev-wp  { \n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n/*Chat Multiple Choice*/\n/*Left Screen*/\n.slide-chat .chat-msg.pull-left {\n  background:#003B5D;\n  color: #fff;\n}\n\n/*Right Screen*/\n.slide-chat .message--answer {\n  background: #C5192D;\n  color: #fff;\n  border: 2px solid #fff;\n}\n\n.slide-chat.show-msg-true .message--answer.active {\nbackground: #fff;\n  border: 2px solid #C5192D;\ncolor: #C5192D;\n}\n\n/*Incorrect Answer*/ \n.slide-chat.state-complete .chat-msg.incorrect {\n   background: #2b2b2b;\n  color: #fff;\n}\n\n/*Correct Answer*/ \n.slide-chat.state-complete .chat-msg.correct {\n  background: #C5192D;\n  color: #fff;\n  border: 3px solid #fff;\n}\n.slide-chat .message--question:after {\nborder-color: rgba(0, 59, 93,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat .message--answer:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n.slide-chat.state-complete .chat-msg.correct:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-game-true-or-false .game-statement {\n  \tbackground: #C5192D;\n  \n    border-radius: 0px;\n  \tcolor: #fff;\n}\n\n/*External URL*/\n.slide-url .exit-btn {\n  background: #433a6f;\n  color: #fff;\n}\n\n/*Comparison*/\n   /*Bar*/ .slider .slider-knob {\n     background: #C5192D;\n}\n\n/*Knob (top)*/ .slider .slider-knob::before {\n   Background: #fff;\n   Border: 1px solid #C5192D;\nanimation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*Knob (bottom)*/ .slider .slider-knob::after {\n   Background: #fff;\n   Border: 1px solid #C5192D;\n  animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n.quote.quote-dk .quote-bg {\nbackground: #003B5D;\n  opacity: 1;\n}\n\n\n.slide-ratio .ratio-bar-container {\nbackground: #C5192D;\n  color: #C5192D;\n}\n\n/*Memory Game*/\n.slide-game-memory .game-tiles .btn.btn-solid {\nbackground: #C5192D;\nborder: 2px solid #fff;\nborder-radius: 0px;\n  color: #fff;\n}\n\n.slide-game-memory .tile.active .tile-back {\nbackground: #fff;\nborder: 2px solid #C5192D;\nborder-radius: 0px;\ncolor: #003b5d;\n}\n/*LIKERT SURVEY TEMPLATE*/\n/*Numbers under bar*/\n.slide-slider-survey .slider-label {\ncolor: #00313c;\nfont-weight: bold;\n}\n\n.slide-slider-survey .slider-bar{\nbackground: #00313c;\n}\n\n/*Instruction over the bar*/\n.slider-knob-value.text-md.text-nowrap {\nbackground: #C5192D;\n  color: #fff;\nfont-size: 18px;\n}\n\n\n/*Circle*/\n.slide-slider-survey .slider-knob-input {\nbackground: #fff;\n  border: 2px solid #C5192D;\n}\n\n/*Left legend*/\n.slider-label-min.pull-left {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n/*Right legend*/\n.slider-label-max.pull-right {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n.slide-slider-survey .slider-notch::before {\nbackground: #00313c;\n}\n\n.slide-slider-survey .slider-notch::after {\nbackground: #00313c;\n}\n\n\n.slide-speech-bubble .quote.pull-left.quote-dk:after {\n    content: \"\";\n    position: absolute;\n    top: 100%;\n    border-style: solid;\n    border-color: rgba(25,72,106,1) transparent transparent;\n    right: auto;\n    left: 22%;\n    border-width: 20px 20px 20px 0;\n}\n\n@keyframes pulse {\n0% {\ntransform: scale(0.95);\n}\n\n90% {\ntransform: scale(1);\nbox-shadow: 0 0 0 4px #DDA63A;\n}\n\n100% {\ntransform: scale(0.95);\n}\n}\n  \n.slide-video .slide-footer .slide-footer-prompt-content {\ncolor: #fff;\n}",
+		"direction": "ltr",
+		"disableInteractionSummary": true,
+		"disableLessonScore": false,
+		"hasAnswerFeedback": true,
+		"hasScormExitButton": false,
+		"preventLogoutOnExit": false,
+		"indicator": true,
+		"logo": "fit_content_assets/SCE_logowhite_auvz0l.png",
+		"minimumScore": 0,
+		"pageNumbers": true,
+		"pagination": false,
+		"soundDisabled": false,
+		"language": "fr"
+	},
+	"slides": [
+		{
+			"id": "0f2d8887-2397-4e83-af30-edd7315a76e9",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 0,
+			"displayIndex": 1,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "0f2d8887-2397-4e83-af30-edd7315a76e9"
+			},
+			"data": {
+				"prompt": "Faites glisser votre doigt vers le haut pour voir plus",
+				"items": [
+					{
+						"content": "fit_content_assets/C26_nftbmt.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "",
+						"caption": "<h1><strong>Pourquoi c’est important</strong></h1>",
+						"imagePosition": "Cover",
+						"captionStyle": "Default"
+					}
+				],
+				"arrows": true,
+				"doneText": "Continuer",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "eab32a9d-3c18-4f75-9c7e-0647cb938cdd",
+			"type": "scratch-to-reveal",
+			"subtype": "scratch-to-reveal",
+			"name": 1,
+			"displayIndex": 2,
+			"templateName": "Scratch to reveal",
+			"templateDescription": "Scratch to reveal the content",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "eab32a9d-3c18-4f75-9c7e-0647cb938cdd"
+			},
+			"data": {
+				"before": {
+					"label": "## Vous vous demandez peut-être encore pourquoi nous avons créé un cours complet sur le genre. Pourquoi est-ce si important ?",
+					"content": "fit_content_assets/GE_Mod1_ART03_FR_cpgjog.jpg",
+					"contentType": "image"
+				},
+				"after": {
+					"label": "### <font color=\"#C5192D\">Ces idées ont tendance à être tellement ancrées dans la société qu'en tant qu'enfants, nous les absorbons sans nous en rendre compte. Nous les transmettons même à nos propres enfants.</font>",
+					"content": "### Nous grandissons souvent sans savoir à quel point notre vie est influencée par les attentes de la société en ce qui concerne le comportement, les jeux, l'apparence, le langage et les études des filles et des femmes.",
+					"contentType": "text"
+				},
+				"canvasBackground": null,
+				"prompt": "Grattez pour révéler le contenu",
+				"doneText": "Continuer",
+				"title": "Pourquoi le genre est-il important ?",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "2f73f632-cc4b-4a7d-a1b7-ee7d13dd1e14",
+			"type": "image-gallery",
+			"subtype": "image-gallery",
+			"name": 2,
+			"displayIndex": 3,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "2f73f632-cc4b-4a7d-a1b7-ee7d13dd1e14"
+			},
+			"data": {
+				"prompt": "Faites glisser pour continuer",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": "fit_content_assets/Gender_M1_L2.1_hjzzju.jpg",
+						"caption": "<h2>Le problème est que ces attentes limitent les choix des femmes. Elles limitent ce que nous portons, notre comportement, notre façon de communiquer, ce que nous imaginons pouvoir réaliser, notre carrière, nos relations avec nos enfants.</h2>"
+					},
+					{
+						"image": "fit_content_assets/UNW-L83_zgkwvo.jpg",
+						"caption": "<h2>Ils sont préjudiciables aux femmes comme aux hommes, car les stéréotypes de genre limitent ce que les hommes pensent pouvoir faire aussi, comme s'occuper des enfants à la maison ou se juger sur leur capacité à subvenir aux besoins de la famille.</h2>"
+					},
+					{
+						"image": "fit_content_assets/Gender_M1_L2.3_uvlioz.jpg",
+						"caption": "<h2>Les attentes en matière de genre diffèrent d’une société à l’autre et évoluent avec le temps. Par exemple, la façon dont les femmes sont censées s’habiller en Jordanie est très différente de celle du Chili.</h2><p></p>"
+					}
+				],
+				"doneText": "Continuer",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "d9d59163-db8e-44ce-a07e-af7f96fffce5",
+			"type": "image-map",
+			"subtype": "multiple-regions",
+			"name": 3,
+			"displayIndex": 4,
+			"templateName": "Image map",
+			"templateDescription": "Map out details through a series of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "d9d59163-db8e-44ce-a07e-af7f96fffce5"
+			},
+			"data": {
+				"doneText": "Continuer",
+				"zoom": true,
+				"stickyCaptions": true,
+				"url": "fit_content_assets/GE_Mod1_ART04_Fr_bbfuzy.jpg",
+				"prompt": "<p class=\",text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase\">Explorez chaque recoin de l'image, </p><p class=\",text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase\">en commençant par le coin supérieur gauche</p>",
+				"appearance": {
+					"waypointColor": "White"
+				},
+				"lightbox": {
+					"background": "#DDA63A",
+					"textColor": "Black"
+				},
+				"waypoints": [
+					{
+						"image": "",
+						"caption": "## Les normes de genre sont des « règles » informelles qui indiquent aux hommes et aux femmes comment penser et agir en fonction des attentes de la société.",
+						"narration": null,
+						"region": {
+							"yMax": 0.5250434366861979,
+							"xMax": 0.501555517232161,
+							"yMin": 0.14399993896484375,
+							"xMin": 0.1340806401359325
+						}
+					},
+					{
+						"image": "",
+						"caption": "## Nous intériorisons et apprenons ces règles très tôt dans la vie.",
+						"narration": null,
+						"region": {
+							"yMax": 0.5261713663736978,
+							"xMax": 0.8418389966567281,
+							"yMin": 0.14547637939453126,
+							"xMin": 0.5082536557798033
+						}
+					},
+					{
+						"image": "",
+						"caption": "## Ces règles peuvent changer et sont différentes selon les endroits.",
+						"narration": null,
+						"region": {
+							"yMax": 0.8930724080403646,
+							"xMax": 0.3170880431716108,
+							"yMin": 0.5285122680664063,
+							"xMin": 0.050043181407885454
+						}
+					},
+					{
+						"image": "",
+						"caption": "<h2>Par exemple, les normes de genre peuvent déterminer les jouets avec lesquels les garçons et les filles peuvent jouer, leur comportement en tant qu’enfants, la couleur et la forme de leurs vêtements et les rôles auxquels ils aspirent.</h2>",
+						"narration": "",
+						"region": {
+							"yMax": 0.9983418782552084,
+							"xMax": 0.9043399420274127,
+							"yMin": 0.5993402099609375,
+							"xMin": 0.38292078391156514
+						}
+					}
+				],
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "e5ab2b5e-64fd-4972-83a0-1866ab47b3f8",
+			"type": "comparison",
+			"subtype": "compare-two",
+			"name": 4,
+			"displayIndex": 5,
+			"templateName": "Comparison",
+			"templateDescription": "Juxtapose two items in a slider",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "e5ab2b5e-64fd-4972-83a0-1866ab47b3f8"
+			},
+			"data": {
+				"before": {
+					"contentType": "image",
+					"content": "fit_content_assets/Raima_ulk39b.png",
+					"label": "\n"
+				},
+				"after": {
+					"contentType": "text",
+					"content": "## Sur la diapositive suivante, écoutez Raima, en Ouganda, décrire la manière dont les hommes et les femmes de son village étaient censés se comporter et comment cela a changé au fil du temps.",
+					"label": "## **Voyez si vous reconnaissez l'une de ces normes de genre dans votre propre vie.**"
+				},
+				"startPosition": "Before - Start with the first section visible",
+				"prompt": "<p class=\",text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase\">Faites glisser pour révéler</p>",
+				"doneText": "Continuer",
+				"title": "Raima",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "dc657f1b-8291-4007-b6c2-c28e6c1be7cb",
+			"type": "video",
+			"subtype": "default",
+			"name": 5,
+			"displayIndex": 6,
+			"templateName": "Single video",
+			"templateDescription": "Play a video",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "dc657f1b-8291-4007-b6c2-c28e6c1be7cb"
+			},
+			"data": {
+				"prompt": "Regardez la vidéo pour continuer",
+				"url": "fit_content_assets/GE_Mod1_VID01_FR_Compressed_zbvhzp.mp4",
+				"streamUrl": null,
+				"showSkipButton": false,
+				"stream": false,
+				"autoplay": false,
+				"autoprogress": false,
+				"duration": 135.934694,
+				"doneText": "Continuer",
+				"title": "Raima",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "df795c4e-7a63-47c4-83a3-cca27794ad99",
+			"type": "scrolling-media",
+			"subtype": "scrolling-media",
+			"name": 6,
+			"displayIndex": 7,
+			"templateName": "Scrolling mix",
+			"templateDescription": "Display long form content of any type",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "df795c4e-7a63-47c4-83a3-cca27794ad99"
+			},
+			"data": {
+				"content": [
+					{
+						"content": "<h2>Je suis Raima Owoko. Je viens du village de Molondo, Bidibidi, district de Yumbe. Je vais parler des changements entre les femmes et les hommes.<br><br>Il y a longtemps, les hommes ne permettaient pas aux femmes d'acheter des téléphones. Ils pensaient que nous utilisions les téléphones pour communiquer avec d'autres hommes. </h2><h2>Les hommes ne voulaient pas que nous mangions du poulet. </h2><h2>Les hommes ne voulaient pas que nous fassions du vélo. </h2><h2>Les hommes ne voulaient pas que nous mettions des pantalons. </h2><h2>Les hommes ne voulaient pas que nous mettions des casquettes.</h2><h2>Il est bon que nous nous comprenions maintenant avec les hommes. Ils nous aident maintenant. </h2><h2>Il y a longtemps, nous creusions seules. </h2><h2>Mais maintenant, ils nous soutiennent et nous creusons ensemble. Nous sommes maintenant ensemble. </h2><h2>Quand je demande quelque chose, il me le donne. Et aussi quand j'ai quelque chose, je le lui donne. </h2><h2>Il y a longtemps, les hommes ne travaillaient pas. Mais aujourd'hui, ils travaillent. </h2><h2>Aujourd'hui, il vous donne son avis sur la façon dont vous vous habillez, afin de vous présenter sous votre meilleur jour. Une fois bien apprétée, vous allez à l'école. </h2><h2>Avant, quand vous mettiez au monde une petite fille, les hommes pensaient que vous étiez inutile. </h2><h2>Mais maintenant, il y a du changement. Et l'ONU [les acteurs humanitaires] ont également aidé. </h2><h2>Auparavant, nous étions en situation de difficulté. </h2><h2>Aujourd'hui, grâce aux changements, la situation est meilleure pour nous. </h2><h2>Nous, les femmes, devrions avoir le cœur bien accroché et prendre la parole en public afin de nous améliorer. </h2><h2>Nos cœurs sont désormais solides. </h2><h2>S'ils demandent : qui doit lever la main ? [pour participer] c'est maintenant à mon tour. </h2><h2>Nous abordons maintenant les points un par un. </h2><h2>Les difficultés que nous rencontrions auparavant sont aujourd'hui plus faciles à surmonter. </h2><h2>Les changements sont positifs.</h2>",
+						"contentType": "text"
+					},
+					{
+						"content": "fit_content_assets/GE_Mod1_VID01_kb0p4x.mp3",
+						"contentType": "audio"
+					}
+				],
+				"prompt": "Faites défiler pour voir plus",
+				"doneText": "Continuer",
+				"preventFocus": false,
+				"title": "<br/>Si vous avez eu du mal à lire les sous-titres, lisez ou écoutez la transcription ici.",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "91021dbc-9016-4688-bc49-ff4cb12f383f",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 7,
+			"displayIndex": 8,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "",
+							"content": "Que sont les normes de genre ?",
+							"questionId": "718f6e30-440b-4baf-9dde-a017bdfcc61d",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "Des règles informelles qui nous indiquent comment penser et agir en fonction des attentes de la société.",
+								"correct": true,
+								"answerId": "4511538f-2fe4-4eee-bc54-f1f2dc420414",
+								"type": "text"
+							},
+							{
+								"content": "Des lois établies par les gouvernements qui disent aux gens ce qu'ils sont autorisés à faire.",
+								"correct": false,
+								"answerId": "44a8d650-2924-4a16-9fab-0e0bc9298a22",
+								"type": "text"
+							},
+							{
+								"content": "Un style vestimentaire que les femmes portent lorsqu’elles sont enceintes.",
+								"correct": false,
+								"answerId": "f8710f20-f544-49b1-9a6b-988ebb31cc51",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "91021dbc-9016-4688-bc49-ff4cb12f383f"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 1,
+				"randomize": false,
+				"doneText": "Continuer",
+				"answers": [
+					{
+						"id": "7a7ba5bf-4044-4b06-a2aa-da6879b42de9",
+						"content": "Des règles informelles qui nous indiquent comment penser et agir en fonction des attentes de la société.",
+						"correct": true
+					},
+					{
+						"id": "0edfbd08-b161-4577-807f-c66004c31111",
+						"content": "Des lois établies par les gouvernements qui disent aux gens ce qu'ils sont autorisés à faire.",
+						"correct": false
+					},
+					{
+						"id": "45291cd2-a655-46df-a754-2771c6c0e9a4",
+						"content": "Un style vestimentaire que les femmes portent lorsqu’elles sont enceintes.",
+						"correct": false
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Pas tout à fait...",
+					"correct": "C'est correct !",
+					"text": "Les normes de genre sont des règles informelles qui nous indiquent comment les femmes et les hommes sont censés se comporter. Elles ne sont pas inscrites dans la loi : ce sont des hypothèses invisibles et tacites. Ce n’est pas un style vestimentaire pour les femmes enceintes !",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Sélectionnez la bonne réponse",
+				"title": "Que sont les normes de genre ?",
+				"titleType": "text",
+				"subtitle": "",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "94379b73-e558-4486-8da1-91b8deba28b8",
+			"type": "circle-the-answer",
+			"subtype": "circle-the-answer",
+			"name": 8,
+			"displayIndex": 9,
+			"templateName": "Circle the answer",
+			"templateDescription": "",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"content": "Vrai ou faux ? Les attentes en matière de genre ne nuisent qu’aux femmes.",
+							"questionId": "558e46bd-d08e-4f9b-a022-54a3fbc91362",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "## Vrai",
+								"correct": false,
+								"answerId": "d4ddbfef-4a20-4806-be75-73a2b643c45d",
+								"type": "text"
+							},
+							{
+								"content": "## Faux",
+								"correct": true,
+								"answerId": "14f0379b-606a-40d6-a17a-437a009aa959",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "94379b73-e558-4486-8da1-91b8deba28b8"
+			},
+			"data": {
+				"answers": {
+					"correct": "## Faux",
+					"incorrect": [
+						"## Vrai"
+					]
+				},
+				"doneText": "Continuer",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "<p>Non, c'est faux !</p>",
+					"correct": "C'est correct !",
+					"text": "<p>Les attentes en matière de genre sont préjudiciables aux hommes comme aux femmes, car les stéréotypes de genre limitent ce que les hommes pensent pouvoir faire eux aussi.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Entourez la bonne réponse",
+				"title": "Vrai ou faux ? Les attentes en matière de genre ne nuisent qu’aux femmes.",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "066a7650-bbcc-4bef-bdac-ea87cb5c55fd",
+			"type": "exit",
+			"subtype": "default",
+			"name": 9,
+			"displayIndex": 10,
+			"templateName": "Exit Lesson",
+			"templateDescription": "",
+			"permanent": true,
+			"metadata": {
+				"questions": [],
+				"slideId": "066a7650-bbcc-4bef-bdac-ea87cb5c55fd"
+			},
+			"data": {
+				"content": "<h2 class=\"text-lg\">Dans la prochaine leçon, nous en apprendrons davantage sur les rôles et les stéréotypes.</h2>",
+				"buttonText": "Quitter la leçon",
+				"title": "Bien joué !",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": null
+			}
+		}
+	],
+	"title": "Pourquoi c’est important",
+	"index": 0,
+	"scorm": true,
+	"id": "66d61182905a65ae831402cb"
+}

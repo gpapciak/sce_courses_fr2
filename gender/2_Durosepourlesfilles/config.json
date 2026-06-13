@@ -1,0 +1,1064 @@
+{
+	"config": {
+		"background": "fit_content_assets/UN_Woman_Background_wvnnci.jpg",
+		"colors": {
+			"background": "#FFFFFF",
+			"experimental": false,
+			"text": "#19486A"
+		},
+		"enableCustomCSS": true,
+		"customCSS": "@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\n/* EDIT THE “MAIN COLORS” BELOW TO APPLY YOUR ORGANISATION’S COLORS */\n/* Add your primary, secondary and tertiary colours by typing colour names such as \"white\" etc. or by replacing the hex color codes below. */\n:root {\n  --primary-palette-colour: #FFFFFF;\n  --secondary-palette-colour: #FFFFFF;\n  --primary-font-colour: #19486A;\n  --secondary-font-colour: #19486A;\n}\n\n/* No need to touch the code below*/\n#slides-view, #slides-view-inner, #lesson-menu {\n  color: var(--secondary-font-colour) !important;\n  background-color: var(--secondary-palette-colour) !important;\n}\n/*/ Buttons /*/\n.btn.btn-muted,\n.btn.btn-solid,\n.btn.btn-primary {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n.btn.btn-muted.__active,\n.btn.btn-muted:hover,\n.btn.btn-solid.__active,\n.btn.btn-solid:hover,\n.btn.btn-primary__active,\n.btn.btn-primary:hover {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n  filter: brightness(90%);\n}\n/* exclude game memory */\n.slide-game-memory .game-tiles .btn.btn-solid {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/ Header & Slides /*/\n/*/ Corner Box /*/\n#lesson-header-nav {\n  background: #00000040;\n  color: #fff;\n}\n/*/ Menu Button /*/\n#lesson-header-nav-menu-btn {\n  border-left: 1px solid var(--secondary-palette-colour);\n}\n/*/ Line at the Top/*/\n#lesson-header-title-content {\n  border-bottom: 1px solid var(--secondary-font-colour);\n  color: var(--secondary-font-colour);\n}\n/*/ Progress Bar /*/\n#indicator {\n  background-color: #00000040;\n  color: var(--primary-palette-colour);\n}\n/*/ Line at the bottom/*/\n#slides {\n  border-bottom: 1px solid var(--secondary-font-colour);\n}\n/*/ Image Background Color When You Zoom in/*/\n.pswp__item {\n  background: var(--primary-palette-colour);\n}\n\n/*/----- Multiple Choice Slides ------/*/\n/*/Multiple Choice Slides Selected Button/*/\n.selectable.active .btn {\n  background-color: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Incorrect/*/\n.slide-multiple-choice-game.state-complete .selectable.incorrect .btn {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Correct/*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/-----------------------------------/*/\n\n/*/Chat Bubble on selected/*/\n.slide-chat.show-msg-true .message--answer.active {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/Chat Bubble, the Pointy Part/*/\n.slide-chat.show-msg-true .message--answer.active:after {\n  border-color: var(--primary-palette-colour) transparent transparent;\n}\n/*/Expandable List/*/\n.slide-expandable-list .item.active .item-button,\n.slide-expandable-list .item.active .item-button:after {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n\n@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\nh1 {\nfont-family: 'Mulish', sans-serif;\n}\n\n\n/*Line at top of the screen*/\n#lesson-header-title-content {\n  border-bottom: 3px solid  transparent;\n  color: #fff;\n}\n\n#lesson-header-nav-menu-btn {\nborder-left: 1px solid #C5192D;\n}\n\n/*Header block colour*/\n#lesson-header  {\n   background: #C5192D;\n   box-shadow: 0px 12px 10px -10px rgba(0,0,0,0.4);\n}\n\n/*Progress Bar*/\n#indicator {\n  background: #19486A;\n  color: #DDA63A;\n}\n  \n/*Top right rectangle*/\n#lesson-header-nav {\n color: #C5192D; \nbackground: #fff;\n  -webkit-clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\n  clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\nfont-size: 85%;\n  height: 120%;\n  width: auto;\n  font-weight: bold;\n  margin-right: 10px;\n   padding: 10px;\n  padding-left: 0px;\n  margin-top: -5px;\n  margin-left: 10px;\nmargin-bottom: -5px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted {\n color: #fff; \n background: #C5192D;\n border-radius: 0px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted:hover {\n color: #19486A; \n background: #DDA63A;\n border-radius: 0px;\n  opacity: 1;\n}\n\n/*Multiple Choice Front Block*/\n/*Also Controls Exit Lesson Button*/\n/*Also Controls Title Slide Button*/\n.btn.btn-solid {\n  background: #0A97D9;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n.btn.btn-solid:hover {\n  background: #19486A;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n/*Multiple Choice Selected Answer*/\n.selectable.active .btn {\n  background: #628086; \n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Multiple Choice Reveal Correct Answer*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background-color: #0A97D9;\n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Image Slider*/\n.slide-image-slider .style-default .caption-content {\n  background: #C5192D;\n\n  color: #fff;\n\n}\n\n.slide-image-slider .style-dark .caption-content {\n  background-color: #19486A; \n  color: #fff;\n  border-radius: 0px;\n \n}\n\n.slide-image-slider .style-light .caption-content {\n  background-color: #DDA63A; \n  color: #fff;\n  border-radius: 0px;\n  \n}\n\n.slide-scratch-to-reveal.state-touched .btn-replay {\n    background: ;\n}\n\n.btn.btn-solid .btn-block {\n  color: #86BC25; \n  background: #ffffff00;\n  border: 5px solid #86BC25;\n  border-radius: 8px;\n}\n\n.slide-expandable-list .item-button:after {\ncolor: #fff;\n}\n\n.slide-expandable-list .item.active .item-button:after {\nbackground: none;\n  color: #fff;\n}\n\n/*Expandable List (Accordion)*/\n.slide-expandable-list .btn.btn-solid {\n   background-color: #DDA63A;\n  \n   color: #fff;\n   border-radius: 0px;\n  margin-bottom: 3px;\n}\n\n/*Expandable List (Accordion)*/\n .slide-expandable-list .item.active .item-button {\n   background: #C5192D;\n  \n   color: #fff;\n   border-radius: 0px;\n}\n\n/* Backside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title, .slide-reveal .btn-reveal-desc {\n  background:#003B5D;\n  \n  color: #fff;\n  border-radius: 0px;\n}\n\n/* Frontside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title {\n  background: #C5192D;\n  color: #fff;\n  border-radius: 0px;\n}\n\n/*Connect Template*/\n.slide-connect .connect-box {\n  font-weight: bold;\n  background:  #fff;\n  border: 3px solid #003B5D;\n  border-radius: 5px;\n  color: #003B5D;\n}\n\n.slide-connect .connect-box.complete {\n  background: #C5192D;\n  border: 3px solid #fff;\n  color: #fff;\n}\n  \n/*Image Gallery Dots (not visited)*/\n.slide-image-gallery .pagination .dot {\n background:#003B5D;\n  border-radius: 2px;\n  color:  #fff;\n}\n\n/*Image Gallery Dots (visited)*/\n.slide-image-gallery .pagination .dot.active {\n  background: #fff;\n  border-radius: 10px;\n  color:  #C5192D;\n    animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*(background is the fill in, color is the outline, opposite for non-active)*/ \n\n\n.slide-image-waypoints .next-wp {\n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n.slide-image-waypoints .prev-wp  { \n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n/*Chat Multiple Choice*/\n/*Left Screen*/\n.slide-chat .chat-msg.pull-left {\n  background:#003B5D;\n  color: #fff;\n}\n\n/*Right Screen*/\n.slide-chat .message--answer {\n  background: #C5192D;\n  color: #fff;\n  border: 2px solid #fff;\n}\n\n.slide-chat.show-msg-true .message--answer.active {\nbackground: #fff;\n  border: 2px solid #C5192D;\ncolor: #C5192D;\n}\n\n/*Incorrect Answer*/ \n.slide-chat.state-complete .chat-msg.incorrect {\n   background: #2b2b2b;\n  color: #fff;\n}\n\n/*Correct Answer*/ \n.slide-chat.state-complete .chat-msg.correct {\n  background: #C5192D;\n  color: #fff;\n  border: 3px solid #fff;\n}\n.slide-chat .message--question:after {\nborder-color: rgba(0, 59, 93,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat .message--answer:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n.slide-chat.state-complete .chat-msg.correct:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-game-true-or-false .game-statement {\n  \tbackground: #C5192D;\n  \n    border-radius: 0px;\n  \tcolor: #fff;\n}\n\n/*External URL*/\n.slide-url .exit-btn {\n  background: #433a6f;\n  color: #fff;\n}\n\n/*Comparison*/\n   /*Bar*/ .slider .slider-knob {\n     background: #C5192D;\n}\n\n/*Knob (top)*/ .slider .slider-knob::before {\n   Background: #fff;\n   Border: 1px solid #C5192D;\nanimation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*Knob (bottom)*/ .slider .slider-knob::after {\n   Background: #fff;\n   Border: 1px solid #C5192D;\n  animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n.quote.quote-dk .quote-bg {\nbackground: #003B5D;\n  opacity: 1;\n}\n\n\n.slide-ratio .ratio-bar-container {\nbackground: #C5192D;\n  color: #C5192D;\n}\n\n/*Memory Game*/\n.slide-game-memory .game-tiles .btn.btn-solid {\nbackground: #C5192D;\nborder: 2px solid #fff;\nborder-radius: 0px;\n  color: #fff;\n}\n\n.slide-game-memory .tile.active .tile-back {\nbackground: #fff;\nborder: 2px solid #C5192D;\nborder-radius: 0px;\ncolor: #003b5d;\n}\n/*LIKERT SURVEY TEMPLATE*/\n/*Numbers under bar*/\n.slide-slider-survey .slider-label {\ncolor: #00313c;\nfont-weight: bold;\n}\n\n.slide-slider-survey .slider-bar{\nbackground: #00313c;\n}\n\n/*Instruction over the bar*/\n.slider-knob-value.text-md.text-nowrap {\nbackground: #C5192D;\n  color: #fff;\nfont-size: 18px;\n}\n\n\n/*Circle*/\n.slide-slider-survey .slider-knob-input {\nbackground: #fff;\n  border: 2px solid #C5192D;\n}\n\n/*Left legend*/\n.slider-label-min.pull-left {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n/*Right legend*/\n.slider-label-max.pull-right {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n.slide-slider-survey .slider-notch::before {\nbackground: #00313c;\n}\n\n.slide-slider-survey .slider-notch::after {\nbackground: #00313c;\n}\n\n\n.slide-speech-bubble .quote.pull-left.quote-dk:after {\n    content: \"\";\n    position: absolute;\n    top: 100%;\n    border-style: solid;\n    border-color: rgba(25,72,106,1) transparent transparent;\n    right: auto;\n    left: 22%;\n    border-width: 20px 20px 20px 0;\n}\n\n@keyframes pulse {\n0% {\ntransform: scale(0.95);\n}\n\n90% {\ntransform: scale(1);\nbox-shadow: 0 0 0 4px #DDA63A;\n}\n\n100% {\ntransform: scale(0.95);\n}\n}\n  \n.slide-video .slide-footer .slide-footer-prompt-content {\ncolor: #fff;\n}",
+		"direction": "ltr",
+		"disableInteractionSummary": true,
+		"disableLessonScore": false,
+		"hasAnswerFeedback": true,
+		"hasScormExitButton": false,
+		"preventLogoutOnExit": false,
+		"indicator": true,
+		"logo": "fit_content_assets/SCE_logowhite_auvz0l.png",
+		"minimumScore": 0,
+		"pageNumbers": true,
+		"pagination": false,
+		"soundDisabled": false,
+		"language": "fr"
+	},
+	"slides": [
+		{
+			"id": "fab023bd-3860-4e98-abd7-f78035652dbf",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 0,
+			"displayIndex": 1,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "fab023bd-3860-4e98-abd7-f78035652dbf"
+			},
+			"data": {
+				"prompt": "Faites glisser votre doigt vers le haut pour voir plus",
+				"items": [
+					{
+						"content": "fit_content_assets/Gender_M2_L1C_vinvtw.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "",
+						"caption": "<h1><strong>Du rose pour <br> les filles ?</strong></h1>",
+						"imagePosition": "Cover",
+						"captionStyle": "Default"
+					}
+				],
+				"arrows": true,
+				"doneText": "Continuer",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "d3b2db55-0bfa-4735-9aa5-01e5511d6b1d",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 1,
+			"displayIndex": 2,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "d3b2db55-0bfa-4735-9aa5-01e5511d6b1d"
+			},
+			"data": {
+				"prompt": "Faites glisser votre doigt vers le haut pour voir plus",
+				"items": [
+					{
+						"content": "fit_content_assets/DSC_0090-1000v2_fqevol.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "#ffffff",
+						"caption": "<h2>À ce stade, vous en savez déjà beaucoup sur le genre. </h2><h2>Vous avez découvert les rôles de genre, les normes de genre et les attentes en matière de genre.</h2>",
+						"imagePosition": "Cover",
+						"captionStyle": "Dark"
+					},
+					{
+						"content": "",
+						"contentType": "image",
+						"position": "Middle",
+						"color": "#ffffff",
+						"caption": "<h2>Apprenons quelques nouveaux mots qui nous aideront à comprendre l’importance du genre dans notre vie quotidienne.</h2>",
+						"imagePosition": "Cover",
+						"captionStyle": "Dark"
+					},
+					{
+						"content": "",
+						"contentType": "image",
+						"position": "Middle",
+						"color": "#ffffff",
+						"caption": "<h2>Commençons par la <strong>socialisation de genre</strong> qui, comme son nom l’indique, est liée à la société.</h2>",
+						"imagePosition": "Middle",
+						"captionStyle": "Dark"
+					}
+				],
+				"arrows": true,
+				"doneText": "Continuer",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "c208a2be-7627-45cf-9c54-0d3073ddc01d",
+			"type": "image-map",
+			"subtype": "multiple-regions",
+			"name": 2,
+			"displayIndex": 3,
+			"templateName": "Image map",
+			"templateDescription": "Map out details through a series of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "c208a2be-7627-45cf-9c54-0d3073ddc01d"
+			},
+			"data": {
+				"doneText": "Continuer",
+				"zoom": true,
+				"stickyCaptions": true,
+				"url": "fit_content_assets/GE_Mod2_ART01_fr_nk7957.jpg",
+				"prompt": "Explorez chaque recoin de l'image",
+				"appearance": {
+					"waypointColor": "White"
+				},
+				"lightbox": {
+					"background": "#DDA63A",
+					"textColor": "Black"
+				},
+				"waypoints": [
+					{
+						"image": "",
+						"caption": "<h2>Nous apprenons tous à jouer notre rôle de fille ou de garçon dès le plus jeune âge. </h2><h2>Ce processus d’apprentissage est appelé la socialisation de genre.</h2>",
+						"narration": null,
+						"region": {
+							"yMax": 0.299901631673177,
+							"xMax": 0.9839973680966423,
+							"yMin": 0,
+							"xMin": 0.0407862072813395
+						}
+					},
+					{
+						"image": "",
+						"caption": "<h2>Grâce à nos interactions avec les autres, y compris la famille et les amis, nous comprenons les rôles que nous sommes censés jouer et comment nous sommes censés nous comporter.</h2>",
+						"narration": null,
+						"region": {
+							"yMax": 0.5701169840494792,
+							"xMax": 0.622030420357727,
+							"yMin": 0.3149541219075522,
+							"xMin": 0.38200284122598416
+						}
+					},
+					{
+						"image": "",
+						"caption": "<h2>Nous apprenons également à être des filles ou des garçons grâce aux livres, aux émissions de télévision, aux films et aux jeux.</h2><h2>Dans ceux-ci, on nous montre des exemples de ce à quoi ressemblent, se comportent et aspirent les « <em>les filles bien élevées</em> ».</h2>",
+						"narration": null,
+						"region": {
+							"yMax": 0.9493332926432292,
+							"xMax": 0.9476855164890897,
+							"yMin": 0.5971758015950521,
+							"xMin": 0.1367377702088631
+						}
+					}
+				],
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "a779f6b6-60f4-4e4f-a063-151a0659c457",
+			"type": "scratch-to-reveal",
+			"subtype": "scratch-to-reveal",
+			"name": 3,
+			"displayIndex": 4,
+			"templateName": "Scratch to reveal",
+			"templateDescription": "Scratch to reveal the content",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "a779f6b6-60f4-4e4f-a063-151a0659c457"
+			},
+			"data": {
+				"before": {
+					"label": "## Avez-vous déjà remarqué que parfois les gens traitent les bébés différemment selon qu'ils sont des garçons ou des filles ?",
+					"content": "fit_content_assets/UNW-L91_ro5ven.jpg",
+					"contentType": "image"
+				},
+				"after": {
+					"label": "\n",
+					"content": "<p style=\"font-size: 95%;\"> Par exemple, la famille et les amis achèteront des vêtements et des accessoires bleus pour un petit garçon et n'oseront jamais lui offrir quelque chose de rose. Par quelque chose d’aussi simple que la couleur, nous mettons déjà en évidence les différences entre les genres chez les bébés.",
+					"contentType": "text"
+				},
+				"canvasBackground": "#fff",
+				"prompt": "Grattez pour révéler le contenu",
+				"doneText": "Continuer",
+				"title": "Bleu pour un garçon, rose pour une fille",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "aad0654b-6bb7-4374-ba49-2975f27c9951",
+			"type": "text-sequence",
+			"subtype": "text-sequence",
+			"name": 4,
+			"displayIndex": 5,
+			"templateName": "Sequence",
+			"templateDescription": "Display a sequence of text",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "aad0654b-6bb7-4374-ba49-2975f27c9951"
+			},
+			"data": {
+				"prompt": "En savoir plus",
+				"label": "",
+				"canGoBack": true,
+				"doneText": "Continuer",
+				"content": [
+					"## Ou avez-vous remarqué à quelle fréquence les membres de la famille, lorsqu'ils les rencontrent, disent aux petites **filles** à quel point elles sont jolies ou mignonnes ?",
+					"## Ces mêmes membres de la famille diront probablement aux petits **garçons** à quel point ils sont forts ou intelligents lorsqu'ils les rencontreront pour la première fois.",
+					"## **Que se passe-t-il après une vie d'expériences similaires ?**"
+				],
+				"title": "",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "19bb21cd-2f0c-4888-81b6-2d52aacca537",
+			"type": "image-gallery",
+			"subtype": "image-gallery",
+			"name": 5,
+			"displayIndex": 6,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "19bb21cd-2f0c-4888-81b6-2d52aacca537"
+			},
+			"data": {
+				"prompt": "Faites glisser pour continuer",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": "fit_content_assets/bladimir_efyiop.jpg",
+						"caption": "<h2>Regardez la vidéo suivante de Bladimir, un jeune Colombien qui a grandi entouré d'idées nuisibles sur la prétendue « supériorité » des hommes sur les femmes, à tel point qu'il voulait vraiment avoir un fils au lieu d'une fille.</h2>"
+					},
+					{
+						"image": "",
+						"caption": "## Connaissez-vous quelqu’un qui a ressenti la même chose ?"
+					}
+				],
+				"doneText": "Continuer",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "f8238ee4-3393-49da-a1be-4928f6ce730b",
+			"type": "video",
+			"subtype": "default",
+			"name": 6,
+			"displayIndex": 7,
+			"templateName": "Single video",
+			"templateDescription": "Play a video",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "f8238ee4-3393-49da-a1be-4928f6ce730b"
+			},
+			"data": {
+				"prompt": "Regardez la vidéo pour continuer",
+				"url": "fit_content_assets/GE_Mod2_VID01_FR_Compressed_mw1o4t.mp4",
+				"streamUrl": null,
+				"showSkipButton": false,
+				"stream": false,
+				"autoplay": false,
+				"autoprogress": false,
+				"duration": 96.702676,
+				"doneText": "Continuer",
+				"title": "Bladimir",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "e44b456f-f169-4dd3-938c-90a023fa7f2f",
+			"type": "scrolling-media",
+			"subtype": "scrolling-media",
+			"name": 7,
+			"displayIndex": 8,
+			"templateName": "Scrolling mix",
+			"templateDescription": "Display long form content of any type",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "e44b456f-f169-4dd3-938c-90a023fa7f2f"
+			},
+			"data": {
+				"content": [
+					{
+						"content": "<h2 class=\"text-lg\">Aujourd'hui, je suis ici pour parler de la transformation du genre. Dans mon passé, j'étais un homme très « machiste » (sexiste).</h2><p class=\"text-lg\">J'avais l'habitude de penser que les femmes avaient un rôle et que les hommes en avaient un autre.</p><p class=\"text-lg\">Après un certain temps, ma petite amie est tombée enceinte. Nous attendions un bébé. J'ai toujours rêvé d'avoir un enfant, mais d'avoir un garçon.</p><p class=\"text-lg\">Ma pensée était que l'enfant devait être un garçon. Je voulais vraiment que ce soit un garçon. Je priais le Seigneur pour que ce soit un garçon.</p><p class=\"text-lg\">Le temps a passé et l'échographie a révélé que le bébé était une fille.</p><p class=\"text-lg\">Malheureusement, je n'aimais pas l'idée que le bébé soit une fille.</p><p class=\"text-lg\">Je ne savais pas quoi faire. J'y pensais, je le visualisais et je ne me voyais pas père d'une fille.</p><p class=\"text-lg\">Je me disais : « Comment faire ? »</p><p class=\"text-lg\">« Une fille a tellement de différences avec moi. »</p><p class=\"text-lg\">« Comment vais-je remplir ce rôle de père ? »</p><p class=\"text-lg\">Je pensais que je serais plus proche d'un garçon. <br><br>Avec le temps et la naissance de ma fille, j'ai commencé à comprendre qu'il y a des différences qui nous rapprochent.</p><p class=\"text-lg\">J'ai commencé à comprendre un peu mieux les femmes à mesure que j'endossais mon rôle de père.</p><p class=\"text-lg\">Je pouvais changer les couches sans problème.</p><p class=\"text-lg\">En fait, il n'y a pas de mystère. Je me suis senti libre avec ma fille.</p><p class=\"text-lg\">J'ai commencé à transformer ma vie.</p><p class=\"text-lg\">Une fois ma fille arrivée, je me suis rapproché des femmes, j'ai compris et visualisé le rôle transformateur que les femmes jouent dans cette société.</p>",
+						"contentType": "text"
+					},
+					{
+						"content": "fit_content_assets/GE_Mod2_Vid01_vdpgzn.mp3",
+						"contentType": "audio"
+					}
+				],
+				"prompt": "Faites défiler pour voir plus",
+				"doneText": "Continuer",
+				"preventFocus": false,
+				"title": "<br/>Si vous avez eu du mal à lire les sous-titres, lisez ou écoutez la transcription ici.",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": ""
+				}
+			}
+		},
+		{
+			"id": "9a107fc9-c508-4ebd-8ad0-5f46faca69d8",
+			"type": "speech-bubble",
+			"subtype": "default",
+			"name": 8,
+			"displayIndex": 9,
+			"templateName": "Quote",
+			"templateDescription": "Display a quote",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "9a107fc9-c508-4ebd-8ad0-5f46faca69d8"
+			},
+			"data": {
+				"author": "",
+				"avatar": "",
+				"direction": "Left",
+				"bubbleStyle": "Dark",
+				"avatarStyle": "Circle",
+				"doneText": "Continuer",
+				"title": "<h2>Bladimir montre qu’il est possible de <strong>désapprendre</strong> les idées nuisibles et discriminatoires sur le genre. </h2><h2>Il montre qu'il est possible de se transformer pour croire en l'égalité entre les hommes et les femmes : l'égalité des genres.</h2>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "dbaa8898-50e4-4a0d-8a59-df217ce75d5c",
+			"type": "scratch-to-reveal",
+			"subtype": "scratch-to-reveal",
+			"name": 9,
+			"displayIndex": 10,
+			"templateName": "Scratch to reveal",
+			"templateDescription": "Scratch to reveal the content",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "dbaa8898-50e4-4a0d-8a59-df217ce75d5c"
+			},
+			"data": {
+				"before": {
+					"label": "",
+					"content": "fit_content_assets/GE__Mod2_GS2_l8pkiy.jpg",
+					"contentType": "image"
+				},
+				"after": {
+					"label": "\n",
+					"content": "fit_content_assets/GE_Mod2_ART02_fr_wri7rc.jpg",
+					"contentType": "image"
+				},
+				"canvasBackground": null,
+				"prompt": "Grattez pour révéler le contenu",
+				"doneText": "Continuer",
+				"title": "",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "bfdd2795-18ef-4e7c-a282-a0b561c64b5f",
+			"type": "image-map",
+			"subtype": "multiple-regions",
+			"name": 10,
+			"displayIndex": 11,
+			"templateName": "Image map",
+			"templateDescription": "Map out details through a series of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "bfdd2795-18ef-4e7c-a282-a0b561c64b5f"
+			},
+			"data": {
+				"doneText": "Continuer",
+				"zoom": true,
+				"stickyCaptions": true,
+				"url": "fit_content_assets/GE_Mod2_ART02_fr_fzizt5.jpg",
+				"prompt": "Explorez chaque recoin de l'image",
+				"appearance": {
+					"waypointColor": "White"
+				},
+				"lightbox": {
+					"background": "#DDA63A",
+					"textColor": "Black"
+				},
+				"waypoints": [
+					{
+						"image": "",
+						"caption": "<h2>L’égalité des genres signifie l’égalité des droits, des responsabilités et des opportunités pour tous les individus, quel que soit leur genre.</h2>",
+						"narration": null,
+						"region": {
+							"yMax": 0.9662893676757812,
+							"xMax": 0.44515283556952007,
+							"yMin": 0,
+							"xMin": 0.19717768987928996
+						}
+					},
+					{
+						"image": "",
+						"caption": "<h2>L’égalité des genres ne signifie pas que tous les individus sont pareils. Cela signifie que vos droits, responsabilités et opportunités ne dépendent pas de votre genre.</h2>",
+						"narration": null,
+						"region": {
+							"yMax": 0.9734627278645833,
+							"xMax": 0.7062023754214473,
+							"yMin": 0.0053332010904947914,
+							"xMin": 0.45325388290528124
+						}
+					},
+					{
+						"image": "",
+						"caption": "<h2>L'égalité des genres est une question de droits humains et est importante pour une société juste.</h2>",
+						"narration": null,
+						"region": {
+							"yMax": 0.9706666056315104,
+							"xMax": 1.0000000000000002,
+							"yMin": 0.009290669759114679,
+							"xMin": 0.7109564356412289
+						}
+					}
+				],
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "e00182ef-472d-4a1f-b595-63f159697bc6",
+			"type": "title",
+			"subtype": "default",
+			"name": 11,
+			"displayIndex": 12,
+			"templateName": "Title",
+			"templateDescription": "Introduce your lesson",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "e00182ef-472d-4a1f-b595-63f159697bc6"
+			},
+			"data": {
+				"buttonText": "Regarder",
+				"exitButton": false,
+				"title": "Regardez maintenant les vidéos suivantes pour voir à quoi peut ressembler l’égalité des genres dans différents contextes.",
+				"titleType": "html",
+				"subtitle": "",
+				"subtitleType": "html",
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "150cdbcc-387a-4eeb-8828-5a12bf1c6822",
+			"type": "video",
+			"subtype": "default",
+			"name": 12,
+			"displayIndex": 13,
+			"templateName": "Single video",
+			"templateDescription": "Play a video",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "150cdbcc-387a-4eeb-8828-5a12bf1c6822"
+			},
+			"data": {
+				"prompt": "Regardez la vidéo pour continuer",
+				"url": "fit_content_assets/GE_Mod2_VID02_FR_Compressed_iyjeuv.mp4",
+				"streamUrl": null,
+				"showSkipButton": false,
+				"stream": false,
+				"autoplay": false,
+				"autoprogress": false,
+				"duration": 55.87102,
+				"doneText": "Continuer",
+				"title": "Kasara",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "11fd2512-6188-4ffe-b717-c5a09137168a",
+			"type": "scrolling-media",
+			"subtype": "scrolling-media",
+			"name": 13,
+			"displayIndex": 14,
+			"templateName": "Scrolling mix",
+			"templateDescription": "Display long form content of any type",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "11fd2512-6188-4ffe-b717-c5a09137168a"
+			},
+			"data": {
+				"content": [
+					{
+						"content": "<p class=\"text-lg \">Lorsque j'étais au Soudan, les femmes n'avaient pas de droits. </p><p class=\"text-lg \">En Ouganda, ici, les femmes ont des droits. Par exemple, les femmes vont à l'école avec les hommes. </p><p class=\"text-lg \">Un autre exemple est que les femmes parlent au téléphone. </p><p class=\"text-lg \">Les femmes deviennent des leaders. </p><p class=\"text-lg \">Les femmes cuisinent avec les hommes. </p><p class=\"text-lg \">Les femmes creusent ensemble. </p><p class=\"text-lg \">Les femmes creusent comme travail rémunéré, pour obtenir de l'argent afin de payer les frais de scolarité, par exemple. </p><p class=\"text-lg \">C'est leur droit ici en Ouganda.</p>",
+						"contentType": "text"
+					},
+					{
+						"content": "fit_content_assets/GE_Mod2_VID02_jfrrjy.mp3",
+						"contentType": "audio"
+					}
+				],
+				"prompt": "Faites défiler pour voir plus",
+				"doneText": "Continuer",
+				"preventFocus": false,
+				"title": "<br> Si vous avez eu du mal à lire les sous-titres, lisez ou écoutez la transcription ici.",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "94ae1e96-ad28-4b83-8b73-eba1f35d2ebe",
+			"type": "categorise",
+			"subtype": "true-or-false",
+			"name": 14,
+			"displayIndex": 15,
+			"templateName": "Categorize",
+			"templateDescription": "Drag to the correct category",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<p>Kasara a découvert qu'en Ouganda, les femmes avaient le droit de faire des choses qu'elle ne pouvait pas faire chez elle.</p>",
+							"content": "<br> La déclaration suivante est-elle vraie ou fausse ?",
+							"questionId": "4b7dd309-e8af-4762-87a1-50f59aff4b08",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "Faux",
+								"correct": false,
+								"answerId": "2148c6f3-7e85-4df8-a871-e06f6e6368dc",
+								"type": "text"
+							},
+							{
+								"content": "Vrai",
+								"correct": true,
+								"answerId": "a051f253-7ea4-45ed-8772-7bfb9bd8b288",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "94ae1e96-ad28-4b83-8b73-eba1f35d2ebe"
+			},
+			"data": {
+				"buttonText": "<p>Kasara a découvert qu'en Ouganda, les femmes avaient le droit de faire des choses qu'elle ne pouvait pas faire chez elle.</p>",
+				"categories": [
+					{
+						"text": "Faux",
+						"correct": false
+					},
+					{
+						"text": "Vrai",
+						"correct": true
+					}
+				],
+				"doneText": "Continuer",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "<p>Non, c'est vrai !</p>",
+					"correct": "C'est correct !",
+					"text": "<p>En Ouganda, les femmes sont capables de faire plus de choses qu’au Soudan du Sud. Les filles peuvent aller à l’école et les femmes cuisinent et creusent avec les hommes.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Faites glisser vers la bonne catégorie",
+				"title": "<br> La déclaration suivante est-elle vraie ou fausse ?",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "a0a57b22-9f85-4aa2-b0b3-d6d2b79b5e55",
+			"type": "title",
+			"subtype": "default",
+			"name": 15,
+			"displayIndex": 16,
+			"templateName": "Title",
+			"templateDescription": "Introduce your lesson",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "a0a57b22-9f85-4aa2-b0b3-d6d2b79b5e55"
+			},
+			"data": {
+				"buttonText": "Regarder",
+				"exitButton": false,
+				"title": "<h1>Regardez maintenant des femmes syriennes dans un camp pour personnes réfugiées en Jordanie parler de leur vie et de leurs relations avec leur mari.</h1>",
+				"titleType": "html",
+				"subtitle": "",
+				"subtitleType": "html",
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "9d59c079-3f1c-44ba-8da3-218beabfc307",
+			"type": "video",
+			"subtype": "default",
+			"name": 16,
+			"displayIndex": 17,
+			"templateName": "Single video",
+			"templateDescription": "Play a video",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "9d59c079-3f1c-44ba-8da3-218beabfc307"
+			},
+			"data": {
+				"prompt": "Regardez la vidéo pour continuer",
+				"url": "fit_content_assets/GE_Mod2_VID03_FR_Compressed_hq4nza.mp4",
+				"streamUrl": null,
+				"showSkipButton": false,
+				"stream": false,
+				"autoplay": false,
+				"autoprogress": false,
+				"duration": 229.929342,
+				"doneText": "Continuer",
+				"title": "Vidéo",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "7d6c097b-a2b1-4a30-9273-6188126a7a70",
+			"type": "scrolling-media",
+			"subtype": "scrolling-media",
+			"name": 17,
+			"displayIndex": 18,
+			"templateName": "Scrolling mix",
+			"templateDescription": "Display long form content of any type",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "7d6c097b-a2b1-4a30-9273-6188126a7a70"
+			},
+			"data": {
+				"content": [
+					{
+						"content": "<h2>Aucune de mes collègues n'est accompagnée de son mari ici. Elles peuvent ainsi nous faire part de leur situation. </h2><h2>Mais mon mari est avec moi au camp. Dieu merci, il m'aide. Il est toujours à mes côtés. </h2><h2>Il est handicapé. Ses jambes ont été amputées. Et il a de nombreux problèmes de santé.</h2><h2>Mais il reste fort et solide. Nous nous soutenons mutuellement. Nous parvenons à gérer nos affaires et celles de notre famille ensemble. </h2><h2>Il me soutient. Il est heureux que je travaille. Il est heureux que je puisse travailler. </h2><h2>Il est heureux de savoir que je suis une personne forte. Merci, mon mari. Merci. <br><br>Lorsque j'ai commencé à travailler, mon mari m'a encouragée. Au début, j'ai eu l'occasion de terminer mes études en dehors du camp. Certains habitants de mon quartier m'ont reproché d'étudier et de travailler en même temps. Ils m'ont demandé comment je parviendrais à concilier mes études, mon travail et la prise en charge de ma famille. J'ai souffert à cause de ma belle-mère. Mais mon mari m'a beaucoup soutenue et mes parents m'ont également encouragée. <br><br><em>Votre mari vous a-t-il soutenu ?</em></h2><h2>Oui, il m'a beaucoup soutenue. Dieu merci, lorsque j'ai des tâches à accomplir, il m'encourage à le faire Et si parfois j'ai besoin d'aide, il essaie de m'aider.<br><br><em>Avez-vous remarqué que son opinion sur vous a changé ?</em></h2><h2>Oui bien sûr, au début j'ai un peu souffert parce qu'il écoutait les gens autour de lui. Il était négatif avec moi. Il me demandait de ne pas sortir. Ils lui disaient, tu es le mari. Tu es le responsable. Alors je lui ai dit que toi et moi, nous ne ferons qu'un. Nous pourrons tout partager. Celui d'entre nous qui trouve un bon travail travaillera. Le plus important est que nos enfants reçoivent ce dont ils ont besoin.<br><br><em>Vous pensez donc que vous et votre mari êtes devenus égaux ?</em></h2><h2>Oui oui. Dieu merci. Au début, j'ai souffert, puis tout s'est amélioré. Depuis que nous sommes en Syrie, mon mari est le genre de personne qui encourage les femmes à travailler. Mais ici, dans le camp, j'ai rencontré beaucoup de problèmes. Quand j'ai dit aux gens que j'allais travailler. Cela s'est passé il y a six ans. Ils m'ont dit, vous ne pouvez pas faire ça. C'est une honte. Mon mari m'a immédiatement dit que je ne devrais pas avoir honte. Qu'il sera avec moi et que je ne fais rien de mal. Il a dit : Dans la vie, les hommes et les femmes doivent collaborer. Tu as pu trouver un emploi alors que je n'en ai pas trouvé. Nous avons donc commencé à nous relayer. S'il travaille, je m'occupe des enfants et inversement. Je trouve un travail. Je lave encore nos enfants parce que nous avons des enfants âgés de six et sept ans. <br><br>Dieu merci, notre relation a beaucoup changé. Dans le passé. Il était négatif avec moi. Son opinion de moi n'était pas très bonne. Mais aujourd'hui, nous nous respectons et nous nous apprécions mutuellement. Il respecte mon opinion. Il me respecte. J'ai remarqué qu'il respecte beaucoup ma parole.<br><br>Je n'ai pas de mari. Je suis veuve. Il n'y a pas d'homme sans femme. Et il n'y a pas de femme sans homme. Chaque couple doit collaborer pour élever de bons enfants et créer une bonne famille sans problèmes. Ils doivent se comprendre.</h2>",
+						"contentType": "text"
+					},
+					{
+						"content": "fit_content_assets/GE_Mod2_VID03_mm52bf.mp3",
+						"contentType": "audio"
+					}
+				],
+				"prompt": "Faites défiler pour voir plus",
+				"doneText": "Continuer",
+				"preventFocus": false,
+				"title": "<br/>Si vous avez eu du mal à lire les sous-titres, lisez ou écoutez la transcription ici.",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "d0ef2785-f59f-4eff-b71b-8d865232f141",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 18,
+			"displayIndex": 19,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "d0ef2785-f59f-4eff-b71b-8d865232f141"
+			},
+			"data": {
+				"prompt": "Faites glisser votre doigt vers le haut pour voir plus",
+				"items": [
+					{
+						"content": "fit_content_assets/UNW-S96_gusitr_2_krmaon.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "#ffffff",
+						"caption": "<h2>Dans quels domaines pensez-vous qu’il pourrait y avoir une plus grande égalité des genres dans votre communauté ? </h2><p></p><h2>Pensez à l’emploi, aux revenus, à la garde des enfants, aux travaux ménagers, aux loisirs, aux voyages, aux transports, aux opportunités sociales et au sport.</h2>",
+						"imagePosition": "Cover",
+						"captionStyle": "Dark"
+					}
+				],
+				"arrows": true,
+				"doneText": "Continuer",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "2a7ad7ad-bc6e-49e9-9b70-8665162b7e41",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 19,
+			"displayIndex": 20,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "",
+							"content": "<p>Vrai ou faux ? La socialisation de genre est le processus par lequel nous apprenons à jouer notre rôle de fille ou de garçon dès le plus jeune âge.</p>",
+							"questionId": "9f701051-637a-4330-8980-9f81de2adb16",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "Vrai",
+								"correct": true,
+								"answerId": "918b03a6-7e67-4d39-a523-2c5d05fb8bfc",
+								"type": "text"
+							},
+							{
+								"content": "Faux",
+								"correct": false,
+								"answerId": "78af0685-413d-4068-8a7c-207fc9ba6bf3",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "2a7ad7ad-bc6e-49e9-9b70-8665162b7e41"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 1,
+				"randomize": false,
+				"doneText": "Continuer",
+				"answers": [
+					{
+						"id": "91fa3e00-2f30-482b-b0ad-f07cce77438a",
+						"content": "Vrai",
+						"correct": true
+					},
+					{
+						"id": "a5863a08-a98b-4876-94c9-2f685a854e69",
+						"content": "Faux",
+						"correct": false
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "<p>Non, c'est vrai !</p>",
+					"correct": "C'est correct !",
+					"text": "<p>Nous apprenons tous à jouer le rôle de fille ou de garçon dès le plus jeune âge. Ce processus d’apprentissage est appelé la socialisation de genre.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Sélectionnez la bonne réponse",
+				"title": "<p>Vrai ou faux ? La socialisation de genre est le processus par lequel nous apprenons à jouer notre rôle de fille ou de garçon dès le plus jeune âge.</p>",
+				"titleType": "text",
+				"subtitle": "",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "6eb51f75-1fea-4f3d-8055-ea540acaa934",
+			"type": "circle-the-answer",
+			"subtype": "circle-the-answer",
+			"name": 20,
+			"displayIndex": 21,
+			"templateName": "Circle the answer",
+			"templateDescription": "",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"content": "<p>Vrai ou faux ? Il est impossible de changer les idées nocives sur le genre telles que nous les avons apprises dès notre plus jeune âge.</p>",
+							"questionId": "f6b95f49-0c10-4a87-bf9a-05263c8b093b",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "## Vrai",
+								"correct": false,
+								"answerId": "9fb8ec28-bbe1-4d96-8676-e5df5a46edaf",
+								"type": "text"
+							},
+							{
+								"content": "## Faux",
+								"correct": true,
+								"answerId": "f5518454-34b5-4de5-955d-7ef4f38f7771",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "6eb51f75-1fea-4f3d-8055-ea540acaa934"
+			},
+			"data": {
+				"answers": {
+					"correct": "## Faux",
+					"incorrect": [
+						"## Vrai"
+					]
+				},
+				"doneText": "Continuer",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "<p>Non, c'est faux !</p>",
+					"correct": "<p>Oui, c'est faux !</p>",
+					"text": "<p>Comme Bladimir dans la vidéo, nous <strong>pouvons</strong> changer les idées nocives sur le genre, même si nous les avons assimilées dès notre plus jeune âge. Nous pouvons réexaminer vos hypothèses et vos attentes à l'égard des hommes et des femmes.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Entourez la bonne réponse",
+				"title": "<p>Vrai ou faux ? Il est impossible de changer les idées nocives sur le genre telles que nous les avons apprises dès notre plus jeune âge.</p>",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "38fa35dd-db46-4541-9367-a8ed6a418dfb",
+			"type": "exit",
+			"subtype": "default",
+			"name": 21,
+			"displayIndex": 22,
+			"templateName": "Exit Lesson",
+			"templateDescription": "",
+			"permanent": true,
+			"metadata": {
+				"questions": [],
+				"slideId": "38fa35dd-db46-4541-9367-a8ed6a418dfb"
+			},
+			"data": {
+				"content": "<h2>Dans la prochaine leçon, nous explorerons comment nous absorbons et acceptons les normes de genre ; comment nous les intériorisons.</h2>",
+				"buttonText": "Quitter la leçon",
+				"title": "Bon travail !",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": null
+			}
+		}
+	],
+	"title": "Du rose pour les filles ?",
+	"index": 0,
+	"scorm": true,
+	"id": "66d61182905a65ae831402c4"
+}

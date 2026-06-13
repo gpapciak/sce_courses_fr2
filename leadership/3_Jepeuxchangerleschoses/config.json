@@ -1,0 +1,704 @@
+{
+	"config": {
+		"background": "fit_content_assets/UN_Woman_Background_wvnnci.jpg",
+		"colors": {
+			"background": "#FFFFFF",
+			"experimental": false,
+			"text": "#19486A"
+		},
+		"enableCustomCSS": true,
+		"customCSS": "@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\n/* EDIT THE “MAIN COLORS” BELOW TO APPLY YOUR ORGANISATION’S COLORS */\n/* Add your primary, secondary and tertiary colours by typing colour names such as \"white\" etc. or by replacing the hex color codes below. */\n:root {\n  --primary-palette-colour: #FFFFFF;\n  --secondary-palette-colour: #FFFFFF;\n  --primary-font-colour: #19486A;\n  --secondary-font-colour: #19486A;\n}\n\n/* No need to touch the code below*/\n#slides-view, #slides-view-inner, #lesson-menu {\n  color: var(--secondary-font-colour) !important;\n  background-color: var(--secondary-palette-colour) !important;\n}\n/*/ Buttons /*/\n.btn.btn-muted,\n.btn.btn-solid,\n.btn.btn-primary {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n.btn.btn-muted.__active,\n.btn.btn-muted:hover,\n.btn.btn-solid.__active,\n.btn.btn-solid:hover,\n.btn.btn-primary__active,\n.btn.btn-primary:hover {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n  filter: brightness(90%);\n}\n/* exclude game memory */\n.slide-game-memory .game-tiles .btn.btn-solid {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/ Header & Slides /*/\n/*/ Corner Box /*/\n#lesson-header-nav {\n  background: #00000040;\n  color: #fff;\n}\n/*/ Menu Button /*/\n#lesson-header-nav-menu-btn {\n  border-left: 1px solid var(--secondary-palette-colour);\n}\n/*/ Line at the Top/*/\n#lesson-header-title-content {\n  border-bottom: 1px solid var(--secondary-font-colour);\n  color: var(--secondary-font-colour);\n}\n/*/ Progress Bar /*/\n#indicator {\n  background-color: #00000040;\n  color: var(--primary-palette-colour);\n}\n/*/ Line at the bottom/*/\n#slides {\n  border-bottom: 1px solid var(--secondary-font-colour);\n}\n/*/ Image Background Color When You Zoom in/*/\n.pswp__item {\n  background: var(--primary-palette-colour);\n}\n\n/*/----- Multiple Choice Slides ------/*/\n/*/Multiple Choice Slides Selected Button/*/\n.selectable.active .btn {\n  background-color: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Incorrect/*/\n.slide-multiple-choice-game.state-complete .selectable.incorrect .btn {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Correct/*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/-----------------------------------/*/\n\n/*/Chat Bubble on selected/*/\n.slide-chat.show-msg-true .message--answer.active {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/Chat Bubble, the Pointy Part/*/\n.slide-chat.show-msg-true .message--answer.active:after {\n  border-color: var(--primary-palette-colour) transparent transparent;\n}\n/*/Expandable List/*/\n.slide-expandable-list .item.active .item-button,\n.slide-expandable-list .item.active .item-button:after {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n\n@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\nh1 {\nfont-family: 'Mulish', sans-serif;\n}\n\n\n/*Line at top of the screen*/\n#lesson-header-title-content {\n  border-bottom: 3px solid  transparent;\n  color: #fff;\n}\n\n#lesson-header-nav-menu-btn {\nborder-left: 1px solid #C5192D;\n}\n\n/*Header block colour*/\n#lesson-header  {\n   background: #C5192D;\n   box-shadow: 0px 12px 10px -10px rgba(0,0,0,0.4);\n}\n\n/*Progress Bar*/\n#indicator {\n  background: #19486A;\n  color: #DDA63A;\n}\n  \n/*Top right rectangle*/\n#lesson-header-nav {\n color: #C5192D; \nbackground: #fff;\n  -webkit-clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\n  clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\nfont-size: 85%;\n  height: 120%;\n  width: auto;\n  font-weight: bold;\n  margin-right: 10px;\n   padding: 10px;\n  padding-left: 0px;\n  margin-top: -5px;\n  margin-left: 10px;\nmargin-bottom: -5px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted {\n color: #fff; \n background: #C5192D;\n border-radius: 0px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted:hover {\n color: #19486A; \n background: #DDA63A;\n border-radius: 0px;\n  opacity: 1;\n}\n\n/*Multiple Choice Front Block*/\n/*Also Controls Exit Lesson Button*/\n/*Also Controls Title Slide Button*/\n.btn.btn-solid {\n  background: #0A97D9;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n.btn.btn-solid:hover {\n  background: #19486A;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n/*Multiple Choice Selected Answer*/\n.selectable.active .btn {\n  background: #628086; \n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Multiple Choice Reveal Correct Answer*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background-color: #0A97D9;\n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Image Slider*/\n.slide-image-slider .style-default .caption-content {\n  background: #C5192D;\n\n  color: #fff;\n\n}\n\n.slide-image-slider .style-dark .caption-content {\n  background-color: #19486A; \n  color: #fff;\n  border-radius: 0px;\n \n}\n\n.slide-image-slider .style-light .caption-content {\n  background-color: #DDA63A; \n  color: #fff;\n  border-radius: 0px;\n  \n}\n\n.slide-scratch-to-reveal.state-touched .btn-replay {\n    background: ;\n}\n\n.btn.btn-solid .btn-block {\n  color: #86BC25; \n  background: #ffffff00;\n  border: 5px solid #86BC25;\n  border-radius: 8px;\n}\n\n.slide-expandable-list .item-button:after {\ncolor: #fff;\n}\n\n.slide-expandable-list .item.active .item-button:after {\nbackground: none;\n  color: #fff;\n}\n\n/*Expandable List (Accordion)*/\n.slide-expandable-list .btn.btn-solid {\n   background-color: #DDA63A;\n  \n   color: #fff;\n   border-radius: 0px;\n  margin-bottom: 3px;\n}\n\n/*Expandable List (Accordion)*/\n .slide-expandable-list .item.active .item-button {\n   background: #C5192D;\n  \n   color: #fff;\n   border-radius: 0px;\n}\n\n/* Backside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title, .slide-reveal .btn-reveal-desc {\n  background:#003B5D;\n  \n  color: #fff;\n  border-radius: 0px;\n}\n\n/* Frontside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title {\n  background: #C5192D;\n  color: #fff;\n  border-radius: 0px;\n}\n\n/*Connect Template*/\n.slide-connect .connect-box {\n  font-weight: bold;\n  background:  #fff;\n  border: 3px solid #003B5D;\n  border-radius: 5px;\n  color: #003B5D;\n}\n\n.slide-connect .connect-box.complete {\n  background: #C5192D;\n  border: 3px solid #fff;\n  color: #fff;\n}\n  \n/*Image Gallery Dots (not visited)*/\n.slide-image-gallery .pagination .dot {\n background:#003B5D;\n  border-radius: 2px;\n  color:  #fff;\n}\n\n/*Image Gallery Dots (visited)*/\n.slide-image-gallery .pagination .dot.active {\n  background: #fff;\n  border-radius: 10px;\n  color:  #C5192D;\n    animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*(background is the fill in, color is the outline, opposite for non-active)*/ \n\n\n.slide-image-waypoints .next-wp {\n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n.slide-image-waypoints .prev-wp  { \n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n/*Chat Multiple Choice*/\n/*Left Screen*/\n.slide-chat .chat-msg.pull-left {\n  background:#003B5D;\n  color: #fff;\n}\n\n/*Right Screen*/\n.slide-chat .message--answer {\n  background: #C5192D;\n  color: #fff;\n  border: 2px solid #fff;\n}\n\n.slide-chat.show-msg-true .message--answer.active {\nbackground: #fff;\n  border: 2px solid #C5192D;\ncolor: #C5192D;\n}\n\n/*Incorrect Answer*/ \n.slide-chat.state-complete .chat-msg.incorrect {\n   background: #2b2b2b;\n  color: #fff;\n}\n\n/*Correct Answer*/ \n.slide-chat.state-complete .chat-msg.correct {\n  background: #C5192D;\n  color: #fff;\n  border: 3px solid #fff;\n}\n.slide-chat .message--question:after {\nborder-color: rgba(0, 59, 93,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat .message--answer:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n.slide-chat.state-complete .chat-msg.correct:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-game-true-or-false .game-statement {\n  \tbackground: #C5192D;\n  \n    border-radius: 0px;\n  \tcolor: #fff;\n}\n\n/*External URL*/\n.slide-url .exit-btn {\n  background: #433a6f;\n  color: #fff;\n}\n\n/*Comparison*/\n   /*Bar*/ .slider .slider-knob {\n     background: #C5192D;\n}\n\n/*Knob (top)*/ .slider .slider-knob::before {\n   Background: #fff;\n   Border: 1px solid #C5192D;\nanimation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*Knob (bottom)*/ .slider .slider-knob::after {\n   Background: #fff;\n   Border: 1px solid #C5192D;\n  animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n.quote.quote-dk .quote-bg {\nbackground: #003B5D;\n  opacity: 1;\n}\n\n\n.slide-ratio .ratio-bar-container {\nbackground: #C5192D;\n  color: #C5192D;\n}\n\n/*Memory Game*/\n.slide-game-memory .game-tiles .btn.btn-solid {\nbackground: #C5192D;\nborder: 2px solid #fff;\nborder-radius: 0px;\n  color: #fff;\n}\n\n.slide-game-memory .tile.active .tile-back {\nbackground: #fff;\nborder: 2px solid #C5192D;\nborder-radius: 0px;\ncolor: #003b5d;\n}\n/*LIKERT SURVEY TEMPLATE*/\n/*Numbers under bar*/\n.slide-slider-survey .slider-label {\ncolor: #00313c;\nfont-weight: bold;\n}\n\n.slide-slider-survey .slider-bar{\nbackground: #00313c;\n}\n\n/*Instruction over the bar*/\n.slider-knob-value.text-md.text-nowrap {\nbackground: #C5192D;\n  color: #fff;\nfont-size: 18px;\n}\n\n\n/*Circle*/\n.slide-slider-survey .slider-knob-input {\nbackground: #fff;\n  border: 2px solid #C5192D;\n}\n\n/*Left legend*/\n.slider-label-min.pull-left {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n/*Right legend*/\n.slider-label-max.pull-right {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n.slide-slider-survey .slider-notch::before {\nbackground: #00313c;\n}\n\n.slide-slider-survey .slider-notch::after {\nbackground: #00313c;\n}\n\n\n.slide-speech-bubble .quote.pull-left.quote-dk:after {\n    content: \"\";\n    position: absolute;\n    top: 100%;\n    border-style: solid;\n    border-color: rgba(25,72,106,1) transparent transparent;\n    right: auto;\n    left: 22%;\n    border-width: 20px 20px 20px 0;\n}\n\n@keyframes pulse {\n0% {\ntransform: scale(0.95);\n}\n\n90% {\ntransform: scale(1);\nbox-shadow: 0 0 0 4px #DDA63A;\n}\n\n100% {\ntransform: scale(0.95);\n}\n}\n  \n.slide-video .slide-footer .slide-footer-prompt-content {\ncolor: #fff;\n}",
+		"direction": "ltr",
+		"disableInteractionSummary": true,
+		"disableLessonScore": false,
+		"hasAnswerFeedback": true,
+		"hasScormExitButton": false,
+		"preventLogoutOnExit": false,
+		"indicator": true,
+		"logo": "fit_content_assets/SCE_logowhite_auvz0l.png",
+		"minimumScore": 0,
+		"pageNumbers": true,
+		"pagination": false,
+		"soundDisabled": false,
+		"language": "fr"
+	},
+	"slides": [
+		{
+			"id": "180243ce-ca5a-4b9e-a9fb-d232686c3321",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 0,
+			"displayIndex": 1,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "180243ce-ca5a-4b9e-a9fb-d232686c3321"
+			},
+			"data": {
+				"prompt": "Faites glisser votre doigt vers le haut pour voir plus",
+				"items": [
+					{
+						"content": "fit_content_assets/LE_Mod1_ART02_douqi3.jpg",
+						"contentType": "image",
+						"position": "Middle",
+						"color": "",
+						"caption": "<h1><strong>Je peux changer les choses !</strong></h1>",
+						"imagePosition": "Cover",
+						"captionStyle": "Default"
+					}
+				],
+				"arrows": true,
+				"doneText": "Continuer",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "029f9499-be72-43ca-887b-15bcf5cfbac4",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 1,
+			"displayIndex": 2,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "029f9499-be72-43ca-887b-15bcf5cfbac4"
+			},
+			"data": {
+				"prompt": "Faites glisser votre doigt vers le haut pour voir plus",
+				"items": [
+					{
+						"content": "fit_content_assets/IND_Agriculture_UN_Women_Ruhani_Kaur_10_-1000_dngyaa.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "#ffffff",
+						"caption": "<h2>Il existe de nombreuses idées différentes sur la manière dont une bonne ledeuse ou un bon leader doit se comporter. Mais même si certaines choses, comme l'intégrité et une bonne communication, sont toujours nécessaires,  <strong>différentes situations peuvent nécessiter différentes manière de leader</strong>.</h2>",
+						"imagePosition": "Cover",
+						"captionStyle": "Light"
+					},
+					{
+						"content": "",
+						"contentType": "image",
+						"position": "Middle",
+						"color": "#ffffff",
+						"caption": "## Voyez ce que vous pensez des exemples suivants.",
+						"imagePosition": "Middle",
+						"captionStyle": "Light"
+					}
+				],
+				"arrows": true,
+				"doneText": "Continuer",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "1abab223-08e7-491a-af0a-525dd72145bb",
+			"type": "image-gallery",
+			"subtype": "image-gallery",
+			"name": 2,
+			"displayIndex": 3,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "1abab223-08e7-491a-af0a-525dd72145bb"
+			},
+			"data": {
+				"prompt": "Faites glisser pour continuer",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": "fit_content_assets/LE_Mod1_kids__ploa35.jpg",
+						"caption": "<h1>Puis-je le faire ?</h1><h3>Les leadeuses et leadeurs de la communauté réfléchissent à l'opportunité de soutenir la création d'un groupe de garde d'enfants géré par des bénévoles. Elles et ils veulent savoir comment cela pourrait être organisé : le personnel, les horaires d'ouverture, pour quels âges.</h3>"
+					}
+				],
+				"doneText": "Continuer",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "d75478ef-495b-4b38-bc0a-305636d46593",
+			"type": "image-gallery",
+			"subtype": "image-gallery",
+			"name": 3,
+			"displayIndex": 4,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "d75478ef-495b-4b38-bc0a-305636d46593"
+			},
+			"data": {
+				"prompt": "Faites glisser pour continuer",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": "fit_content_assets/LE_Mod1_Isabel-qu-1000_qnnjvp.jpg",
+						"caption": "<h3>Isabel se demande si elle devrait se présenter comme l'une des leadeuses du groupe.</h3>"
+					}
+				],
+				"doneText": "Continuer",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "90a1321b-eb89-4ad6-8b5e-050885cee297",
+			"type": "text-sequence",
+			"subtype": "text-sequence",
+			"name": 4,
+			"displayIndex": 5,
+			"templateName": "Sequence",
+			"templateDescription": "Display a sequence of text",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "90a1321b-eb89-4ad6-8b5e-050885cee297"
+			},
+			"data": {
+				"prompt": "En savoir plus",
+				"label": "",
+				"canGoBack": true,
+				"doneText": "Continuer",
+				"content": [
+					"## « Je ne suis pas à la hauteur. »",
+					"## « Je n’ai jamais fait quelque chose comme ça auparavant. »",
+					"## « Je n’ai pas les compétences nécessaires. »",
+					"## « Quelqu’un d’autre pourrait faire ça mieux. »"
+				],
+				"title": "<p>Telles sont les premières réflexions d'Isabel.</p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "9a7d3b4e-c683-4318-b664-4d2a23eb8f70",
+			"type": "text-sequence",
+			"subtype": "text-sequence",
+			"name": 5,
+			"displayIndex": 6,
+			"templateName": "Sequence",
+			"templateDescription": "Display a sequence of text",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "9a7d3b4e-c683-4318-b664-4d2a23eb8f70"
+			},
+			"data": {
+				"prompt": "En savoir plus",
+				"label": "",
+				"canGoBack": true,
+				"doneText": "Continuer",
+				"content": [
+					"## « J'organise chaque jour des choses pour ma famille. J’ai les compétences nécessaires. »",
+					"## « Je suis doué pour écouter et parler aux gens. »",
+					"## « Je crois vraiment que j’ai quelque chose à apporter. »",
+					"## « Je peux le faire aussi bien que n’importe qui d’autre. »"
+				],
+				"title": "<p>Voici quelques exemples de réflexions qui pourrait l'aider à   contrer ses doutes.</p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "3022ff73-ad42-42ae-9269-3fa9bb646480",
+			"type": "image-gallery",
+			"subtype": "image-gallery",
+			"name": 6,
+			"displayIndex": 7,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "3022ff73-ad42-42ae-9269-3fa9bb646480"
+			},
+			"data": {
+				"prompt": "Faites glisser pour continuer",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": "fit_content_assets/LE_Mod1_ART02-1000_pfqdh7.jpg",
+						"caption": "<h2>Finalement, Isabel se propose de devenir l'organisatrice principale.</h2>"
+					}
+				],
+				"doneText": "Continuer",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "9ba24355-a143-4c70-af01-5a177399c229",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 7,
+			"displayIndex": 8,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "",
+							"content": "Selon vous, que devrait-elle faire en premier ?",
+							"questionId": "d3414fb5-adfb-45e8-baf6-dfff1633e181",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>Organiser une réunion pour rassembler tous ceux et toutes celles qui souhaitent s'impliquer.</p>",
+								"correct": true,
+								"answerId": "31f1f34c-3f07-4146-bc5d-f8bb3916ce22",
+								"type": "text"
+							},
+							{
+								"content": "Attribuer des rôles à toutes les autres femmes.",
+								"correct": false,
+								"answerId": "98d78cfd-dbcc-467f-a437-b034ce09862c",
+								"type": "text"
+							},
+							{
+								"content": "Dire aux leadeurs de la communauté qu’elle le gérera elle-même.",
+								"correct": false,
+								"answerId": "c7d8a3f8-758c-4f70-81eb-b427d2f9f71e",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "9ba24355-a143-4c70-af01-5a177399c229"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 1,
+				"randomize": true,
+				"doneText": "Continuer",
+				"answers": [
+					{
+						"id": "c1b4afca-32f9-41d5-98a7-65437bf551ff",
+						"content": "<p>Organiser une réunion pour rassembler tous ceux et toutes celles qui souhaitent s'impliquer.</p>",
+						"correct": true
+					},
+					{
+						"id": "4c2ba4df-bd21-494c-8b07-498787209853",
+						"content": "Attribuer des rôles à toutes les autres femmes.",
+						"correct": false
+					},
+					{
+						"id": "8debc660-3ab5-45ee-abea-3af865d072b9",
+						"content": "Dire aux leadeurs de la communauté qu’elle le gérera elle-même.",
+						"correct": false
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Pas tout à fait...",
+					"correct": "C’est correct !",
+					"text": "Elle devrait commencer par **rassembler tout le monde** afin que chaque personne qui le souhaite puisse contribuer. Il est trop tôt pour attribuer des rôles, car elle ne connaît pas les compétences et les intérêts des autres femmes. Et il y a beaucoup trop de travail pour qu’elle s’en charge elle-même.",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Sélectionnez la bonne réponse",
+				"title": "Selon vous, que devrait-elle faire en premier ?",
+				"titleType": "text",
+				"subtitle": "",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "6517cec0-e73e-4a5d-9f14-a5a3841b0739",
+			"type": "chat",
+			"subtype": "one-of-three",
+			"name": 8,
+			"displayIndex": 9,
+			"templateName": "Chat",
+			"templateDescription": "",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"content": "## Elle dirige la première réunion avec les autres femmes. Selon vous, que devrait-elle faire ?",
+							"questionId": "11e704fb-faef-49dc-b907-2184e07e174b",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "Donner des ordres et dire à chacune d’entre elles exactement ce qu’elle veut qu’elles fassent.",
+								"correct": false,
+								"answerId": "23c64268-ae8e-4818-b849-c5de38ad5027",
+								"type": "text"
+							},
+							{
+								"content": "Laisser son mari, qui est beaucoup plus confiant qu’elle, diriger la réunion et organiser les femmes.",
+								"correct": false,
+								"answerId": "726d6e81-6917-4e69-a1e9-9f424698335a",
+								"type": "text"
+							},
+							{
+								"content": "Mener une discussion au cours de laquelle tout le monde partage ses idées et les décisions peuvent être prises ensemble.",
+								"correct": true,
+								"answerId": "dd53fbf7-7306-425a-b741-e2c12fef5b58",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "6517cec0-e73e-4a5d-9f14-a5a3841b0739"
+			},
+			"data": {
+				"message": {
+					"responder": "Quelle est votre réponse ?",
+					"sender": "",
+					"content": "## Elle dirige la première réunion avec les autres femmes. Selon vous, que devrait-elle faire ?"
+				},
+				"answers": {
+					"correct": "Mener une discussion au cours de laquelle tout le monde partage ses idées et les décisions peuvent être prises ensemble.",
+					"incorrect": [
+						"Donner des ordres et dire à chacune d’entre elles exactement ce qu’elle veut qu’elles fassent.",
+						"Laisser son mari, qui est beaucoup plus confiant qu’elle, diriger la réunion et organiser les femmes."
+					]
+				},
+				"doneText": "Continuer",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Pas tout à fait...",
+					"correct": "C’est correct !",
+					"text": "Elle ne tirera peut-être pas le meilleur parti des gens si elle se contente de donner des ordres. Et même si l’idée de confier la réunion à son mari peut sembler rassurante, il est probable que les autres femmes seraient plus ouvertes si c’était elle qui s’en chargeait, et qu’elle ferait un meilleur travail. \n<br/><br/>Elle devrait donc mener une discussion à laquelle tout le monde peut participer et où les décisions sont prises ensemble.",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Sélectionnez la bonne réponse",
+				"title": null,
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "f01679e4-3b98-44e0-a831-74209a9e31cd",
+			"type": "circle-the-answer",
+			"subtype": "circle-the-answer",
+			"name": 9,
+			"displayIndex": 10,
+			"templateName": "Circle the answer",
+			"templateDescription": "",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"content": "Lorsqu’elle parle avec d’autres femmes qui souhaitent aider, elle doit :",
+							"questionId": "e6bb067e-20d1-4908-8ae6-da1f71196c0d",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "## Être d’accord avec tout ce qu'elles disent.",
+								"correct": false,
+								"answerId": "853ff9e1-000d-45fe-bd59-61a04aba1681",
+								"type": "text"
+							},
+							{
+								"content": "<h2>Parler très fort pour faire comprendre que c'est elle la cheffe.</h2>",
+								"correct": false,
+								"answerId": "5eeff3fa-b919-46d7-a60f-5524f1876989",
+								"type": "text"
+							},
+							{
+								"content": "## Les encourager à exprimer leur opinion.",
+								"correct": true,
+								"answerId": "98febb0b-4b81-4618-8ac1-9a7ca75dc2a8",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "f01679e4-3b98-44e0-a831-74209a9e31cd"
+			},
+			"data": {
+				"answers": {
+					"correct": "## Les encourager à exprimer leur opinion.",
+					"incorrect": [
+						"## Être d’accord avec tout ce qu'elles disent.",
+						"<h2>Parler très fort pour faire comprendre que c'est elle la cheffe.</h2>"
+					]
+				},
+				"doneText": "Continuer",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Pas tout à fait...",
+					"correct": "C’est correct !",
+					"text": "<p>Pour un projet comme celui-ci, il est utile que tout le monde partage ses idées. Mais cela ne veut pas dire qu'elle doit automatiquement être d'accord avec tout ce que les autres disent. Elle n'a pas non plus besoin de prouver qu'elle est la cheffe en parlant très fort.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Entourez la bonne réponse",
+				"title": "Lorsqu’elle parle avec d’autres femmes qui souhaitent aider, elle doit :",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "3aa77c4c-670b-4381-b736-8819ebc07a41",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 10,
+			"displayIndex": 11,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "",
+							"content": "Selon vous, quel type de leadership ce scénario requiert-il ?",
+							"questionId": "56d2963d-2783-478c-aad7-21013d495659",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>Dirigeant</p>",
+								"correct": false,
+								"answerId": "ce9ebf6d-f196-4d37-b47a-c6feba270ce5",
+								"type": "text"
+							},
+							{
+								"content": "Démocratique",
+								"correct": true,
+								"answerId": "c1dc1e13-7f72-4e1a-bd98-1ed270538ba5",
+								"type": "text"
+							},
+							{
+								"content": "Visionnaire",
+								"correct": false,
+								"answerId": "f5279265-1559-4f1c-8503-fd119ce9ab0f",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "3aa77c4c-670b-4381-b736-8819ebc07a41"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 1,
+				"randomize": true,
+				"doneText": "Continuer",
+				"answers": [
+					{
+						"id": "77d8e036-6378-4f31-a5a5-b55d5df603d1",
+						"content": "<p>Dirigeant</p>",
+						"correct": false
+					},
+					{
+						"id": "6c534cac-fc65-4570-9d9f-c4c2cd05193a",
+						"content": "Démocratique",
+						"correct": true
+					},
+					{
+						"id": "a4edc4bb-b49b-46d4-b448-8c64d34c5b27",
+						"content": "Visionnaire",
+						"correct": false
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Pas tout à fait...",
+					"correct": "C’est correct !",
+					"text": "Un style de leadership **démocratique** fonctionnerait bien ici. Il est temps pour tout le monde de faire entendre sa voix. Impliquer tout le monde garantit la meilleure utilisation de leurs compétences et de leurs intérêts.",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Sélectionnez la bonne réponse",
+				"title": "Selon vous, quel type de leadership ce scénario requiert-il ?",
+				"titleType": "text",
+				"subtitle": "",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "3706c955-fe87-4067-a4f3-2517b6b7c1a7",
+			"type": "exit",
+			"subtype": "default",
+			"name": 11,
+			"displayIndex": 12,
+			"templateName": "Exit Lesson",
+			"templateDescription": "",
+			"permanent": true,
+			"metadata": {
+				"questions": [],
+				"slideId": "3706c955-fe87-4067-a4f3-2517b6b7c1a7"
+			},
+			"data": {
+				"content": "## Dans la leçon suivante, vous réfléchirez à ce qu’il faut faire dans deux autres situations.",
+				"buttonText": "Quitter la leçon",
+				"title": "Vous êtes sur la bonne lancée !",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": null
+			}
+		}
+	],
+	"title": "Je peux changer les choses !",
+	"index": 0,
+	"scorm": true,
+	"id": "66d61184905a65ae83140d28"
+}

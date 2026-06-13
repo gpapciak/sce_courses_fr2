@@ -1,0 +1,937 @@
+{
+	"config": {
+		"background": "fit_content_assets/UN_Woman_Background_wvnnci.jpg",
+		"colors": {
+			"background": "#FFFFFF",
+			"experimental": false,
+			"text": "#19486A"
+		},
+		"enableCustomCSS": true,
+		"customCSS": "@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\n/* EDIT THE “MAIN COLORS” BELOW TO APPLY YOUR ORGANISATION’S COLORS */\n/* Add your primary, secondary and tertiary colours by typing colour names such as \"white\" etc. or by replacing the hex color codes below. */\n:root {\n  --primary-palette-colour: #FFFFFF;\n  --secondary-palette-colour: #FFFFFF;\n  --primary-font-colour: #19486A;\n  --secondary-font-colour: #19486A;\n}\n\n/* No need to touch the code below*/\n#slides-view, #slides-view-inner, #lesson-menu {\n  color: var(--secondary-font-colour) !important;\n  background-color: var(--secondary-palette-colour) !important;\n}\n/*/ Buttons /*/\n.btn.btn-muted,\n.btn.btn-solid,\n.btn.btn-primary {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n.btn.btn-muted.__active,\n.btn.btn-muted:hover,\n.btn.btn-solid.__active,\n.btn.btn-solid:hover,\n.btn.btn-primary__active,\n.btn.btn-primary:hover {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n  filter: brightness(90%);\n}\n/* exclude game memory */\n.slide-game-memory .game-tiles .btn.btn-solid {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/ Header & Slides /*/\n/*/ Corner Box /*/\n#lesson-header-nav {\n  background: #00000040;\n  color: #fff;\n}\n/*/ Menu Button /*/\n#lesson-header-nav-menu-btn {\n  border-left: 1px solid var(--secondary-palette-colour);\n}\n/*/ Line at the Top/*/\n#lesson-header-title-content {\n  border-bottom: 1px solid var(--secondary-font-colour);\n  color: var(--secondary-font-colour);\n}\n/*/ Progress Bar /*/\n#indicator {\n  background-color: #00000040;\n  color: var(--primary-palette-colour);\n}\n/*/ Line at the bottom/*/\n#slides {\n  border-bottom: 1px solid var(--secondary-font-colour);\n}\n/*/ Image Background Color When You Zoom in/*/\n.pswp__item {\n  background: var(--primary-palette-colour);\n}\n\n/*/----- Multiple Choice Slides ------/*/\n/*/Multiple Choice Slides Selected Button/*/\n.selectable.active .btn {\n  background-color: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Incorrect/*/\n.slide-multiple-choice-game.state-complete .selectable.incorrect .btn {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Correct/*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/-----------------------------------/*/\n\n/*/Chat Bubble on selected/*/\n.slide-chat.show-msg-true .message--answer.active {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/Chat Bubble, the Pointy Part/*/\n.slide-chat.show-msg-true .message--answer.active:after {\n  border-color: var(--primary-palette-colour) transparent transparent;\n}\n/*/Expandable List/*/\n.slide-expandable-list .item.active .item-button,\n.slide-expandable-list .item.active .item-button:after {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n\n@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\nh1 {\nfont-family: 'Mulish', sans-serif;\n}\n\n\n/*Line at top of the screen*/\n#lesson-header-title-content {\n  border-bottom: 3px solid  transparent;\n  color: #fff;\n}\n\n#lesson-header-nav-menu-btn {\nborder-left: 1px solid #C5192D;\n}\n\n/*Header block colour*/\n#lesson-header  {\n   background: #C5192D;\n   box-shadow: 0px 12px 10px -10px rgba(0,0,0,0.4);\n}\n\n/*Progress Bar*/\n#indicator {\n  background: #19486A;\n  color: #DDA63A;\n}\n  \n/*Top right rectangle*/\n#lesson-header-nav {\n color: #C5192D; \nbackground: #fff;\n  -webkit-clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\n  clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\nfont-size: 85%;\n  height: 120%;\n  width: auto;\n  font-weight: bold;\n  margin-right: 10px;\n   padding: 10px;\n  padding-left: 0px;\n  margin-top: -5px;\n  margin-left: 10px;\nmargin-bottom: -5px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted {\n color: #fff; \n background: #C5192D;\n border-radius: 0px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted:hover {\n color: #19486A; \n background: #DDA63A;\n border-radius: 0px;\n  opacity: 1;\n}\n\n/*Multiple Choice Front Block*/\n/*Also Controls Exit Lesson Button*/\n/*Also Controls Title Slide Button*/\n.btn.btn-solid {\n  background: #0A97D9;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n.btn.btn-solid:hover {\n  background: #19486A;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n/*Multiple Choice Selected Answer*/\n.selectable.active .btn {\n  background: #628086; \n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Multiple Choice Reveal Correct Answer*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background-color: #0A97D9;\n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Image Slider*/\n.slide-image-slider .style-default .caption-content {\n  background: #C5192D;\n\n  color: #fff;\n\n}\n\n.slide-image-slider .style-dark .caption-content {\n  background-color: #19486A; \n  color: #fff;\n  border-radius: 0px;\n \n}\n\n.slide-image-slider .style-light .caption-content {\n  background-color: #DDA63A; \n  color: #fff;\n  border-radius: 0px;\n  \n}\n\n.slide-scratch-to-reveal.state-touched .btn-replay {\n    background: ;\n}\n\n.btn.btn-solid .btn-block {\n  color: #86BC25; \n  background: #ffffff00;\n  border: 5px solid #86BC25;\n  border-radius: 8px;\n}\n\n.slide-expandable-list .item-button:after {\ncolor: #fff;\n}\n\n.slide-expandable-list .item.active .item-button:after {\nbackground: none;\n  color: #fff;\n}\n\n/*Expandable List (Accordion)*/\n.slide-expandable-list .btn.btn-solid {\n   background-color: #DDA63A;\n  \n   color: #fff;\n   border-radius: 0px;\n  margin-bottom: 3px;\n}\n\n/*Expandable List (Accordion)*/\n .slide-expandable-list .item.active .item-button {\n   background: #C5192D;\n  \n   color: #fff;\n   border-radius: 0px;\n}\n\n/* Backside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title, .slide-reveal .btn-reveal-desc {\n  background:#003B5D;\n  \n  color: #fff;\n  border-radius: 0px;\n}\n\n/* Frontside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title {\n  background: #C5192D;\n  color: #fff;\n  border-radius: 0px;\n}\n\n/*Connect Template*/\n.slide-connect .connect-box {\n  font-weight: bold;\n  background:  #fff;\n  border: 3px solid #003B5D;\n  border-radius: 5px;\n  color: #003B5D;\n}\n\n.slide-connect .connect-box.complete {\n  background: #C5192D;\n  border: 3px solid #fff;\n  color: #fff;\n}\n  \n/*Image Gallery Dots (not visited)*/\n.slide-image-gallery .pagination .dot {\n background:#003B5D;\n  border-radius: 2px;\n  color:  #fff;\n}\n\n/*Image Gallery Dots (visited)*/\n.slide-image-gallery .pagination .dot.active {\n  background: #fff;\n  border-radius: 10px;\n  color:  #C5192D;\n    animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*(background is the fill in, color is the outline, opposite for non-active)*/ \n\n\n.slide-image-waypoints .next-wp {\n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n.slide-image-waypoints .prev-wp  { \n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n/*Chat Multiple Choice*/\n/*Left Screen*/\n.slide-chat .chat-msg.pull-left {\n  background:#003B5D;\n  color: #fff;\n}\n\n/*Right Screen*/\n.slide-chat .message--answer {\n  background: #C5192D;\n  color: #fff;\n  border: 2px solid #fff;\n}\n\n.slide-chat.show-msg-true .message--answer.active {\nbackground: #fff;\n  border: 2px solid #C5192D;\ncolor: #C5192D;\n}\n\n/*Incorrect Answer*/ \n.slide-chat.state-complete .chat-msg.incorrect {\n   background: #2b2b2b;\n  color: #fff;\n}\n\n/*Correct Answer*/ \n.slide-chat.state-complete .chat-msg.correct {\n  background: #C5192D;\n  color: #fff;\n  border: 3px solid #fff;\n}\n.slide-chat .message--question:after {\nborder-color: rgba(0, 59, 93,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat .message--answer:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n.slide-chat.state-complete .chat-msg.correct:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-game-true-or-false .game-statement {\n  \tbackground: #C5192D;\n  \n    border-radius: 0px;\n  \tcolor: #fff;\n}\n\n/*External URL*/\n.slide-url .exit-btn {\n  background: #433a6f;\n  color: #fff;\n}\n\n/*Comparison*/\n   /*Bar*/ .slider .slider-knob {\n     background: #C5192D;\n}\n\n/*Knob (top)*/ .slider .slider-knob::before {\n   Background: #fff;\n   Border: 1px solid #C5192D;\nanimation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*Knob (bottom)*/ .slider .slider-knob::after {\n   Background: #fff;\n   Border: 1px solid #C5192D;\n  animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n.quote.quote-dk .quote-bg {\nbackground: #003B5D;\n  opacity: 1;\n}\n\n\n.slide-ratio .ratio-bar-container {\nbackground: #C5192D;\n  color: #C5192D;\n}\n\n/*Memory Game*/\n.slide-game-memory .game-tiles .btn.btn-solid {\nbackground: #C5192D;\nborder: 2px solid #fff;\nborder-radius: 0px;\n  color: #fff;\n}\n\n.slide-game-memory .tile.active .tile-back {\nbackground: #fff;\nborder: 2px solid #C5192D;\nborder-radius: 0px;\ncolor: #003b5d;\n}\n/*LIKERT SURVEY TEMPLATE*/\n/*Numbers under bar*/\n.slide-slider-survey .slider-label {\ncolor: #00313c;\nfont-weight: bold;\n}\n\n.slide-slider-survey .slider-bar{\nbackground: #00313c;\n}\n\n/*Instruction over the bar*/\n.slider-knob-value.text-md.text-nowrap {\nbackground: #C5192D;\n  color: #fff;\nfont-size: 18px;\n}\n\n\n/*Circle*/\n.slide-slider-survey .slider-knob-input {\nbackground: #fff;\n  border: 2px solid #C5192D;\n}\n\n/*Left legend*/\n.slider-label-min.pull-left {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n/*Right legend*/\n.slider-label-max.pull-right {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n.slide-slider-survey .slider-notch::before {\nbackground: #00313c;\n}\n\n.slide-slider-survey .slider-notch::after {\nbackground: #00313c;\n}\n\n\n.slide-speech-bubble .quote.pull-left.quote-dk:after {\n    content: \"\";\n    position: absolute;\n    top: 100%;\n    border-style: solid;\n    border-color: rgba(25,72,106,1) transparent transparent;\n    right: auto;\n    left: 22%;\n    border-width: 20px 20px 20px 0;\n}\n\n@keyframes pulse {\n0% {\ntransform: scale(0.95);\n}\n\n90% {\ntransform: scale(1);\nbox-shadow: 0 0 0 4px #DDA63A;\n}\n\n100% {\ntransform: scale(0.95);\n}\n}\n  \n.slide-video .slide-footer .slide-footer-prompt-content {\ncolor: #fff;\n}",
+		"direction": "ltr",
+		"disableInteractionSummary": true,
+		"disableLessonScore": false,
+		"hasAnswerFeedback": true,
+		"hasScormExitButton": false,
+		"preventLogoutOnExit": false,
+		"indicator": true,
+		"logo": "fit_content_assets/SCE_logowhite_auvz0l.png",
+		"minimumScore": 0,
+		"pageNumbers": true,
+		"pagination": false,
+		"soundDisabled": false,
+		"language": "fr"
+	},
+	"slides": [
+		{
+			"id": "e474b402-c7c4-4fc2-ad4a-375efdd75cbf",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 0,
+			"displayIndex": 1,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "e474b402-c7c4-4fc2-ad4a-375efdd75cbf"
+			},
+			"data": {
+				"prompt": "Faites glisser votre doigt vers le haut pour voir plus",
+				"items": [
+					{
+						"content": "fit_content_assets/Leadership_M1_L4C_ki4r8g.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "",
+						"caption": "<h1><strong>Être une leadeuse</strong></h1>",
+						"imagePosition": "Cover",
+						"captionStyle": "Default"
+					}
+				],
+				"arrows": true,
+				"doneText": "Continuer",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "bdb7d038-3b5a-40dc-94e2-e2c7707dbd8b",
+			"type": "image-gallery",
+			"subtype": "image-gallery",
+			"name": 1,
+			"displayIndex": 2,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "bdb7d038-3b5a-40dc-94e2-e2c7707dbd8b"
+			},
+			"data": {
+				"prompt": "Faites glisser pour continuer",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": "",
+						"caption": "# Je dois agir !\n## Un jour, alors qu’Isabel rentre du marché, elle voit quelqu’un allongé par terre avec une foule de gens autour."
+					},
+					{
+						"image": "fit_content_assets/LE_Mod__crowd__aeoxuu.jpg",
+						"caption": "## Lorsqu’elle s’approche, elle voit que c’est sa voisine, une femme âgée appelée Constance. Personne ne fait rien pour aider."
+					}
+				],
+				"doneText": "Continuer",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "4f56a78b-4000-4c4b-b82d-78b48f99266f",
+			"type": "circle-the-answer",
+			"subtype": "circle-the-answer",
+			"name": 2,
+			"displayIndex": 3,
+			"templateName": "Circle the answer",
+			"templateDescription": "",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"content": "Selon vous, que devrait-elle faire ?",
+							"questionId": "dff937eb-172a-47ca-8084-01457c8680ae",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "## Passer à côté car elle doit rentrer à la maison.",
+								"correct": false,
+								"answerId": "be754211-089d-4419-bf2a-3987ad2ffeee",
+								"type": "text"
+							},
+							{
+								"content": "## Rejoindre la foule autour.",
+								"correct": false,
+								"answerId": "60d92296-3b82-4454-bb17-9152dc22465c",
+								"type": "text"
+							},
+							{
+								"content": "## S’arrêter et voir ce qu’elle peut faire pour l’aider.",
+								"correct": true,
+								"answerId": "5240b501-6718-49e5-aa68-8ad22e27a4de",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "4f56a78b-4000-4c4b-b82d-78b48f99266f"
+			},
+			"data": {
+				"answers": {
+					"correct": "## S’arrêter et voir ce qu’elle peut faire pour l’aider.",
+					"incorrect": [
+						"## Passer à côté car elle doit rentrer à la maison.",
+						"## Rejoindre la foule autour."
+					]
+				},
+				"doneText": "Continuer",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Pas tout à fait...",
+					"correct": "C’est correct !",
+					"text": "Il peut être tentant de passer à côté si elle est pressée de rentrer chez elle, mais Constance a clairement besoin d’aide. Rejoindre la foule ne fera rien pour aider Constance. **Isabel doit voir ce qu'elle peut faire pour aider.**",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Entourez la bonne réponse",
+				"title": "Selon vous, que devrait-elle faire ?",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "74a12eed-2a7c-438d-8585-0ae7419274ca",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 3,
+			"displayIndex": 4,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "",
+							"content": "<br>\nIl est clair que personne ne fait rien pour aider. Constance est visiblement blessée. Que devrait faire Isabel ?",
+							"questionId": "bd8ceddd-2352-4c8c-b0bf-dac682140853",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "Demander à quelqu’un d’appeler immédiatement une assistance médicale.",
+								"correct": true,
+								"answerId": "c1b5a2e2-34c1-444a-b18e-0530bedf0c89",
+								"type": "text"
+							},
+							{
+								"content": "Demander individuellement à chacun des spectateurs ce qui doit être fait.",
+								"correct": false,
+								"answerId": "7056de8d-86a6-4504-9525-94e7d27a02f7",
+								"type": "text"
+							},
+							{
+								"content": "Demander à tous les spectateurs de s'asseoir sous un arbre voisin et de discuter de ce qu’ils devraient faire.",
+								"correct": false,
+								"answerId": "81983008-de11-4601-924b-3a53085439d8",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "74a12eed-2a7c-438d-8585-0ae7419274ca"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 1,
+				"randomize": true,
+				"doneText": "Continuer",
+				"answers": [
+					{
+						"id": "096533c1-69c6-444c-9a64-8ff7b907d23c",
+						"content": "Demander à quelqu’un d’appeler immédiatement une assistance médicale.",
+						"correct": true
+					},
+					{
+						"id": "b73c73ee-8f47-42ca-abdf-e2f35f7b14f0",
+						"content": "Demander individuellement à chacun des spectateurs ce qui doit être fait.",
+						"correct": false
+					},
+					{
+						"id": "bbb30ca0-e788-4737-8665-a949ca6cd408",
+						"content": "Demander à tous les spectateurs de s'asseoir sous un arbre voisin et de discuter de ce qu’ils devraient faire.",
+						"correct": false
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Pas tout à fait...",
+					"correct": "C’est correct !",
+					"text": "Il n’y a pas de temps pour la discussion ou le partage d’opinions. Constance a besoin d’une assistance médicale immédiatement, donc **Isabel devrait demander à quelqu’un de l’appeler.**",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Sélectionnez la bonne réponse",
+				"title": "<br>\nIl est clair que personne ne fait rien pour aider. Constance est visiblement blessée. Que devrait faire Isabel ?",
+				"titleType": "text",
+				"subtitle": "",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "3324eeeb-046d-4f5d-9ca3-732933206986",
+			"type": "chat",
+			"subtype": "one-of-three",
+			"name": 4,
+			"displayIndex": 5,
+			"templateName": "Chat",
+			"templateDescription": "",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"content": "## En attendant une assistance médicale, que doit faire Isabel ?",
+							"questionId": "930c4844-de8f-4e70-9017-7be739d96dbf",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "Rentrer chez elle et commencer à préparer le dîner.",
+								"correct": false,
+								"answerId": "28aaf653-0a68-486c-8d77-a8f55d640a98",
+								"type": "text"
+							},
+							{
+								"content": "Dire à Constance qu’elle devrait se lever et rentrer chez elle.",
+								"correct": false,
+								"answerId": "396c11fe-30d3-41de-83f6-50fccc26cfc8",
+								"type": "text"
+							},
+							{
+								"content": "Demander à l’un des spectateurs d’apporter un verre d’eau pendant qu’elle reste avec Constance.",
+								"correct": true,
+								"answerId": "f445bb26-fc7b-4a26-8847-2b736b2553e9",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "3324eeeb-046d-4f5d-9ca3-732933206986"
+			},
+			"data": {
+				"message": {
+					"responder": "Quelle est votre réponse ?",
+					"sender": "",
+					"content": "## En attendant une assistance médicale, que doit faire Isabel ?"
+				},
+				"answers": {
+					"correct": "Demander à l’un des spectateurs d’apporter un verre d’eau pendant qu’elle reste avec Constance.",
+					"incorrect": [
+						"Rentrer chez elle et commencer à préparer le dîner.",
+						"Dire à Constance qu’elle devrait se lever et rentrer chez elle."
+					]
+				},
+				"doneText": "Continuer",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Pas tout à fait...",
+					"correct": "C’est correct !",
+					"text": "Isabel ne voudra pas laisser Constance seule et Constance n'est pas en état de se lever et de rentrer chez elle. Isabel devrait **demander à quelqu'un d'apporter de l'eau et, si possible, rester avec elle jusqu'à l'arrivée des secours médicaux.**",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Sélectionnez la bonne réponse",
+				"title": null,
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "87ef50d9-6a9b-45e5-8d94-1f76fc49714d",
+			"type": "carousel",
+			"subtype": "true-or-false",
+			"name": 5,
+			"displayIndex": 6,
+			"templateName": "Carousel",
+			"templateDescription": "",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"content": "Selon vous, quel type de leadership ce scénario requiert-il ?",
+							"questionId": "3be4e644-b9d1-45c1-b521-8527a35bfecf",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>Dirigeant</p>",
+								"correct": true,
+								"answerId": "5fb32e11-2066-44c2-a817-3c0ec5359265",
+								"type": "text"
+							},
+							{
+								"content": "Démocratique",
+								"correct": false,
+								"answerId": "0fa9a7c9-3bf2-4ede-a557-14409de7b948",
+								"type": "text"
+							},
+							{
+								"content": "Visionnaire",
+								"correct": false,
+								"answerId": "a135566f-8368-44f5-bc73-1451154fde41",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "87ef50d9-6a9b-45e5-8d94-1f76fc49714d"
+			},
+			"data": {
+				"answers": [
+					{
+						"id": "5695b1b9-2cc8-5679-6a72-80df2fec308c",
+						"content": "<p>Dirigeant</p>",
+						"correct": true
+					},
+					{
+						"id": "24b4bb05-0b70-4c86-07cf-15fc5d1e6b59",
+						"content": "Démocratique",
+						"correct": false
+					},
+					{
+						"id": "5721f457-82dc-d17e-b7f8-92ef25d3288a",
+						"content": "Visionnaire",
+						"correct": false
+					}
+				],
+				"randomize": true,
+				"carousel": null,
+				"doneText": "Continuer",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Pas tout à fait...",
+					"correct": "C’est correct !",
+					"text": "<p>Un style plus <strong>dirigeant</strong> fonctionnerait dans ce scénario. Isabel sait qu'elle doit agir et ce qui doit être fait. Alors elle donne des ordres. Cela peut se faire de manière calme et respectueuse !</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Faites glisser pour sélectionner une réponse",
+				"title": "Selon vous, quel type de leadership ce scénario requiert-il ?",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "1cb3cbcc-09f7-4b6c-8dc8-b10eb293937c",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 6,
+			"displayIndex": 7,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "1cb3cbcc-09f7-4b6c-8dc8-b10eb293937c"
+			},
+			"data": {
+				"prompt": "Faites glisser votre doigt vers le haut pour voir plus",
+				"items": [
+					{
+						"content": "fit_content_assets/LE_Mod1_village__imlpax.jpg",
+						"contentType": "image",
+						"position": "Top",
+						"color": "#ffffff",
+						"caption": "<h1>Je peux organiser les choses !</h1><h2>Il y a un petit lopin de terrain en bordure du village.</h2>",
+						"imagePosition": "Cover",
+						"captionStyle": "Light"
+					},
+					{
+						"content": "",
+						"contentType": "image",
+						"position": "Middle",
+						"color": "#ffffff",
+						"caption": "<h2>Les aînés ont accepté de laisser un groupe de femmes locales en faire quelque chose. La plupart des femmes sont d'accord avec l'idée d'Isabel selon laquelle elles pourraient en faire une aire de jeux pour enfants. Mais certaines femmes ne sont pas d'accord avec l'idée.</h2>",
+						"imagePosition": "Cover",
+						"captionStyle": "Light"
+					}
+				],
+				"arrows": true,
+				"doneText": "Continuer",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "cb19f0a3-6f56-46c3-b56d-3c04d8e817ed",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 7,
+			"displayIndex": 8,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "",
+							"content": "Que devrait faire Isabel ?",
+							"questionId": "24ca71ac-31d7-428e-8697-c831f998a4ce",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>Empêcher les femmes qui ne sont pas d'accord de s'impliquer de quelque manière que ce soit dans le projet.</p>",
+								"correct": false,
+								"answerId": "ebaddebe-dd62-4575-9d3a-f03f408e220b",
+								"type": "text"
+							},
+							{
+								"content": "Renoncer à sa vision parce que tout le monde ne partage pas son avis.",
+								"correct": false,
+								"answerId": "53217990-52ab-464e-87bc-3599f2e82db7",
+								"type": "text"
+							},
+							{
+								"content": "<p>Parler aux femmes qui ne sont pas d'accord et essayer de comprendre leurs raisons.</p>",
+								"correct": true,
+								"answerId": "7ce8ada9-6fdb-4468-9430-006d830cedd1",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "cb19f0a3-6f56-46c3-b56d-3c04d8e817ed"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 1,
+				"randomize": true,
+				"doneText": "Continuer",
+				"answers": [
+					{
+						"id": "61a7612b-657d-4519-bbaa-5b6df2384aa7",
+						"content": "<p>Empêcher les femmes qui ne sont pas d'accord de s'impliquer de quelque manière que ce soit dans le projet.</p>",
+						"correct": false
+					},
+					{
+						"id": "abbec614-d304-4556-8436-e168c5b3ebdb",
+						"content": "Renoncer à sa vision parce que tout le monde ne partage pas son avis.",
+						"correct": false
+					},
+					{
+						"id": "736d5142-8958-4943-97e2-9d898b23a21b",
+						"content": "<p>Parler aux femmes qui ne sont pas d'accord et essayer de comprendre leurs raisons.</p>",
+						"correct": true
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Pas tout à fait...",
+					"correct": "C’est correct !",
+					"text": "<p>L'exclusion pure et simple des femmes qui ne sont pas d'accord peut sembler la solution la plus facile, mais elles peuvent avoir beaucoup à apporter. <br><br>Elles peuvent aussi avoir de bonnes raisons de s'y opposer, ce qu'Isabel doit comprendre. En outre, elle ne devrait certainement pas renoncer à cette idée simplement parce que certaines personnes ne sont pas d'accord avec elle.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Sélectionnez la bonne réponse",
+				"title": "Que devrait faire Isabel ?",
+				"titleType": "text",
+				"subtitle": "",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "49dbec14-5f62-4d51-8fc1-cb4b7c8dba62",
+			"type": "chat",
+			"subtype": "one-of-three",
+			"name": 8,
+			"displayIndex": 9,
+			"templateName": "Chat",
+			"templateDescription": "",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"content": "<h2>Que devrait dire Isabel aux femmes qui ne sont pas d'accord avec elle ?</h2>",
+							"questionId": "52fb0a0a-683a-4708-a5c4-a695f19c9510",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>Je suis très contrariée que vous n'aimiez pas mon idée. Qu'est-ce qui ne marche pas bon sang ?</p>",
+								"correct": false,
+								"answerId": "d674f591-1d38-44e1-8314-381f8aa6428a",
+								"type": "text"
+							},
+							{
+								"content": "Vous avez probablement raison. Je pense aussi que c’est une très mauvaise idée.",
+								"correct": false,
+								"answerId": "045aae75-3030-4c9a-bcae-53149439b4cc",
+								"type": "text"
+							},
+							{
+								"content": "Votre avis m’intéresse. S’il vous plaît, dites-moi ce que vous pensez.",
+								"correct": true,
+								"answerId": "1fd19ef3-50f7-4b1d-a447-ad43f36e93c8",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "49dbec14-5f62-4d51-8fc1-cb4b7c8dba62"
+			},
+			"data": {
+				"message": {
+					"responder": "Quelle est votre réponse ?",
+					"sender": "",
+					"content": "<h2>Que devrait dire Isabel aux femmes qui ne sont pas d'accord avec elle ?</h2>"
+				},
+				"answers": {
+					"correct": "Votre avis m’intéresse. S’il vous plaît, dites-moi ce que vous pensez.",
+					"incorrect": [
+						"<p>Je suis très contrariée que vous n'aimiez pas mon idée. Qu'est-ce qui ne marche pas bon sang ?</p>",
+						"Vous avez probablement raison. Je pense aussi que c’est une très mauvaise idée."
+					]
+				},
+				"doneText": "Continuer",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Pas tout à fait...",
+					"correct": "C’est correct !",
+					"text": "Elle ne devrait pas les faire se sentir mal en leur disant qu’elles l’ont contrariée. Mais elle ne devrait pas non plus être immédiatement d’accord avec elles. Elle devrait simplement leur demander leur avis.",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Sélectionnez la bonne réponse",
+				"title": "",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "c3af6111-70bb-4e5d-800f-889620fb6364",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 9,
+			"displayIndex": 10,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<p>Choisissez tout ce qui correspond.</p>",
+							"content": "<p class=\"text-sm\"><br>Comment Isabel doit-elle parler pour convaincre les femmes dissidentes ?</p>",
+							"questionId": "9152b22d-a2a1-43a3-8ae9-e76afc05c155",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "Avec empathie, en se mettant à leur place",
+								"correct": true,
+								"answerId": "5764c61b-db79-42b9-ad90-63082fda7098",
+								"type": "text"
+							},
+							{
+								"content": "Avec de l'humour",
+								"correct": true,
+								"answerId": "828aebfc-44fe-4c98-95ce-07f9185844c3",
+								"type": "text"
+							},
+							{
+								"content": "Avec arrogance",
+								"correct": false,
+								"answerId": "6b136522-b831-44ac-a9e7-650644cdffbc",
+								"type": "text"
+							},
+							{
+								"content": "Avec assurance",
+								"correct": true,
+								"answerId": "963fcaae-fe45-4240-92f3-3d1bd85bd147",
+								"type": "text"
+							},
+							{
+								"content": "De manière soumise",
+								"correct": false,
+								"answerId": "c6e13077-fe1e-4de9-bd43-cec1456575a5",
+								"type": "text"
+							},
+							{
+								"content": "Positivement",
+								"correct": true,
+								"answerId": "80c1444a-f1ee-4dd0-a874-c6c9a2243b69",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "c3af6111-70bb-4e5d-800f-889620fb6364"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 6,
+				"randomize": true,
+				"doneText": "Continuer",
+				"answers": [
+					{
+						"id": "0dd3cddf-4ecd-4fa7-af81-b11be1e54ea6",
+						"content": "Avec empathie, en se mettant à leur place",
+						"correct": true
+					},
+					{
+						"id": "c2bb6b93-3502-41b6-8456-a2625ca54d3d",
+						"content": "Avec de l'humour",
+						"correct": true
+					},
+					{
+						"id": "f66a46e3-10bf-41fd-b586-7178686b1c3a",
+						"content": "Avec arrogance",
+						"correct": false
+					},
+					{
+						"id": "d730c49c-4910-462b-8068-0916febeb195",
+						"content": "Avec assurance",
+						"correct": true
+					},
+					{
+						"id": "36209d25-e760-446f-ab34-751b1b83b0a3",
+						"content": "De manière soumise",
+						"correct": false
+					},
+					{
+						"id": "5c56d1c7-3fbb-4c01-a39a-f233f33a9b24",
+						"content": "Positivement",
+						"correct": true
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Pas tout à fait...",
+					"correct": "C’est correct !",
+					"text": "Parler avec arrogance, comme si elle détenait toutes les réponses, ne les convaincra pas. Mais il n’est pas non plus possible d’être soumise et d’être d’accord avec tout ce qu’elles disent. Elle doit parler de son idée avec assurance et positivement, tout en faisant preuve d’empathie. Habituellement, faire preuve d’humour aide aussi !",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Sélectionnez la bonne réponse",
+				"title": "<p class=\"text-sm\"><br>Comment Isabel doit-elle parler pour convaincre les femmes dissidentes ?</p>",
+				"titleType": "text",
+				"subtitle": "<p>Choisissez tout ce qui correspond.</p>",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "8be0614a-f79d-48c8-b87d-63af3b44fdfd",
+			"type": "circle-the-answer",
+			"subtype": "circle-the-answer",
+			"name": 10,
+			"displayIndex": 11,
+			"templateName": "Circle the answer",
+			"templateDescription": "",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"content": "Selon vous, quel type de leadership ne fonctionnerait **pas** dans ce scénario ?",
+							"questionId": "6937f18e-627f-4765-aaf1-66157046b753",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "## Visionnaire",
+								"correct": false,
+								"answerId": "cd85fbcd-90e1-4782-8fbf-e4f73069a6b1",
+								"type": "text"
+							},
+							{
+								"content": "## Démocratique",
+								"correct": false,
+								"answerId": "2c01e534-3eae-4ce4-8a3c-823e201ace3d",
+								"type": "text"
+							},
+							{
+								"content": "## Autoritaire",
+								"correct": true,
+								"answerId": "b9b8e15f-52c7-41e5-8cdd-3265b799f6d1",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "8be0614a-f79d-48c8-b87d-63af3b44fdfd"
+			},
+			"data": {
+				"answers": {
+					"correct": "## Autoritaire",
+					"incorrect": [
+						"## Visionnaire",
+						"## Démocratique"
+					]
+				},
+				"doneText": "Continuer",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Pas tout à fait...",
+					"correct": "C’est correct !",
+					"text": "Il est peu probable qu’un style autoritaire et dictatorial fonctionne ici. Isabel doit communiquer sa vision (un style visionnaire) tout en étant aussi inclusive que possible (un style démocratique).",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Entourez la bonne réponse",
+				"title": "Selon vous, quel type de leadership ne fonctionnerait **pas** dans ce scénario ?",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "fecd50ba-881f-4e7e-a186-61b04b9e84f8",
+			"type": "exit",
+			"subtype": "default",
+			"name": 11,
+			"displayIndex": 12,
+			"templateName": "Exit Lesson",
+			"templateDescription": "",
+			"permanent": true,
+			"metadata": {
+				"questions": [],
+				"slideId": "fecd50ba-881f-4e7e-a186-61b04b9e84f8"
+			},
+			"data": {
+				"content": "## Dans la dernière leçon de ce module, nous examinerons les agents de changement SCE.",
+				"buttonText": "<p>Quitter la leçon</p>",
+				"title": "Bon travail !",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": null
+			}
+		}
+	],
+	"title": "Être une leadeuse",
+	"index": 0,
+	"scorm": true,
+	"id": "66d61184905a65ae83140d29"
+}

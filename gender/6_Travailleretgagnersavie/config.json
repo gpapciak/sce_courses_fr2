@@ -1,0 +1,558 @@
+{
+	"config": {
+		"background": "fit_content_assets/UN_Woman_Background_wvnnci.jpg",
+		"colors": {
+			"background": "#FFFFFF",
+			"experimental": false,
+			"text": "#19486A"
+		},
+		"enableCustomCSS": true,
+		"customCSS": "@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\n/* EDIT THE “MAIN COLORS” BELOW TO APPLY YOUR ORGANISATION’S COLORS */\n/* Add your primary, secondary and tertiary colours by typing colour names such as \"white\" etc. or by replacing the hex color codes below. */\n:root {\n  --primary-palette-colour: #FFFFFF;\n  --secondary-palette-colour: #FFFFFF;\n  --primary-font-colour: #19486A;\n  --secondary-font-colour: #19486A;\n}\n\n/* No need to touch the code below*/\n#slides-view, #slides-view-inner, #lesson-menu {\n  color: var(--secondary-font-colour) !important;\n  background-color: var(--secondary-palette-colour) !important;\n}\n/*/ Buttons /*/\n.btn.btn-muted,\n.btn.btn-solid,\n.btn.btn-primary {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n.btn.btn-muted.__active,\n.btn.btn-muted:hover,\n.btn.btn-solid.__active,\n.btn.btn-solid:hover,\n.btn.btn-primary__active,\n.btn.btn-primary:hover {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n  filter: brightness(90%);\n}\n/* exclude game memory */\n.slide-game-memory .game-tiles .btn.btn-solid {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/ Header & Slides /*/\n/*/ Corner Box /*/\n#lesson-header-nav {\n  background: #00000040;\n  color: #fff;\n}\n/*/ Menu Button /*/\n#lesson-header-nav-menu-btn {\n  border-left: 1px solid var(--secondary-palette-colour);\n}\n/*/ Line at the Top/*/\n#lesson-header-title-content {\n  border-bottom: 1px solid var(--secondary-font-colour);\n  color: var(--secondary-font-colour);\n}\n/*/ Progress Bar /*/\n#indicator {\n  background-color: #00000040;\n  color: var(--primary-palette-colour);\n}\n/*/ Line at the bottom/*/\n#slides {\n  border-bottom: 1px solid var(--secondary-font-colour);\n}\n/*/ Image Background Color When You Zoom in/*/\n.pswp__item {\n  background: var(--primary-palette-colour);\n}\n\n/*/----- Multiple Choice Slides ------/*/\n/*/Multiple Choice Slides Selected Button/*/\n.selectable.active .btn {\n  background-color: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Incorrect/*/\n.slide-multiple-choice-game.state-complete .selectable.incorrect .btn {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Correct/*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/-----------------------------------/*/\n\n/*/Chat Bubble on selected/*/\n.slide-chat.show-msg-true .message--answer.active {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/Chat Bubble, the Pointy Part/*/\n.slide-chat.show-msg-true .message--answer.active:after {\n  border-color: var(--primary-palette-colour) transparent transparent;\n}\n/*/Expandable List/*/\n.slide-expandable-list .item.active .item-button,\n.slide-expandable-list .item.active .item-button:after {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n\n@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\nh1 {\nfont-family: 'Mulish', sans-serif;\n}\n\n\n/*Line at top of the screen*/\n#lesson-header-title-content {\n  border-bottom: 3px solid  transparent;\n  color: #fff;\n}\n\n#lesson-header-nav-menu-btn {\nborder-left: 1px solid #C5192D;\n}\n\n/*Header block colour*/\n#lesson-header  {\n   background: #C5192D;\n   box-shadow: 0px 12px 10px -10px rgba(0,0,0,0.4);\n}\n\n/*Progress Bar*/\n#indicator {\n  background: #19486A;\n  color: #DDA63A;\n}\n  \n/*Top right rectangle*/\n#lesson-header-nav {\n color: #C5192D; \nbackground: #fff;\n  -webkit-clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\n  clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\nfont-size: 85%;\n  height: 120%;\n  width: auto;\n  font-weight: bold;\n  margin-right: 10px;\n   padding: 10px;\n  padding-left: 0px;\n  margin-top: -5px;\n  margin-left: 10px;\nmargin-bottom: -5px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted {\n color: #fff; \n background: #C5192D;\n border-radius: 0px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted:hover {\n color: #19486A; \n background: #DDA63A;\n border-radius: 0px;\n  opacity: 1;\n}\n\n/*Multiple Choice Front Block*/\n/*Also Controls Exit Lesson Button*/\n/*Also Controls Title Slide Button*/\n.btn.btn-solid {\n  background: #0A97D9;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n.btn.btn-solid:hover {\n  background: #19486A;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n/*Multiple Choice Selected Answer*/\n.selectable.active .btn {\n  background: #628086; \n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Multiple Choice Reveal Correct Answer*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background-color: #0A97D9;\n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Image Slider*/\n.slide-image-slider .style-default .caption-content {\n  background: #C5192D;\n\n  color: #fff;\n\n}\n\n.slide-image-slider .style-dark .caption-content {\n  background-color: #19486A; \n  color: #fff;\n  border-radius: 0px;\n \n}\n\n.slide-image-slider .style-light .caption-content {\n  background-color: #DDA63A; \n  color: #fff;\n  border-radius: 0px;\n  \n}\n\n.slide-scratch-to-reveal.state-touched .btn-replay {\n    background: ;\n}\n\n.btn.btn-solid .btn-block {\n  color: #86BC25; \n  background: #ffffff00;\n  border: 5px solid #86BC25;\n  border-radius: 8px;\n}\n\n.slide-expandable-list .item-button:after {\ncolor: #fff;\n}\n\n.slide-expandable-list .item.active .item-button:after {\nbackground: none;\n  color: #fff;\n}\n\n/*Expandable List (Accordion)*/\n.slide-expandable-list .btn.btn-solid {\n   background-color: #DDA63A;\n  \n   color: #fff;\n   border-radius: 0px;\n  margin-bottom: 3px;\n}\n\n/*Expandable List (Accordion)*/\n .slide-expandable-list .item.active .item-button {\n   background: #C5192D;\n  \n   color: #fff;\n   border-radius: 0px;\n}\n\n/* Backside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title, .slide-reveal .btn-reveal-desc {\n  background:#003B5D;\n  \n  color: #fff;\n  border-radius: 0px;\n}\n\n/* Frontside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title {\n  background: #C5192D;\n  color: #fff;\n  border-radius: 0px;\n}\n\n/*Connect Template*/\n.slide-connect .connect-box {\n  font-weight: bold;\n  background:  #fff;\n  border: 3px solid #003B5D;\n  border-radius: 5px;\n  color: #003B5D;\n}\n\n.slide-connect .connect-box.complete {\n  background: #C5192D;\n  border: 3px solid #fff;\n  color: #fff;\n}\n  \n/*Image Gallery Dots (not visited)*/\n.slide-image-gallery .pagination .dot {\n background:#003B5D;\n  border-radius: 2px;\n  color:  #fff;\n}\n\n/*Image Gallery Dots (visited)*/\n.slide-image-gallery .pagination .dot.active {\n  background: #fff;\n  border-radius: 10px;\n  color:  #C5192D;\n    animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*(background is the fill in, color is the outline, opposite for non-active)*/ \n\n\n.slide-image-waypoints .next-wp {\n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n.slide-image-waypoints .prev-wp  { \n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n/*Chat Multiple Choice*/\n/*Left Screen*/\n.slide-chat .chat-msg.pull-left {\n  background:#003B5D;\n  color: #fff;\n}\n\n/*Right Screen*/\n.slide-chat .message--answer {\n  background: #C5192D;\n  color: #fff;\n  border: 2px solid #fff;\n}\n\n.slide-chat.show-msg-true .message--answer.active {\nbackground: #fff;\n  border: 2px solid #C5192D;\ncolor: #C5192D;\n}\n\n/*Incorrect Answer*/ \n.slide-chat.state-complete .chat-msg.incorrect {\n   background: #2b2b2b;\n  color: #fff;\n}\n\n/*Correct Answer*/ \n.slide-chat.state-complete .chat-msg.correct {\n  background: #C5192D;\n  color: #fff;\n  border: 3px solid #fff;\n}\n.slide-chat .message--question:after {\nborder-color: rgba(0, 59, 93,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat .message--answer:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n.slide-chat.state-complete .chat-msg.correct:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-game-true-or-false .game-statement {\n  \tbackground: #C5192D;\n  \n    border-radius: 0px;\n  \tcolor: #fff;\n}\n\n/*External URL*/\n.slide-url .exit-btn {\n  background: #433a6f;\n  color: #fff;\n}\n\n/*Comparison*/\n   /*Bar*/ .slider .slider-knob {\n     background: #C5192D;\n}\n\n/*Knob (top)*/ .slider .slider-knob::before {\n   Background: #fff;\n   Border: 1px solid #C5192D;\nanimation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*Knob (bottom)*/ .slider .slider-knob::after {\n   Background: #fff;\n   Border: 1px solid #C5192D;\n  animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n.quote.quote-dk .quote-bg {\nbackground: #003B5D;\n  opacity: 1;\n}\n\n\n.slide-ratio .ratio-bar-container {\nbackground: #C5192D;\n  color: #C5192D;\n}\n\n/*Memory Game*/\n.slide-game-memory .game-tiles .btn.btn-solid {\nbackground: #C5192D;\nborder: 2px solid #fff;\nborder-radius: 0px;\n  color: #fff;\n}\n\n.slide-game-memory .tile.active .tile-back {\nbackground: #fff;\nborder: 2px solid #C5192D;\nborder-radius: 0px;\ncolor: #003b5d;\n}\n/*LIKERT SURVEY TEMPLATE*/\n/*Numbers under bar*/\n.slide-slider-survey .slider-label {\ncolor: #00313c;\nfont-weight: bold;\n}\n\n.slide-slider-survey .slider-bar{\nbackground: #00313c;\n}\n\n/*Instruction over the bar*/\n.slider-knob-value.text-md.text-nowrap {\nbackground: #C5192D;\n  color: #fff;\nfont-size: 18px;\n}\n\n\n/*Circle*/\n.slide-slider-survey .slider-knob-input {\nbackground: #fff;\n  border: 2px solid #C5192D;\n}\n\n/*Left legend*/\n.slider-label-min.pull-left {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n/*Right legend*/\n.slider-label-max.pull-right {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n.slide-slider-survey .slider-notch::before {\nbackground: #00313c;\n}\n\n.slide-slider-survey .slider-notch::after {\nbackground: #00313c;\n}\n\n\n.slide-speech-bubble .quote.pull-left.quote-dk:after {\n    content: \"\";\n    position: absolute;\n    top: 100%;\n    border-style: solid;\n    border-color: rgba(25,72,106,1) transparent transparent;\n    right: auto;\n    left: 22%;\n    border-width: 20px 20px 20px 0;\n}\n\n@keyframes pulse {\n0% {\ntransform: scale(0.95);\n}\n\n90% {\ntransform: scale(1);\nbox-shadow: 0 0 0 4px #DDA63A;\n}\n\n100% {\ntransform: scale(0.95);\n}\n}\n  \n.slide-video .slide-footer .slide-footer-prompt-content {\ncolor: #fff;\n}",
+		"direction": "ltr",
+		"disableInteractionSummary": true,
+		"disableLessonScore": false,
+		"hasAnswerFeedback": true,
+		"hasScormExitButton": false,
+		"preventLogoutOnExit": false,
+		"indicator": true,
+		"logo": "fit_content_assets/SCE_logowhite_auvz0l.png",
+		"minimumScore": 0,
+		"pageNumbers": true,
+		"pagination": false,
+		"soundDisabled": false,
+		"language": "fr"
+	},
+	"slides": [
+		{
+			"id": "5353786d-f085-41fb-a30b-2295a52aaad7",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 0,
+			"displayIndex": 1,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "5353786d-f085-41fb-a30b-2295a52aaad7"
+			},
+			"data": {
+				"prompt": "Faites glisser votre doigt vers le haut pour voir plus",
+				"items": [
+					{
+						"content": "fit_content_assets/CAM_Farm_Produce_UN_Women-Maria_Fernanda_Novelo_Duarte_1_aqybbv.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "",
+						"caption": "<h1><strong>Travailler et gagner sa vie</strong></h1>",
+						"imagePosition": "Cover",
+						"captionStyle": "Default"
+					}
+				],
+				"arrows": true,
+				"doneText": "Continuer",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "bbe63a03-f0d4-4317-b1d9-ce23d521f332",
+			"type": "image-gallery",
+			"subtype": "image-gallery",
+			"name": 1,
+			"displayIndex": 2,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "bbe63a03-f0d4-4317-b1d9-ce23d521f332"
+			},
+			"data": {
+				"prompt": "Faites glisser pour continuer",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": "fit_content_assets/Gender_M3_L3.1_hvctng.jpg",
+						"caption": "<h2>Malheureusement, malgré de nombreux changements très positifs au cours des dernières décennies, dans de nombreux endroits, les femmes n’ont toujours pas les mêmes opportunités de travail que les hommes.</h2>"
+					},
+					{
+						"image": "fit_content_assets/Gender_M3_L3.2_hi1aju.jpg",
+						"caption": "<h2>Examinons certains des problèmes auxquels de nombreuses femmes dans le monde sont encore confrontées en matière d'emploi.</h2>"
+					}
+				],
+				"doneText": "Continuer",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "a013cc7f-3d0c-4953-a911-4b36d6bd373b",
+			"type": "comparison",
+			"subtype": "compare-two",
+			"name": 2,
+			"displayIndex": 3,
+			"templateName": "Comparison",
+			"templateDescription": "Juxtapose two items in a slider",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "a013cc7f-3d0c-4953-a911-4b36d6bd373b"
+			},
+			"data": {
+				"before": {
+					"contentType": "image",
+					"content": "fit_content_assets/gender-GE__Mod3_GS1_nezuxp.jpg",
+					"label": "\n"
+				},
+				"after": {
+					"contentType": "text",
+					"content": "<h2>Partout dans le monde, les femmes ne gagnent souvent qu’une partie de ce que gagnent les hommes.</h2>",
+					"label": "\n"
+				},
+				"startPosition": "Before - Start with the first section visible",
+				"prompt": "Faites glisser pour comparer le contenu",
+				"doneText": "Continuer",
+				"title": "Salaire inégal",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "b7e15103-b23a-420d-b335-d2871b0f2079",
+			"type": "expandable-list",
+			"subtype": "three",
+			"name": 3,
+			"displayIndex": 4,
+			"templateName": "Expandable list",
+			"templateDescription": "Display a list of bullet points",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "b7e15103-b23a-420d-b335-d2871b0f2079"
+			},
+			"data": {
+				"content": null,
+				"prompt": "Sélectionnez un article pour voir plus",
+				"focus": true,
+				"doneText": "Continuer",
+				"list": [
+					{
+						"content": "<h3> Les femmes effectuent davantage de tâches de soins auprès des enfants et des personnes âgées ou \ndes proches malades. Elles ont moins de temps pour un travail rémunéré.\n<br>",
+						"title": "<h2> **Soins et travaux domestiques non rémunérés**"
+					},
+					{
+						"content": "<h3> De plus en plus de femmes travaillent à temps partiel en raison de leur travail non rémunéré. Les emplois à temps partiel sont plus susceptibles d’être mal payés, précaires et sous-évalués.\n<br>",
+						"title": "<h2> **Travail à temps partiel**"
+					},
+					{
+						"content": "<h3> Les femmes sont plus susceptibles d'interrompre leur carrière lorsque leurs enfants sont jeunes ou que d'autres membres de la famille ont besoin de soins.",
+						"title": "<h2> **Interruptions de carrière**"
+					},
+					{
+						"content": "<h3> Les femmes sont moins nombreuses que les hommes à occuper des postes d’encadrement ou à haute responsabilité. La plupart des personnes occupant les postes les mieux payés et les plus élevés sont des hommes.\n<br>",
+						"title": "<h2> **Postes à responsabilité**"
+					},
+					{
+						"content": "<h3>Les femmes sont par exemple parfois contraintes de quitter leur emploi après avoir eu un enfant. <br></h3>",
+						"title": "<h2> **Discrimination**"
+					},
+					{
+						"content": "<h3> Cela peut décourager les femmes de choisir des carrières mieux rémunérées.\n<br>",
+						"title": "<h2> **Stéréotypes et normes de genre**"
+					}
+				],
+				"title": "<p class=\"text-sm\"><br></p><p class=\"text-sm\">Voici les principales raisons pour lesquelles les femmes gagnent souvent moins que les hommes.</p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "2733baf4-cc11-42f2-8104-9fa850a1b573",
+			"type": "scratch-to-reveal",
+			"subtype": "scratch-to-reveal",
+			"name": 4,
+			"displayIndex": 5,
+			"templateName": "Scratch to reveal",
+			"templateDescription": "Scratch to reveal the content",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "2733baf4-cc11-42f2-8104-9fa850a1b573"
+			},
+			"data": {
+				"before": {
+					"label": "\n",
+					"content": "fit_content_assets/GE_Mod3_ART08_fqpkbs.jpg",
+					"contentType": "image"
+				},
+				"after": {
+					"label": "## <font color=\"#C5192D\">Les gens remettent en question la capacité des femmes à utiliser la logique et à faire des calculs. </font>",
+					"content": "## Dans de nombreux endroits, les gens croient encore que les femmes ne sont pas douées en sciences ou en mathématiques.",
+					"contentType": "text"
+				},
+				"canvasBackground": null,
+				"prompt": "Grattez pour révéler le contenu",
+				"doneText": "Continuer",
+				"title": "<p>Stéréotypes nocifs</p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "0f7dabd4-5c87-4394-9639-a1ad5cf0ad7a",
+			"type": "image-collection",
+			"subtype": "image-collection",
+			"name": 5,
+			"displayIndex": 6,
+			"templateName": "Image collection",
+			"templateDescription": "Select an image to see more detail",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "0f7dabd4-5c87-4394-9639-a1ad5cf0ad7a"
+			},
+			"data": {
+				"prompt": "Sélectionnez l’image pour plus de détails",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"content": "<h2>Compte tenu de tous les obstacles auxquels les femmes sont confrontées, il est encore beaucoup plus facile pour les hommes de progresser dans leur carrière et d’atteindre le sommet que pour les femmes.</h2><h2>Le sommet est de la même hauteur, mais en pratique la montée pour les femmes est plus difficile et plus lente.</h2>",
+						"image": "fit_content_assets/GE_Mod3_ART09_kvijyh.jpg",
+						"narration": null
+					},
+					{
+						"content": "",
+						"image": "",
+						"narration": null
+					}
+				],
+				"doneText": "Continuer",
+				"title": "<p>Opportunités inégales</p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "205bc59a-bf3e-410a-9494-c3284e73eaf5",
+			"type": "image-gallery",
+			"subtype": "image-gallery",
+			"name": 6,
+			"displayIndex": 7,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "205bc59a-bf3e-410a-9494-c3284e73eaf5"
+			},
+			"data": {
+				"prompt": "Faites glisser pour continuer",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": "",
+						"caption": "<h1>Lors de la prochaine session en direct, nous examinerons de plus près ce qui rend ces étapes beaucoup plus abruptes pour les femmes.</h1>"
+					}
+				],
+				"doneText": "Continuer",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "ed2c2562-43c8-4590-aeb9-a2a76933f6eb",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 7,
+			"displayIndex": 8,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<br/> Choisissez tout ce qui correspond.",
+							"content": "<p>Qu’est-ce qui peut rendre difficile pour les femmes de travailler et de gagner un revenu ? </p>",
+							"questionId": "6060b8bc-7ff0-4aea-8bc9-38d086a36961",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>Responsabilités de garde d'enfants et de personnes à leur charge</p>",
+								"correct": true,
+								"answerId": "e1976674-a424-4a18-b362-1804b814b69e",
+								"type": "text"
+							},
+							{
+								"content": "<p>Travaux ménagers non rémunérés</p>",
+								"correct": true,
+								"answerId": "abd2c482-f571-4088-bd60-bf9ee4bb8aac",
+								"type": "text"
+							},
+							{
+								"content": "<p>Des choix de carrière restreints</p>",
+								"correct": true,
+								"answerId": "9e7d51c7-6ab8-42f4-8153-0163425b3a60",
+								"type": "text"
+							},
+							{
+								"content": "Trop d'opportunités",
+								"correct": false,
+								"answerId": "a6bf1ab5-5fa2-45fb-a149-90f0dd1efa73",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "ed2c2562-43c8-4590-aeb9-a2a76933f6eb"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 3,
+				"randomize": true,
+				"doneText": "Continuer",
+				"answers": [
+					{
+						"id": "5dba2fba-b102-47a7-9236-229712b41494",
+						"content": "<p>Responsabilités de garde d'enfants et de personnes à leur charge</p>",
+						"correct": true
+					},
+					{
+						"id": "4f199234-75d7-4bfb-b06c-8ae64e8b884b",
+						"content": "<p>Travaux ménagers non rémunérés</p>",
+						"correct": true
+					},
+					{
+						"id": "3b62b4bd-bae2-4126-acb7-cebe6400b014",
+						"content": "<p>Des choix de carrière restreints</p>",
+						"correct": true
+					},
+					{
+						"id": "05f4a4b0-e1d5-408d-9ace-e1ed59d58822",
+						"content": "Trop d'opportunités",
+						"correct": false
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Pas tout à fait...",
+					"correct": "C'est correct !",
+					"text": "<p>Voici tous les obstacles au travail et au revenu en tant que femme :</p><ul><li><p>Responsabilités de garde d'enfants et de personnes à leur charge</p></li><li><p>Travaux ménagers non rémunérés</p></li><li><p>Des choix de carrière restreints.</p></li></ul>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Sélectionnez les bonnes réponses",
+				"title": "<p>Qu’est-ce qui peut rendre difficile pour les femmes de travailler et de gagner un revenu ? </p>",
+				"titleType": "text",
+				"subtitle": "<br/> Choisissez tout ce qui correspond.",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "dacaa4a3-ba19-423f-84fa-e4b6187922bd",
+			"type": "chat",
+			"subtype": "one-of-three",
+			"name": 8,
+			"displayIndex": 9,
+			"templateName": "Chat",
+			"templateDescription": "",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"content": "<h2>Les femmes gagnent-elles généralement autant que les hommes ?</h2>",
+							"questionId": "216ac398-d7d2-49d1-8e0f-6bc73ef67416",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "Oui, pour faire le même travail, le salaire est toujours égal.",
+								"correct": false,
+								"answerId": "568bd290-3882-46ab-804e-56503b204e80",
+								"type": "text"
+							},
+							{
+								"content": "<p>Malgré les lois sur l’égalité des genres dans certains pays, les femmes dans leur ensemble ne gagnent qu’une partie de ce que gagnent les hommes.</p>",
+								"correct": true,
+								"answerId": "e4aed99f-9e25-4775-a69d-2efad074844a",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "dacaa4a3-ba19-423f-84fa-e4b6187922bd"
+			},
+			"data": {
+				"message": {
+					"responder": "Quelle est votre réponse ?",
+					"sender": "Votre amie demande",
+					"content": "<h2>Les femmes gagnent-elles généralement autant que les hommes ?</h2>"
+				},
+				"answers": {
+					"correct": "<p>Malgré les lois sur l’égalité des genres dans certains pays, les femmes dans leur ensemble ne gagnent qu’une partie de ce que gagnent les hommes.</p>",
+					"incorrect": [
+						"Oui, pour faire le même travail, le salaire est toujours égal."
+					]
+				},
+				"doneText": "Continuer",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Pas tout à fait...",
+					"correct": "C'est correct !",
+					"text": "<p>Partout dans le monde, les femmes ne gagnent généralement qu’une partie de ce que gagnent les hommes.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Sélectionnez la bonne réponse",
+				"title": "",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "cba853ca-8149-4d53-8a13-dae193291337",
+			"type": "exit",
+			"subtype": "default",
+			"name": 9,
+			"displayIndex": 10,
+			"templateName": "Exit Lesson",
+			"templateDescription": "",
+			"permanent": true,
+			"metadata": {
+				"questions": [],
+				"slideId": "cba853ca-8149-4d53-8a13-dae193291337"
+			},
+			"data": {
+				"content": "<h2>Enfin, dans ce module, nous découvrirons comment la vie des femmes change lorsqu'elles vont travailler.</h2>",
+				"buttonText": "Quitter la leçon",
+				"title": "Bon travail !",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": null
+			}
+		}
+	],
+	"title": "Travailler et gagner sa vie",
+	"index": 0,
+	"scorm": true,
+	"id": "66d61182905a65ae831402c8"
+}

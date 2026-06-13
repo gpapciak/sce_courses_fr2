@@ -1,0 +1,772 @@
+{
+	"config": {
+		"background": "fit_content_assets/UN_Woman_Background_wvnnci.jpg",
+		"colors": {
+			"background": "#FFFFFF",
+			"experimental": false,
+			"text": "#19486A"
+		},
+		"enableCustomCSS": true,
+		"customCSS": "@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\n/* EDIT THE “MAIN COLORS” BELOW TO APPLY YOUR ORGANISATION’S COLORS */\n/* Add your primary, secondary and tertiary colours by typing colour names such as \"white\" etc. or by replacing the hex color codes below. */\n:root {\n  --primary-palette-colour: #FFFFFF;\n  --secondary-palette-colour: #FFFFFF;\n  --primary-font-colour: #19486A;\n  --secondary-font-colour: #19486A;\n}\n\n/* No need to touch the code below*/\n#slides-view, #slides-view-inner, #lesson-menu {\n  color: var(--secondary-font-colour) !important;\n  background-color: var(--secondary-palette-colour) !important;\n}\n/*/ Buttons /*/\n.btn.btn-muted,\n.btn.btn-solid,\n.btn.btn-primary {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n.btn.btn-muted.__active,\n.btn.btn-muted:hover,\n.btn.btn-solid.__active,\n.btn.btn-solid:hover,\n.btn.btn-primary__active,\n.btn.btn-primary:hover {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n  filter: brightness(90%);\n}\n/* exclude game memory */\n.slide-game-memory .game-tiles .btn.btn-solid {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/ Header & Slides /*/\n/*/ Corner Box /*/\n#lesson-header-nav {\n  background: #00000040;\n  color: #fff;\n}\n/*/ Menu Button /*/\n#lesson-header-nav-menu-btn {\n  border-left: 1px solid var(--secondary-palette-colour);\n}\n/*/ Line at the Top/*/\n#lesson-header-title-content {\n  border-bottom: 1px solid var(--secondary-font-colour);\n  color: var(--secondary-font-colour);\n}\n/*/ Progress Bar /*/\n#indicator {\n  background-color: #00000040;\n  color: var(--primary-palette-colour);\n}\n/*/ Line at the bottom/*/\n#slides {\n  border-bottom: 1px solid var(--secondary-font-colour);\n}\n/*/ Image Background Color When You Zoom in/*/\n.pswp__item {\n  background: var(--primary-palette-colour);\n}\n\n/*/----- Multiple Choice Slides ------/*/\n/*/Multiple Choice Slides Selected Button/*/\n.selectable.active .btn {\n  background-color: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Incorrect/*/\n.slide-multiple-choice-game.state-complete .selectable.incorrect .btn {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Correct/*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/-----------------------------------/*/\n\n/*/Chat Bubble on selected/*/\n.slide-chat.show-msg-true .message--answer.active {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/Chat Bubble, the Pointy Part/*/\n.slide-chat.show-msg-true .message--answer.active:after {\n  border-color: var(--primary-palette-colour) transparent transparent;\n}\n/*/Expandable List/*/\n.slide-expandable-list .item.active .item-button,\n.slide-expandable-list .item.active .item-button:after {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n\n@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\nh1 {\nfont-family: 'Mulish', sans-serif;\n}\n\n\n/*Line at top of the screen*/\n#lesson-header-title-content {\n  border-bottom: 3px solid  transparent;\n  color: #fff;\n}\n\n#lesson-header-nav-menu-btn {\nborder-left: 1px solid #C5192D;\n}\n\n/*Header block colour*/\n#lesson-header  {\n   background: #C5192D;\n   box-shadow: 0px 12px 10px -10px rgba(0,0,0,0.4);\n}\n\n/*Progress Bar*/\n#indicator {\n  background: #19486A;\n  color: #DDA63A;\n}\n  \n/*Top right rectangle*/\n#lesson-header-nav {\n color: #C5192D; \nbackground: #fff;\n  -webkit-clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\n  clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\nfont-size: 85%;\n  height: 120%;\n  width: auto;\n  font-weight: bold;\n  margin-right: 10px;\n   padding: 10px;\n  padding-left: 0px;\n  margin-top: -5px;\n  margin-left: 10px;\nmargin-bottom: -5px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted {\n color: #fff; \n background: #C5192D;\n border-radius: 0px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted:hover {\n color: #19486A; \n background: #DDA63A;\n border-radius: 0px;\n  opacity: 1;\n}\n\n/*Multiple Choice Front Block*/\n/*Also Controls Exit Lesson Button*/\n/*Also Controls Title Slide Button*/\n.btn.btn-solid {\n  background: #0A97D9;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n.btn.btn-solid:hover {\n  background: #19486A;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n/*Multiple Choice Selected Answer*/\n.selectable.active .btn {\n  background: #628086; \n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Multiple Choice Reveal Correct Answer*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background-color: #0A97D9;\n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Image Slider*/\n.slide-image-slider .style-default .caption-content {\n  background: #C5192D;\n\n  color: #fff;\n\n}\n\n.slide-image-slider .style-dark .caption-content {\n  background-color: #19486A; \n  color: #fff;\n  border-radius: 0px;\n \n}\n\n.slide-image-slider .style-light .caption-content {\n  background-color: #DDA63A; \n  color: #fff;\n  border-radius: 0px;\n  \n}\n\n.slide-scratch-to-reveal.state-touched .btn-replay {\n    background: ;\n}\n\n.btn.btn-solid .btn-block {\n  color: #86BC25; \n  background: #ffffff00;\n  border: 5px solid #86BC25;\n  border-radius: 8px;\n}\n\n.slide-expandable-list .item-button:after {\ncolor: #fff;\n}\n\n.slide-expandable-list .item.active .item-button:after {\nbackground: none;\n  color: #fff;\n}\n\n/*Expandable List (Accordion)*/\n.slide-expandable-list .btn.btn-solid {\n   background-color: #DDA63A;\n  \n   color: #fff;\n   border-radius: 0px;\n  margin-bottom: 3px;\n}\n\n/*Expandable List (Accordion)*/\n .slide-expandable-list .item.active .item-button {\n   background: #C5192D;\n  \n   color: #fff;\n   border-radius: 0px;\n}\n\n/* Backside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title, .slide-reveal .btn-reveal-desc {\n  background:#003B5D;\n  \n  color: #fff;\n  border-radius: 0px;\n}\n\n/* Frontside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title {\n  background: #C5192D;\n  color: #fff;\n  border-radius: 0px;\n}\n\n/*Connect Template*/\n.slide-connect .connect-box {\n  font-weight: bold;\n  background:  #fff;\n  border: 3px solid #003B5D;\n  border-radius: 5px;\n  color: #003B5D;\n}\n\n.slide-connect .connect-box.complete {\n  background: #C5192D;\n  border: 3px solid #fff;\n  color: #fff;\n}\n  \n/*Image Gallery Dots (not visited)*/\n.slide-image-gallery .pagination .dot {\n background:#003B5D;\n  border-radius: 2px;\n  color:  #fff;\n}\n\n/*Image Gallery Dots (visited)*/\n.slide-image-gallery .pagination .dot.active {\n  background: #fff;\n  border-radius: 10px;\n  color:  #C5192D;\n    animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*(background is the fill in, color is the outline, opposite for non-active)*/ \n\n\n.slide-image-waypoints .next-wp {\n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n.slide-image-waypoints .prev-wp  { \n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n/*Chat Multiple Choice*/\n/*Left Screen*/\n.slide-chat .chat-msg.pull-left {\n  background:#003B5D;\n  color: #fff;\n}\n\n/*Right Screen*/\n.slide-chat .message--answer {\n  background: #C5192D;\n  color: #fff;\n  border: 2px solid #fff;\n}\n\n.slide-chat.show-msg-true .message--answer.active {\nbackground: #fff;\n  border: 2px solid #C5192D;\ncolor: #C5192D;\n}\n\n/*Incorrect Answer*/ \n.slide-chat.state-complete .chat-msg.incorrect {\n   background: #2b2b2b;\n  color: #fff;\n}\n\n/*Correct Answer*/ \n.slide-chat.state-complete .chat-msg.correct {\n  background: #C5192D;\n  color: #fff;\n  border: 3px solid #fff;\n}\n.slide-chat .message--question:after {\nborder-color: rgba(0, 59, 93,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat .message--answer:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n.slide-chat.state-complete .chat-msg.correct:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-game-true-or-false .game-statement {\n  \tbackground: #C5192D;\n  \n    border-radius: 0px;\n  \tcolor: #fff;\n}\n\n/*External URL*/\n.slide-url .exit-btn {\n  background: #433a6f;\n  color: #fff;\n}\n\n/*Comparison*/\n   /*Bar*/ .slider .slider-knob {\n     background: #C5192D;\n}\n\n/*Knob (top)*/ .slider .slider-knob::before {\n   Background: #fff;\n   Border: 1px solid #C5192D;\nanimation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*Knob (bottom)*/ .slider .slider-knob::after {\n   Background: #fff;\n   Border: 1px solid #C5192D;\n  animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n.quote.quote-dk .quote-bg {\nbackground: #003B5D;\n  opacity: 1;\n}\n\n\n.slide-ratio .ratio-bar-container {\nbackground: #C5192D;\n  color: #C5192D;\n}\n\n/*Memory Game*/\n.slide-game-memory .game-tiles .btn.btn-solid {\nbackground: #C5192D;\nborder: 2px solid #fff;\nborder-radius: 0px;\n  color: #fff;\n}\n\n.slide-game-memory .tile.active .tile-back {\nbackground: #fff;\nborder: 2px solid #C5192D;\nborder-radius: 0px;\ncolor: #003b5d;\n}\n/*LIKERT SURVEY TEMPLATE*/\n/*Numbers under bar*/\n.slide-slider-survey .slider-label {\ncolor: #00313c;\nfont-weight: bold;\n}\n\n.slide-slider-survey .slider-bar{\nbackground: #00313c;\n}\n\n/*Instruction over the bar*/\n.slider-knob-value.text-md.text-nowrap {\nbackground: #C5192D;\n  color: #fff;\nfont-size: 18px;\n}\n\n\n/*Circle*/\n.slide-slider-survey .slider-knob-input {\nbackground: #fff;\n  border: 2px solid #C5192D;\n}\n\n/*Left legend*/\n.slider-label-min.pull-left {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n/*Right legend*/\n.slider-label-max.pull-right {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n.slide-slider-survey .slider-notch::before {\nbackground: #00313c;\n}\n\n.slide-slider-survey .slider-notch::after {\nbackground: #00313c;\n}\n\n\n.slide-speech-bubble .quote.pull-left.quote-dk:after {\n    content: \"\";\n    position: absolute;\n    top: 100%;\n    border-style: solid;\n    border-color: rgba(25,72,106,1) transparent transparent;\n    right: auto;\n    left: 22%;\n    border-width: 20px 20px 20px 0;\n}\n\n@keyframes pulse {\n0% {\ntransform: scale(0.95);\n}\n\n90% {\ntransform: scale(1);\nbox-shadow: 0 0 0 4px #DDA63A;\n}\n\n100% {\ntransform: scale(0.95);\n}\n}\n  \n.slide-video .slide-footer .slide-footer-prompt-content {\ncolor: #fff;\n}",
+		"direction": "ltr",
+		"disableInteractionSummary": true,
+		"disableLessonScore": false,
+		"hasAnswerFeedback": true,
+		"hasScormExitButton": false,
+		"preventLogoutOnExit": false,
+		"indicator": true,
+		"logo": "fit_content_assets/SCE_logowhite_auvz0l.png",
+		"minimumScore": 0,
+		"pageNumbers": true,
+		"pagination": false,
+		"soundDisabled": false,
+		"language": "fr"
+	},
+	"slides": [
+		{
+			"id": "55c43586-306f-4a36-abc9-c3be2d199f85",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 0,
+			"displayIndex": 1,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "55c43586-306f-4a36-abc9-c3be2d199f85"
+			},
+			"data": {
+				"prompt": "Faites glisser votre doigt vers le haut pour voir plus",
+				"items": [
+					{
+						"content": "fit_content_assets/leadership-LE_Mod4_Alice01_p6afet.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "",
+						"caption": "# **Ce qu’il ne faut pas faire en tant que mentor**",
+						"imagePosition": "Cover",
+						"captionStyle": "Default"
+					}
+				],
+				"arrows": true,
+				"doneText": "Continuer",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "ff737ceb-d4f1-463e-9a4c-8b84d68e40ca",
+			"type": "scratch-to-reveal",
+			"subtype": "scratch-to-reveal",
+			"name": 1,
+			"displayIndex": 2,
+			"templateName": "Scratch to reveal",
+			"templateDescription": "Scratch to reveal the content",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "ff737ceb-d4f1-463e-9a4c-8b84d68e40ca"
+			},
+			"data": {
+				"before": {
+					"label": "## Eva est la mentor d’Alice, mais elle ne fait pas tout ce qu’il faut correctement.",
+					"content": "fit_content_assets/Leadership-LE_NEW_Mod3_Eva-mentor_zen86u.jpg",
+					"contentType": "image"
+				},
+				"after": {
+					"label": "\n",
+					"content": "## Lisez les trois scénarios suivants et voyez où Eva se trompe.",
+					"contentType": "text"
+				},
+				"canvasBackground": null,
+				"prompt": "Grattez pour révéler le contenu",
+				"doneText": "Continuer",
+				"title": "Eva et Alice",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "9ed82b71-2704-48b3-b68c-7f695816afab",
+			"type": "comparison",
+			"subtype": "compare-two",
+			"name": 2,
+			"displayIndex": 3,
+			"templateName": "Comparison",
+			"templateDescription": "Juxtapose two items in a slider",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "9ed82b71-2704-48b3-b68c-7f695816afab"
+			},
+			"data": {
+				"before": {
+					"contentType": "image",
+					"content": "fit_content_assets/Leadership-Scenario1-LE_Mod4_Alice-02_py9kn6.jpg",
+					"label": "### Alice adore peindre et rêve de vendre certains de ses tableaux pour gagner de l’argent. Eva ne pense pas que cela fonctionnera. Elle dit à Alice d’abandonner cette idée et de chercher un emploi.\n### <br/> **Voyez-vous où Eva se trompe ?**"
+				},
+				"after": {
+					"contentType": "text",
+					"content": "## Une mentor ne devrait jamais prendre de décisions au nom de sa mentorée, même si elle pense qu’elle sait mieux qu’elle.",
+					"label": "### <font color=\"#C5192D\"> Eva doit se rappeler qu'elle agit en tant qu’oreille critique ; elle est quelqu’un avec qui Alice peut poser des questions et partager des idées, mais c’est Alice qui doit prendre ses propres décisions, qu’il s'agisse de son entreprise ou de sa vie personnelle."
+				},
+				"startPosition": "Before - Start with the first section visible",
+				"prompt": "Faites glisser pour comparer le contenu",
+				"doneText": "Continuer",
+				"title": "",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "ff47c0f1-a988-4cbd-953a-575e7a427edb",
+			"type": "comparison",
+			"subtype": "compare-two",
+			"name": 3,
+			"displayIndex": 4,
+			"templateName": "Comparison",
+			"templateDescription": "Juxtapose two items in a slider",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "ff47c0f1-a988-4cbd-953a-575e7a427edb"
+			},
+			"data": {
+				"before": {
+					"contentType": "image",
+					"content": "fit_content_assets/LeadershipScenario2-LE_Mod4_Alice-03_vvsuoj.jpg",
+					"label": "### Alice a eu une vie difficile et souffre de dépression. Eva se sent responsable et coupable lorsqu’Alice tombe dans la dépression. \n### <br/> **Voyez-vous où Eva se trompe ?**"
+				},
+				"after": {
+					"contentType": "text",
+					"content": "<h2> L’empathie est essentielle chez une mentor, mais il peut être difficile pour la mentor de séparer ses propres sentiments de ceux de la personne mentorée.",
+					"label": "<h3>Eva doit se rappeler qu'elle n'est pas responsable du bien-être personnel d'Alice. Elle n'est pas une conseillère professionnelle. Plutôt que de porter seule le fardeau de ses inquiétudes concernant Alice, elle devrait parler à une superviseuse pour voir si Alice peut obtenir un soutien professionnel en matière de santé mentale.</h3>"
+				},
+				"startPosition": "Before - Start with the first section visible",
+				"prompt": "Faites glisser pour comparer le contenu",
+				"doneText": "Continuer",
+				"title": "",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "89a3ebfa-e924-4bc5-827c-5aa141ac7903",
+			"type": "comparison",
+			"subtype": "compare-two",
+			"name": 4,
+			"displayIndex": 5,
+			"templateName": "Comparison",
+			"templateDescription": "Juxtapose two items in a slider",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "89a3ebfa-e924-4bc5-827c-5aa141ac7903"
+			},
+			"data": {
+				"before": {
+					"contentType": "image",
+					"content": "fit_content_assets/leadershipLE_NEW_Mod3_kids_kjo6cy.jpg",
+					"label": "### Eva accepte de s’occuper des enfants d’Alice tous les dimanches, même si cela la met un peu mal à l’aise. Elle n’a pas le temps et doit s’occuper de ses propres enfants. \n### <br/>**Voyez-vous où Eva se trompe ?**"
+				},
+				"after": {
+					"contentType": "text",
+					"content": "## Eva ne devrait pas accepter de faire quelque chose qui la met mal à l’aise, surtout si cela a un effet négatif sur sa vie personnelle ou professionnelle.",
+					"label": "### <font color=\"#C5192D\">Elle devrait encourager Alice à trouver une garde d’enfants par l'intermédiaire de ses propres contacts et réseaux (ceux d’Alice)."
+				},
+				"startPosition": "Before - Start with the first section visible",
+				"prompt": "Faites glisser pour comparer le contenu",
+				"doneText": "Continuer",
+				"title": "",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "4b8c68f1-9f73-4622-aeac-d41195d3460d",
+			"type": "expandable-list",
+			"subtype": "three",
+			"name": 5,
+			"displayIndex": 6,
+			"templateName": "Expandable list",
+			"templateDescription": "Display a list of bullet points",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "4b8c68f1-9f73-4622-aeac-d41195d3460d"
+			},
+			"data": {
+				"content": null,
+				"prompt": "Sélectionnez un élément pour voir plus",
+				"focus": true,
+				"doneText": "Continuer",
+				"list": [
+					{
+						"content": "<h2>  Si la mentor n’est pas digne de confiance et honnête, il lui sera plus difficile de soutenir efficacement la mentorée. <br/> <br/>Si la mentor a laissé tomber sa mentorée d’une manière ou d’une autre, celle-ci peut commencer à douter qu'elle pense ce qu'elle dit ou qu’elle fera ce qu’elle a dit qu’elle ferait. <br/>",
+						"title": "<h2>Confiance"
+					},
+					{
+						"content": "<h2> Le travail de la mentor n’est pas de juger les choix ou le comportement de la mentorée. <br/><br/> Il s’agit de respecter et de soutenir les souhaits de la mentorée.<br/><br/> Si ces souhaits semblent imprudents, la mentor peut poser des questions, mais la décision appartient entièrement à la mentorée.\n<br/>",
+						"title": "<h2>Respect"
+					},
+					{
+						"content": "<h2> Tout ce qui se dit entre la mentor et la mentorée est privé et strictement confidentiel, sauf s’il existe un risque de préjudice pour la mentorée ou pour autrui. \n<br/>",
+						"title": "<h2>Confidentialité"
+					}
+				],
+				"title": "Rappelons les choses essentielles à une bonne relation de mentorat.",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "c9b991fe-06d3-4f7b-b4c7-5f6549de6a42",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 6,
+			"displayIndex": 7,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<br/>Choisissez tout ce qui correspond.",
+							"content": "Parmi les éléments suivants, lesquels sont nécessaires pour être une bonne mentor ?",
+							"questionId": "f36ac706-63ae-4a44-b2c2-6f8b5ab87060",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "Empathie",
+								"correct": true,
+								"answerId": "f213e6bc-9c84-4045-acea-1583f0d1b298",
+								"type": "text"
+							},
+							{
+								"content": "Être extravertie",
+								"correct": false,
+								"answerId": "bf4eebb1-0068-46b9-825d-e386f565a19a",
+								"type": "text"
+							},
+							{
+								"content": "Compétences d'écoute active",
+								"correct": true,
+								"answerId": "d54b1f41-bb3a-487c-9809-af2e81b20177",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "c9b991fe-06d3-4f7b-b4c7-5f6549de6a42"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 2,
+				"randomize": true,
+				"doneText": "Continuer",
+				"answers": [
+					{
+						"id": "4a4351b9-e96a-4b7a-bd5e-3e106324b28e",
+						"content": "Empathie",
+						"correct": true
+					},
+					{
+						"id": "c48580d4-16b4-4098-9b03-31ce53ba8e9c",
+						"content": "Être extravertie",
+						"correct": false
+					},
+					{
+						"id": "f6ad6dd7-ddfd-4c59-a51a-51ede821a917",
+						"content": "Compétences d'écoute active",
+						"correct": true
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Pas tout à fait...",
+					"correct": "C’est correct !",
+					"text": "Vous n’avez pas besoin d’être extravertie pour être une bonne mentor. <br/><br/>Les introverties peuvent faire de très bonnes mentors. <br/> <br/>Ce qui compte, c'est d'avoir de l’empathie et de savoir écouter.",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Sélectionnez les bonnes réponses",
+				"title": "Parmi les éléments suivants, lesquels sont nécessaires pour être une bonne mentor ?",
+				"titleType": "text",
+				"subtitle": "<br/>Choisissez tout ce qui correspond.",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "baa4fa19-2259-439f-993c-05717a95725f",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 7,
+			"displayIndex": 8,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<br/>Choisissez tout ce qui correspond.",
+							"content": "Parmi ces qualités, lesquelles sont de grandes qualités de mentor ?",
+							"questionId": "9c024650-b099-4f33-95d2-9922aa98a710",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "Confiance en soi",
+								"correct": true,
+								"answerId": "2d63ae83-0b4e-4eb5-85c5-cbf6172e2734",
+								"type": "text"
+							},
+							{
+								"content": "Égocentrisme",
+								"correct": false,
+								"answerId": "8ae52ca8-5548-46c3-ae7e-c768d9ad7cbd",
+								"type": "text"
+							},
+							{
+								"content": "Une perspective positive",
+								"correct": true,
+								"answerId": "01e11dc7-974c-49e4-aadd-6a9e7223c09b",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "baa4fa19-2259-439f-993c-05717a95725f"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 2,
+				"randomize": true,
+				"doneText": "Continuer",
+				"answers": [
+					{
+						"id": "b61e9d05-1fd3-49d6-98bc-a1b7e68455c5",
+						"content": "Confiance en soi",
+						"correct": true
+					},
+					{
+						"id": "ef4e42cd-0a98-4408-8858-6c40a9e81a1d",
+						"content": "Égocentrisme",
+						"correct": false
+					},
+					{
+						"id": "4c8fff91-d1f0-4d96-95b6-87c9bbe65f43",
+						"content": "Une perspective positive",
+						"correct": true
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Pas tout à fait...",
+					"correct": "C’est correct !",
+					"text": "Les personnes qui ont confiance en elles ont tendance à faire en sorte que les autres aient aussi confiance en elles et se sentent détendues en leur présence. <br/> <br/> Cela peut être utile pour une mentor, tout comme avoir une attitude positive, ce qui signifie que vous recherchez le meilleur chez les gens et que vous êtes optimiste quant à l’avenir. <br/> <br/> L’égocentrisme (s’intéresser uniquement à soi-même) n’est certainement pas une caractéristique utile chez une mentor !",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Sélectionnez les bonnes réponses",
+				"title": "Parmi ces qualités, lesquelles sont de grandes qualités de mentor ?",
+				"titleType": "text",
+				"subtitle": "<br/>Choisissez tout ce qui correspond.",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "b5ae9e92-d30e-4968-8e36-f12cc56a64d8",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 8,
+			"displayIndex": 9,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<br/>Choisissez tout ce qui correspond.",
+							"content": "Les mentors devraient avoir...",
+							"questionId": "2cdce8db-3cb7-464f-a8b6-de8e030a2a18",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>De l'intérêt pour la personne dans sa globalité</p>",
+								"correct": true,
+								"answerId": "4a74c44f-1a72-4194-a923-c58e2c6a2a9d",
+								"type": "text"
+							},
+							{
+								"content": "Un beau mari",
+								"correct": false,
+								"answerId": "635577cc-5df8-4f74-b46b-ec2b47c9d11c",
+								"type": "text"
+							},
+							{
+								"content": "Un sens de l’humour",
+								"correct": true,
+								"answerId": "34c248d6-f277-420a-b7f4-07fcbaffb234",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "b5ae9e92-d30e-4968-8e36-f12cc56a64d8"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 2,
+				"randomize": true,
+				"doneText": "Continuer",
+				"answers": [
+					{
+						"id": "d61c1d99-194b-44ad-a278-525fa0c90d87",
+						"content": "<p>De l'intérêt pour la personne dans sa globalité</p>",
+						"correct": true
+					},
+					{
+						"id": "dc1cff72-afb8-437d-9d13-70027c3f589c",
+						"content": "Un beau mari",
+						"correct": false
+					},
+					{
+						"id": "e9880948-e223-433d-bd4d-50a9ecdeb3f2",
+						"content": "Un sens de l’humour",
+						"correct": true
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Pas tout à fait...",
+					"correct": "C’est correct !",
+					"text": "Une mentor n’a pas besoin d’un mari d’aucune sorte pour être efficace ! <br/><br/> Cependant, avoir un sens de l’humour aide certainement, tout comme s’intéresser à tous les aspects d’une personne.",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Sélectionnez les bonnes réponses",
+				"title": "Les mentors devraient avoir...",
+				"titleType": "text",
+				"subtitle": "<br/>Choisissez tout ce qui correspond.",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "cdc8bbfa-7520-4c81-a70c-fb32661ea3e4",
+			"type": "reveal",
+			"subtype": "reveal",
+			"name": 9,
+			"displayIndex": 10,
+			"templateName": "Reveal",
+			"templateDescription": "Flip cards to reveal more details",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "cdc8bbfa-7520-4c81-a70c-fb32661ea3e4"
+			},
+			"data": {
+				"content": [
+					{
+						"title": "**Bonnes pratiques**",
+						"description": "Considérez-vous comme quelqu’un qui pose des questions plutôt que quelqu’un qui donne des réponses."
+					},
+					{
+						"title": "**Mauvaise pratique**",
+						"description": "Parlez sans cesse de votre propre expérience, car c’est la principale chose que vous avez à apporter."
+					}
+				],
+				"prompt": "Sélectionnez chaque élément pour en savoir plus",
+				"focus": true,
+				"doneText": "Continuer",
+				"title": "Bon ou mauvais mentorat ?",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "1a8f4662-6794-4365-84d1-7d0e1e9e7a97",
+			"type": "reveal",
+			"subtype": "reveal",
+			"name": 10,
+			"displayIndex": 11,
+			"templateName": "Reveal",
+			"templateDescription": "Flip cards to reveal more details",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "1a8f4662-6794-4365-84d1-7d0e1e9e7a97"
+			},
+			"data": {
+				"content": [
+					{
+						"title": "**Bonnes pratiques**",
+						"description": "Respectez le droit de votre mentorée de prendre ses propres décisions, même si vous n’êtes pas d’accord."
+					},
+					{
+						"title": "**Mauvaise pratique**",
+						"description": "Dites à votre mentorée quelles décisions prendre pour éviter qu’elle ne fasse des erreurs."
+					}
+				],
+				"prompt": "Sélectionnez chaque élément pour en savoir plus",
+				"focus": true,
+				"doneText": "Continuer",
+				"title": "Bon ou mauvais mentorat ?",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "f0efccb2-8aaf-44c9-a642-82254ca9e250",
+			"type": "reveal",
+			"subtype": "reveal",
+			"name": 11,
+			"displayIndex": 12,
+			"templateName": "Reveal",
+			"templateDescription": "Flip cards to reveal more details",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "f0efccb2-8aaf-44c9-a642-82254ca9e250"
+			},
+			"data": {
+				"content": [
+					{
+						"title": "**Bonnes pratiques**",
+						"description": "Encouragez votre mentorée à réfléchir aux stratégies efficaces qu’elle a utilisées dans le passé et sur lesquelles elle pourrait s’appuyer."
+					},
+					{
+						"title": "**Mauvaise pratique**",
+						"description": "Considérez-vous comme responsable du bien-être et du développement de votre mentorée."
+					}
+				],
+				"prompt": "Sélectionnez chaque élément pour en savoir plus",
+				"focus": true,
+				"doneText": "Continuer",
+				"title": "Bon ou mauvais mentorat ?",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "c15478fa-6227-4fbe-852c-8a57c15d7930",
+			"type": "scrolling-media",
+			"subtype": "scrolling-media",
+			"name": 12,
+			"displayIndex": 13,
+			"templateName": "Scrolling mix",
+			"templateDescription": "Display long form content of any type",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "c15478fa-6227-4fbe-852c-8a57c15d7930"
+			},
+			"data": {
+				"content": [
+					{
+						"content": "<p class=\"text-lg\"><strong>Toutes les illustrations</strong> : ONU Femmes/María Fernanda Novelo Duarte et Charlotte Garcia</p><p class=\"text-lg\"></p><h2 class=\"text-lg\"><strong>Il faut agir !</strong></h2><ul><li><p class=\"text-lg\">ONU Femmes</p></li></ul><h2 class=\"text-lg\"><strong>S'organiser ensemble</strong></h2><ul><li><p class=\"text-lg\">ONU Femmes/J.D. Mikone</p></li></ul><h2 class=\"text-lg\"><strong>Que peuvent faire les filles ?</strong></h2><ul><li><p class=\"text-lg\">ONU Femmes/María Fernanda Novelo Duarte</p></li><li><p class=\"text-lg\">UN Women/EVE</p></li><li><p class=\"text-lg\">UN Women/EVE</p></li></ul><h2 class=\"text-lg\"><strong>Rechercher ensemble la justice</strong></h2><ul><li><p class=\"text-lg\">ONU Femmes</p></li><li><p class=\"text-lg\">ONU Femmes</p></li><li><p class=\"text-lg\">ONU Femmes</p></li><li><p class=\"text-lg\">ONU Femmes/EVE</p></li><li><p class=\"text-lg\">ONU Femmes</p></li><li><p class=\"text-lg\">-</p></li></ul><h2 class=\"text-lg\"><strong>Avantages du mentorat</strong></h2><ul><li><p class=\"text-lg\">ONU Femmes/María Fernanda Novelo Duarte</p></li><li><p class=\"text-lg\">ONU Femmes</p></li><li><p class=\"text-lg\">ONU Femmes</p></li><li><p class=\"text-lg\">ONU Femmes</p></li><li><p class=\"text-lg\">ONU Femmes</p></li><li><p class=\"text-lg\">ONU Femmes</p></li></ul>",
+						"contentType": "text"
+					}
+				],
+				"prompt": "Faites défiler pour voir plus",
+				"doneText": "Continuer",
+				"preventFocus": false,
+				"title": "<br/>\nCrédits photos : Module 3\n<br/>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "704ede0c-9d4d-4daf-b1f8-0acf112cbcf8",
+			"type": "exit",
+			"subtype": "default",
+			"name": 13,
+			"displayIndex": 14,
+			"templateName": "Exit Lesson",
+			"templateDescription": "",
+			"permanent": true,
+			"metadata": {
+				"questions": [],
+				"slideId": "704ede0c-9d4d-4daf-b1f8-0acf112cbcf8"
+			},
+			"data": {
+				"content": "<h2 class=\"text-xl\">Vous avez terminé le module !</h2>",
+				"buttonText": "Quitter la leçon",
+				"title": "<p>Bon travail !</p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": null
+			}
+		}
+	],
+	"title": "Ce qu’il ne faut pas faire en tant que mentor",
+	"index": 0,
+	"scorm": true,
+	"id": "66d61184905a65ae83140d34"
+}

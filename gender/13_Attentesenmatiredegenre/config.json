@@ -1,0 +1,503 @@
+{
+	"config": {
+		"background": "fit_content_assets/UN_Woman_Background_wvnnci.jpg",
+		"colors": {
+			"background": "#FFFFFF",
+			"experimental": false,
+			"text": "#19486A"
+		},
+		"enableCustomCSS": true,
+		"customCSS": "@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\n/* EDIT THE “MAIN COLORS” BELOW TO APPLY YOUR ORGANISATION’S COLORS */\n/* Add your primary, secondary and tertiary colours by typing colour names such as \"white\" etc. or by replacing the hex color codes below. */\n:root {\n  --primary-palette-colour: #FFFFFF;\n  --secondary-palette-colour: #FFFFFF;\n  --primary-font-colour: #19486A;\n  --secondary-font-colour: #19486A;\n}\n\n/* No need to touch the code below*/\n#slides-view, #slides-view-inner, #lesson-menu {\n  color: var(--secondary-font-colour) !important;\n  background-color: var(--secondary-palette-colour) !important;\n}\n/*/ Buttons /*/\n.btn.btn-muted,\n.btn.btn-solid,\n.btn.btn-primary {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n.btn.btn-muted.__active,\n.btn.btn-muted:hover,\n.btn.btn-solid.__active,\n.btn.btn-solid:hover,\n.btn.btn-primary__active,\n.btn.btn-primary:hover {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n  filter: brightness(90%);\n}\n/* exclude game memory */\n.slide-game-memory .game-tiles .btn.btn-solid {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/ Header & Slides /*/\n/*/ Corner Box /*/\n#lesson-header-nav {\n  background: #00000040;\n  color: #fff;\n}\n/*/ Menu Button /*/\n#lesson-header-nav-menu-btn {\n  border-left: 1px solid var(--secondary-palette-colour);\n}\n/*/ Line at the Top/*/\n#lesson-header-title-content {\n  border-bottom: 1px solid var(--secondary-font-colour);\n  color: var(--secondary-font-colour);\n}\n/*/ Progress Bar /*/\n#indicator {\n  background-color: #00000040;\n  color: var(--primary-palette-colour);\n}\n/*/ Line at the bottom/*/\n#slides {\n  border-bottom: 1px solid var(--secondary-font-colour);\n}\n/*/ Image Background Color When You Zoom in/*/\n.pswp__item {\n  background: var(--primary-palette-colour);\n}\n\n/*/----- Multiple Choice Slides ------/*/\n/*/Multiple Choice Slides Selected Button/*/\n.selectable.active .btn {\n  background-color: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Incorrect/*/\n.slide-multiple-choice-game.state-complete .selectable.incorrect .btn {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Correct/*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/-----------------------------------/*/\n\n/*/Chat Bubble on selected/*/\n.slide-chat.show-msg-true .message--answer.active {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/Chat Bubble, the Pointy Part/*/\n.slide-chat.show-msg-true .message--answer.active:after {\n  border-color: var(--primary-palette-colour) transparent transparent;\n}\n/*/Expandable List/*/\n.slide-expandable-list .item.active .item-button,\n.slide-expandable-list .item.active .item-button:after {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n\n@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\nh1 {\nfont-family: 'Mulish', sans-serif;\n}\n\n\n/*Line at top of the screen*/\n#lesson-header-title-content {\n  border-bottom: 3px solid  transparent;\n  color: #fff;\n}\n\n#lesson-header-nav-menu-btn {\nborder-left: 1px solid #C5192D;\n}\n\n/*Header block colour*/\n#lesson-header  {\n   background: #C5192D;\n   box-shadow: 0px 12px 10px -10px rgba(0,0,0,0.4);\n}\n\n/*Progress Bar*/\n#indicator {\n  background: #19486A;\n  color: #DDA63A;\n}\n  \n/*Top right rectangle*/\n#lesson-header-nav {\n color: #C5192D; \nbackground: #fff;\n  -webkit-clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\n  clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\nfont-size: 85%;\n  height: 120%;\n  width: auto;\n  font-weight: bold;\n  margin-right: 10px;\n   padding: 10px;\n  padding-left: 0px;\n  margin-top: -5px;\n  margin-left: 10px;\nmargin-bottom: -5px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted {\n color: #fff; \n background: #C5192D;\n border-radius: 0px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted:hover {\n color: #19486A; \n background: #DDA63A;\n border-radius: 0px;\n  opacity: 1;\n}\n\n/*Multiple Choice Front Block*/\n/*Also Controls Exit Lesson Button*/\n/*Also Controls Title Slide Button*/\n.btn.btn-solid {\n  background: #0A97D9;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n.btn.btn-solid:hover {\n  background: #19486A;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n/*Multiple Choice Selected Answer*/\n.selectable.active .btn {\n  background: #628086; \n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Multiple Choice Reveal Correct Answer*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background-color: #0A97D9;\n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Image Slider*/\n.slide-image-slider .style-default .caption-content {\n  background: #C5192D;\n\n  color: #fff;\n\n}\n\n.slide-image-slider .style-dark .caption-content {\n  background-color: #19486A; \n  color: #fff;\n  border-radius: 0px;\n \n}\n\n.slide-image-slider .style-light .caption-content {\n  background-color: #DDA63A; \n  color: #fff;\n  border-radius: 0px;\n  \n}\n\n.slide-scratch-to-reveal.state-touched .btn-replay {\n    background: ;\n}\n\n.btn.btn-solid .btn-block {\n  color: #86BC25; \n  background: #ffffff00;\n  border: 5px solid #86BC25;\n  border-radius: 8px;\n}\n\n.slide-expandable-list .item-button:after {\ncolor: #fff;\n}\n\n.slide-expandable-list .item.active .item-button:after {\nbackground: none;\n  color: #fff;\n}\n\n/*Expandable List (Accordion)*/\n.slide-expandable-list .btn.btn-solid {\n   background-color: #DDA63A;\n  \n   color: #fff;\n   border-radius: 0px;\n  margin-bottom: 3px;\n}\n\n/*Expandable List (Accordion)*/\n .slide-expandable-list .item.active .item-button {\n   background: #C5192D;\n  \n   color: #fff;\n   border-radius: 0px;\n}\n\n/* Backside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title, .slide-reveal .btn-reveal-desc {\n  background:#003B5D;\n  \n  color: #fff;\n  border-radius: 0px;\n}\n\n/* Frontside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title {\n  background: #C5192D;\n  color: #fff;\n  border-radius: 0px;\n}\n\n/*Connect Template*/\n.slide-connect .connect-box {\n  font-weight: bold;\n  background:  #fff;\n  border: 3px solid #003B5D;\n  border-radius: 5px;\n  color: #003B5D;\n}\n\n.slide-connect .connect-box.complete {\n  background: #C5192D;\n  border: 3px solid #fff;\n  color: #fff;\n}\n  \n/*Image Gallery Dots (not visited)*/\n.slide-image-gallery .pagination .dot {\n background:#003B5D;\n  border-radius: 2px;\n  color:  #fff;\n}\n\n/*Image Gallery Dots (visited)*/\n.slide-image-gallery .pagination .dot.active {\n  background: #fff;\n  border-radius: 10px;\n  color:  #C5192D;\n    animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*(background is the fill in, color is the outline, opposite for non-active)*/ \n\n\n.slide-image-waypoints .next-wp {\n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n.slide-image-waypoints .prev-wp  { \n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n/*Chat Multiple Choice*/\n/*Left Screen*/\n.slide-chat .chat-msg.pull-left {\n  background:#003B5D;\n  color: #fff;\n}\n\n/*Right Screen*/\n.slide-chat .message--answer {\n  background: #C5192D;\n  color: #fff;\n  border: 2px solid #fff;\n}\n\n.slide-chat.show-msg-true .message--answer.active {\nbackground: #fff;\n  border: 2px solid #C5192D;\ncolor: #C5192D;\n}\n\n/*Incorrect Answer*/ \n.slide-chat.state-complete .chat-msg.incorrect {\n   background: #2b2b2b;\n  color: #fff;\n}\n\n/*Correct Answer*/ \n.slide-chat.state-complete .chat-msg.correct {\n  background: #C5192D;\n  color: #fff;\n  border: 3px solid #fff;\n}\n.slide-chat .message--question:after {\nborder-color: rgba(0, 59, 93,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat .message--answer:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n.slide-chat.state-complete .chat-msg.correct:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-game-true-or-false .game-statement {\n  \tbackground: #C5192D;\n  \n    border-radius: 0px;\n  \tcolor: #fff;\n}\n\n/*External URL*/\n.slide-url .exit-btn {\n  background: #433a6f;\n  color: #fff;\n}\n\n/*Comparison*/\n   /*Bar*/ .slider .slider-knob {\n     background: #C5192D;\n}\n\n/*Knob (top)*/ .slider .slider-knob::before {\n   Background: #fff;\n   Border: 1px solid #C5192D;\nanimation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*Knob (bottom)*/ .slider .slider-knob::after {\n   Background: #fff;\n   Border: 1px solid #C5192D;\n  animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n.quote.quote-dk .quote-bg {\nbackground: #003B5D;\n  opacity: 1;\n}\n\n\n.slide-ratio .ratio-bar-container {\nbackground: #C5192D;\n  color: #C5192D;\n}\n\n/*Memory Game*/\n.slide-game-memory .game-tiles .btn.btn-solid {\nbackground: #C5192D;\nborder: 2px solid #fff;\nborder-radius: 0px;\n  color: #fff;\n}\n\n.slide-game-memory .tile.active .tile-back {\nbackground: #fff;\nborder: 2px solid #C5192D;\nborder-radius: 0px;\ncolor: #003b5d;\n}\n/*LIKERT SURVEY TEMPLATE*/\n/*Numbers under bar*/\n.slide-slider-survey .slider-label {\ncolor: #00313c;\nfont-weight: bold;\n}\n\n.slide-slider-survey .slider-bar{\nbackground: #00313c;\n}\n\n/*Instruction over the bar*/\n.slider-knob-value.text-md.text-nowrap {\nbackground: #C5192D;\n  color: #fff;\nfont-size: 18px;\n}\n\n\n/*Circle*/\n.slide-slider-survey .slider-knob-input {\nbackground: #fff;\n  border: 2px solid #C5192D;\n}\n\n/*Left legend*/\n.slider-label-min.pull-left {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n/*Right legend*/\n.slider-label-max.pull-right {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n.slide-slider-survey .slider-notch::before {\nbackground: #00313c;\n}\n\n.slide-slider-survey .slider-notch::after {\nbackground: #00313c;\n}\n\n\n.slide-speech-bubble .quote.pull-left.quote-dk:after {\n    content: \"\";\n    position: absolute;\n    top: 100%;\n    border-style: solid;\n    border-color: rgba(25,72,106,1) transparent transparent;\n    right: auto;\n    left: 22%;\n    border-width: 20px 20px 20px 0;\n}\n\n@keyframes pulse {\n0% {\ntransform: scale(0.95);\n}\n\n90% {\ntransform: scale(1);\nbox-shadow: 0 0 0 4px #DDA63A;\n}\n\n100% {\ntransform: scale(0.95);\n}\n}\n  \n.slide-video .slide-footer .slide-footer-prompt-content {\ncolor: #fff;\n}",
+		"direction": "ltr",
+		"disableInteractionSummary": true,
+		"disableLessonScore": false,
+		"hasAnswerFeedback": true,
+		"hasScormExitButton": false,
+		"preventLogoutOnExit": false,
+		"indicator": true,
+		"logo": "fit_content_assets/SCE_logowhite_auvz0l.png",
+		"minimumScore": 0,
+		"pageNumbers": true,
+		"pagination": false,
+		"soundDisabled": false,
+		"language": "fr"
+	},
+	"slides": [
+		{
+			"id": "593af51a-dea5-4b67-ab15-8856177e1def",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 0,
+			"displayIndex": 1,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "593af51a-dea5-4b67-ab15-8856177e1def"
+			},
+			"data": {
+				"prompt": "Faites glisser votre doigt vers le haut pour voir plus",
+				"items": [
+					{
+						"content": "fit_content_assets/Bela_Lucienne_DJI035_DESIRE-1000_ttgegk.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "",
+						"caption": "<h1><strong>Attentes en matière de genre</strong></h1>",
+						"imagePosition": "Cover",
+						"captionStyle": "Default"
+					}
+				],
+				"arrows": true,
+				"doneText": "Continuer",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "0d36cc24-d210-489b-8755-088bebda873c",
+			"type": "image-gallery",
+			"subtype": "image-gallery",
+			"name": 1,
+			"displayIndex": 2,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "0d36cc24-d210-489b-8755-088bebda873c"
+			},
+			"data": {
+				"prompt": "Faites glisser pour continuer",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": "fit_content_assets/CAM_Zambo_Eloundou_UN_Women-600_dvmsvc.jpg",
+						"caption": "<h2>Dans notre vie quotidienne, nous recevons de nombreuses informations sur le genre qui façonnent la façon dont nous nous percevons et percevons les autres. </h2><h2>Cela nous atteint à travers le langage, les attitudes et le comportement des gens, tant dans la vie publique qu'au sein de notre famille et avec nos amis.</h2>"
+					},
+					{
+						"image": "fit_content_assets/UN_Women_Joe_Saade_5_x600_pphsm7.jpg",
+						"caption": "<h2>Il peut être difficile de faire la différence entre les normes de genre, les stéréotypes de genre et les rôles de genre, mais ensemble, ils ont un effet puissant.</h2>"
+					}
+				],
+				"doneText": "Continuer",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "0f4f544c-8183-46db-8a24-b32cef7815f0",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 2,
+			"displayIndex": 3,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "0f4f544c-8183-46db-8a24-b32cef7815f0"
+			},
+			"data": {
+				"prompt": "Faites glisser votre doigt vers le haut pour voir plus",
+				"items": [
+					{
+						"content": "fit_content_assets/Raima_ulk39b.png",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "#19486A",
+						"caption": "### Certaines des femmes présentes dans les vidéos de ce module, comme Raima d'Ouganda, ont décrit comment les normes de genre et les rôles de genre ont changé au fil du temps.",
+						"imagePosition": "Middle",
+						"captionStyle": "Dark"
+					}
+				],
+				"arrows": true,
+				"doneText": "Continuer",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "eadd6270-d0f6-4165-ab0c-ae8adebfb369",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 3,
+			"displayIndex": 4,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "eadd6270-d0f6-4165-ab0c-ae8adebfb369"
+			},
+			"data": {
+				"prompt": "Faites glisser votre doigt vers le haut pour voir plus",
+				"items": [
+					{
+						"content": "fit_content_assets/UNW-S37_ddz6oq.jpg",
+						"contentType": "image",
+						"position": "Middle",
+						"color": "#ffffff",
+						"caption": "<h1><strong>Réflexion :</strong></h1><h2>Les prochaines diapositives ont pour but de vous faire réfléchir aux rôles de genre dans votre propre famille et communauté. </h2><h2>Écrivez ou dessinez vos pensées dans votre journal SCE.</h2>",
+						"imagePosition": "Cover",
+						"captionStyle": "Dark"
+					}
+				],
+				"arrows": true,
+				"doneText": "Continuer",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "832df9df-61df-4985-81c0-c7a11e48b562",
+			"type": "text-sequence",
+			"subtype": "text-sequence",
+			"name": 4,
+			"displayIndex": 5,
+			"templateName": "Sequence",
+			"templateDescription": "Display a sequence of text",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "832df9df-61df-4985-81c0-c7a11e48b562"
+			},
+			"data": {
+				"prompt": "En savoir plus",
+				"label": "",
+				"canGoBack": true,
+				"doneText": "Continuer",
+				"content": [
+					"<h2><strong>Comment les rôles de genre ont-ils changé depuis leur époque ?</strong></h2>",
+					"<h2>Pensez-vous que vous êtes plus active dans la sphère publique que votre mère ou votre grand-mère ?</h2>",
+					"<h2>Pensez-vous avoir plus de liberté pour choisir les rôles que vous souhaitez ?</h2>",
+					"<h2>Ou pensez-vous que fondamentalement, peu de choses ont changé ?</h2>"
+				],
+				"title": "<p>Pensez d’abord à vos grands-parents ou à vos parents, oncles et tantes.</p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "2e16aa61-7396-4535-8286-4e91d27e967d",
+			"type": "image-slider",
+			"subtype": "multiple",
+			"name": 5,
+			"displayIndex": 6,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "2e16aa61-7396-4535-8286-4e91d27e967d"
+			},
+			"data": {
+				"prompt": "Faites glisser votre doigt vers le haut pour voir plus",
+				"items": [
+					{
+						"content": "",
+						"contentType": "text",
+						"position": "Middle",
+						"color": "#ffffff",
+						"caption": "<h2>Pensez maintenant aux attentes en matière de genre pour les hommes et les femmes de votre communauté; en termes de ce que vous portez, de ce que vous faites, où et quand vous faites des choses, et qui vous rencontrez et côtoyez.</h2>",
+						"imagePosition": "Middle",
+						"captionStyle": "Dark"
+					}
+				],
+				"arrows": true,
+				"doneText": "Continuer",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "0f692550-ee69-4780-b7e7-bf559a7e4afb",
+			"type": "image-collection",
+			"subtype": "image-collection",
+			"name": 6,
+			"displayIndex": 7,
+			"templateName": "Image collection",
+			"templateDescription": "Select an image to see more detail",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "0f692550-ee69-4780-b7e7-bf559a7e4afb"
+			},
+			"data": {
+				"prompt": "Sélectionnez chaque image pour plus de détails",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"content": "## **Par exemple :**\n## Les hommes « subviennent » aux besoins de la famille et doivent gagner de l'argent\n## Les hommes ne s'impliquent pas beaucoup dans la garde des enfants\n## Les hommes ne cuisinent pas \n## Les hommes peuvent être des leaders",
+						"image": "fit_content_assets/GE_Mod1_man_wjkueu.jpg",
+						"narration": null
+					},
+					{
+						"content": "<h2><strong>Par exemple :</strong></h2><h2>Les femmes ont leur place à la maison</h2><h2>Les femmes sont responsables de la garde des enfants</h2><h2>Les femmes font la majeure partie de la cuisine</h2><h2>Les femmes ne sont pas des leadeuses</h2>",
+						"image": "fit_content_assets/GE_Mod1_woman_qsaasb.jpg",
+						"narration": null
+					}
+				],
+				"doneText": "Continuer",
+				"title": "<br/>Qu’attend-on des hommes et des femmes ?",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "28aaccd7-77c9-4b63-8191-325f7d80ce50",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 7,
+			"displayIndex": 8,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<p>Choisissez une option.</p>",
+							"content": "<p class=\"text-sm\"><br>D'où recevons-nous des informations sur <br>le genre ?</p>",
+							"questionId": "eafb8dd3-b1b1-4ce8-9c49-4c183d0d5614",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "Images des femmes et des hommes dans les médias",
+								"correct": false,
+								"answerId": "b97af054-fab0-48a9-8603-e4e836f4643e",
+								"type": "text"
+							},
+							{
+								"content": "Comment on parle des femmes et des hommes dans les médias",
+								"correct": false,
+								"answerId": "b8fcbd3f-5d69-41c1-bf28-8c100c900f48",
+								"type": "text"
+							},
+							{
+								"content": "Les rôles que jouent les femmes et les hommes dans les films et les publicités",
+								"correct": false,
+								"answerId": "a309e827-1bd7-4fbe-9f0c-0db31cb9564e",
+								"type": "text"
+							},
+							{
+								"content": "Comment les membres de la famille parlent des femmes et des hommes",
+								"correct": false,
+								"answerId": "68d07fea-0011-4993-9eac-34f8ab3f50b9",
+								"type": "text"
+							},
+							{
+								"content": "Tout ce qui précède",
+								"correct": true,
+								"answerId": "a1b0f838-6c5b-4968-b562-4bf5467a8b53",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "28aaccd7-77c9-4b63-8191-325f7d80ce50"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 1,
+				"randomize": true,
+				"doneText": "Continuer",
+				"answers": [
+					{
+						"id": "48470ce9-d72b-4ea4-aefa-887d9661989c",
+						"content": "Images des femmes et des hommes dans les médias",
+						"correct": false
+					},
+					{
+						"id": "3083bb71-fc05-4da4-8a0f-d8a589eb55c8",
+						"content": "Comment on parle des femmes et des hommes dans les médias",
+						"correct": false
+					},
+					{
+						"id": "ad534fb7-3387-4913-be36-623f045a389c",
+						"content": "Les rôles que jouent les femmes et les hommes dans les films et les publicités",
+						"correct": false
+					},
+					{
+						"id": "d7b037a2-b365-4c91-b710-66946f3cd23f",
+						"content": "Comment les membres de la famille parlent des femmes et des hommes",
+						"correct": false
+					},
+					{
+						"id": "99a999cf-28c6-4171-8e1c-44679d1cf038",
+						"content": "Tout ce qui précède",
+						"correct": true
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Pas tout à fait...",
+					"correct": "C'est correct !",
+					"text": "Nous recevons des informations sur le genre de tous les éléments précédents.",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Sélectionnez la bonne réponse",
+				"title": "<p class=\"text-sm\"><br>D'où recevons-nous des informations sur <br>le genre ?</p>",
+				"titleType": "text",
+				"subtitle": "<p>Choisissez une option.</p>",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "65b6eda9-89c1-44d1-a2d6-5887046fe6ed",
+			"type": "scrolling-media",
+			"subtype": "scrolling-media",
+			"name": 8,
+			"displayIndex": 9,
+			"templateName": "Scrolling mix",
+			"templateDescription": "Display long form content of any type",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "65b6eda9-89c1-44d1-a2d6-5887046fe6ed"
+			},
+			"data": {
+				"content": [
+					{
+						"content": "<p class=\"text-lg\"><strong>Toutes les illusrations</strong> : ONU Femmes/María Fernanda Novelo Duarte et Charlotte Garcia</p><p class=\"text-lg\"></p><h2 class=\"text-lg\"><strong>Explorer le genre</strong></h2><ul><li><p class=\"text-lg\">ONU Femmes/Ryan Brown</p></li><li><p class=\"text-lg\">ONU Femmes/J.D. Mikone</p></li><li><p class=\"text-lg\">ONU Femmes/María Fernanda Novelo Duarte</p></li><li><p class=\"text-lg\">ONU Femmes/Priya Naresh et Aniket Kolkar</p></li><li><p class=\"text-lg\">ONU Femmes/Ryan Brown</p></li><li><p class=\"text-lg\">ONU Femmes/Ryan Brown </p><p class=\"text-lg\"></p></li></ul><h2 class=\"text-lg\"><strong>Pourquoi c'est important</strong></h2><ul><li><p class=\"text-lg\">ONU Femmes</p></li><li><p class=\"text-lg\">ONU Femmes/Ryan Brown</p></li><li><p class=\"text-lg\">ONU Femmes</p></li><li><p class=\"text-lg\">ONU Femmes/Ryan Brown</p></li><li><p class=\"text-lg\">ONU Femmes     </p></li></ul><h2 class=\"text-lg\"><strong>Rôles et stéréotypes</strong></h2><ul><li><p class=\"text-lg\">ONU Femmes/Ryan Brown</p></li><li><p class=\"text-lg\">ONU Femmes/Ryan Brown</p></li><li><p class=\"text-lg\">ONU Femmes/Ryan Brown      </p></li></ul><h2 class=\"text-lg\"><strong>Les femmes ont-elles leur place hors de la maison ?</strong></h2><ul><li><p class=\"text-lg\">ONU Femmes/Ryan Brown</p></li><li><p class=\"text-lg\">ONU Femmes</p></li><li><p class=\"text-lg\">ONU Femmes</p></li><li><p class=\"text-lg\">ONU Femmes </p></li></ul><h2 class=\"text-lg\"><strong>Les messages que nous envoyons</strong></h2><ul><li><p class=\"text-lg\">ONU Femmes/Priya Naresh et Aniket Kolkar </p></li><li><p class=\"text-lg\">ONU Femmes </p></li></ul><h2 class=\"text-lg\"><strong>Attentes en matière de genre</strong></h2><ul><li><p class=\"text-lg\">ONU Femmes/J.D. Mikone</p></li><li><p class=\"text-lg\">ONU Femmes</p></li><li><p class=\"text-lg\">ONU Femmes/Joe Saade</p></li><li><p class=\"text-lg\">ONU Femmes</p></li></ul><p class=\"text-lg\"></p>",
+						"contentType": "text"
+					}
+				],
+				"prompt": "Faites défiler pour voir plus",
+				"doneText": "Continuer",
+				"preventFocus": false,
+				"title": "<br/>\nCrédits photos : Module 1\n<br/>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "3dbd1b6e-6ccb-4283-b39e-0a74094d0cb4",
+			"type": "exit",
+			"subtype": "default",
+			"name": 9,
+			"displayIndex": 10,
+			"templateName": "Exit Lesson",
+			"templateDescription": "",
+			"permanent": true,
+			"metadata": {
+				"questions": [],
+				"slideId": "3dbd1b6e-6ccb-4283-b39e-0a74094d0cb4"
+			},
+			"data": {
+				"content": "## Dans le prochain module, nous explorerons la vie en tant que femme.",
+				"buttonText": "Quitter la leçon",
+				"title": "Merveilleux ! Vous avez terminé le premier module.",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": null
+			}
+		}
+	],
+	"title": "Attentes en matière de genre",
+	"index": 0,
+	"scorm": true,
+	"id": "66d61182905a65ae831402cf"
+}

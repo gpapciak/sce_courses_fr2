@@ -1,0 +1,888 @@
+{
+	"config": {
+		"background": "fit_content_assets/UN_Woman_Background_wvnnci.jpg",
+		"colors": {
+			"background": "#FFFFFF",
+			"experimental": false,
+			"text": "#19486A"
+		},
+		"enableCustomCSS": true,
+		"customCSS": "@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\n/* EDIT THE “MAIN COLORS” BELOW TO APPLY YOUR ORGANISATION’S COLORS */\n/* Add your primary, secondary and tertiary colours by typing colour names such as \"white\" etc. or by replacing the hex color codes below. */\n:root {\n  --primary-palette-colour: #FFFFFF;\n  --secondary-palette-colour: #FFFFFF;\n  --primary-font-colour: #19486A;\n  --secondary-font-colour: #19486A;\n}\n\n/* No need to touch the code below*/\n#slides-view, #slides-view-inner, #lesson-menu {\n  color: var(--secondary-font-colour) !important;\n  background-color: var(--secondary-palette-colour) !important;\n}\n/*/ Buttons /*/\n.btn.btn-muted,\n.btn.btn-solid,\n.btn.btn-primary {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n.btn.btn-muted.__active,\n.btn.btn-muted:hover,\n.btn.btn-solid.__active,\n.btn.btn-solid:hover,\n.btn.btn-primary__active,\n.btn.btn-primary:hover {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n  filter: brightness(90%);\n}\n/* exclude game memory */\n.slide-game-memory .game-tiles .btn.btn-solid {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/ Header & Slides /*/\n/*/ Corner Box /*/\n#lesson-header-nav {\n  background: #00000040;\n  color: #fff;\n}\n/*/ Menu Button /*/\n#lesson-header-nav-menu-btn {\n  border-left: 1px solid var(--secondary-palette-colour);\n}\n/*/ Line at the Top/*/\n#lesson-header-title-content {\n  border-bottom: 1px solid var(--secondary-font-colour);\n  color: var(--secondary-font-colour);\n}\n/*/ Progress Bar /*/\n#indicator {\n  background-color: #00000040;\n  color: var(--primary-palette-colour);\n}\n/*/ Line at the bottom/*/\n#slides {\n  border-bottom: 1px solid var(--secondary-font-colour);\n}\n/*/ Image Background Color When You Zoom in/*/\n.pswp__item {\n  background: var(--primary-palette-colour);\n}\n\n/*/----- Multiple Choice Slides ------/*/\n/*/Multiple Choice Slides Selected Button/*/\n.selectable.active .btn {\n  background-color: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Incorrect/*/\n.slide-multiple-choice-game.state-complete .selectable.incorrect .btn {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Correct/*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/-----------------------------------/*/\n\n/*/Chat Bubble on selected/*/\n.slide-chat.show-msg-true .message--answer.active {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/Chat Bubble, the Pointy Part/*/\n.slide-chat.show-msg-true .message--answer.active:after {\n  border-color: var(--primary-palette-colour) transparent transparent;\n}\n/*/Expandable List/*/\n.slide-expandable-list .item.active .item-button,\n.slide-expandable-list .item.active .item-button:after {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n\n@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\nh1 {\nfont-family: 'Mulish', sans-serif;\n}\n\n\n/*Line at top of the screen*/\n#lesson-header-title-content {\n  border-bottom: 3px solid  transparent;\n  color: #fff;\n}\n\n#lesson-header-nav-menu-btn {\nborder-left: 1px solid #C5192D;\n}\n\n/*Header block colour*/\n#lesson-header  {\n   background: #C5192D;\n   box-shadow: 0px 12px 10px -10px rgba(0,0,0,0.4);\n}\n\n/*Progress Bar*/\n#indicator {\n  background: #19486A;\n  color: #DDA63A;\n}\n  \n/*Top right rectangle*/\n#lesson-header-nav {\n color: #C5192D; \nbackground: #fff;\n  -webkit-clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\n  clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\nfont-size: 85%;\n  height: 120%;\n  width: auto;\n  font-weight: bold;\n  margin-right: 10px;\n   padding: 10px;\n  padding-left: 0px;\n  margin-top: -5px;\n  margin-left: 10px;\nmargin-bottom: -5px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted {\n color: #fff; \n background: #C5192D;\n border-radius: 0px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted:hover {\n color: #19486A; \n background: #DDA63A;\n border-radius: 0px;\n  opacity: 1;\n}\n\n/*Multiple Choice Front Block*/\n/*Also Controls Exit Lesson Button*/\n/*Also Controls Title Slide Button*/\n.btn.btn-solid {\n  background: #0A97D9;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n.btn.btn-solid:hover {\n  background: #19486A;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n/*Multiple Choice Selected Answer*/\n.selectable.active .btn {\n  background: #628086; \n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Multiple Choice Reveal Correct Answer*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background-color: #0A97D9;\n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Image Slider*/\n.slide-image-slider .style-default .caption-content {\n  background: #C5192D;\n\n  color: #fff;\n\n}\n\n.slide-image-slider .style-dark .caption-content {\n  background-color: #19486A; \n  color: #fff;\n  border-radius: 0px;\n \n}\n\n.slide-image-slider .style-light .caption-content {\n  background-color: #DDA63A; \n  color: #fff;\n  border-radius: 0px;\n  \n}\n\n.slide-scratch-to-reveal.state-touched .btn-replay {\n    background: ;\n}\n\n.btn.btn-solid .btn-block {\n  color: #86BC25; \n  background: #ffffff00;\n  border: 5px solid #86BC25;\n  border-radius: 8px;\n}\n\n.slide-expandable-list .item-button:after {\ncolor: #fff;\n}\n\n.slide-expandable-list .item.active .item-button:after {\nbackground: none;\n  color: #fff;\n}\n\n/*Expandable List (Accordion)*/\n.slide-expandable-list .btn.btn-solid {\n   background-color: #DDA63A;\n  \n   color: #fff;\n   border-radius: 0px;\n  margin-bottom: 3px;\n}\n\n/*Expandable List (Accordion)*/\n .slide-expandable-list .item.active .item-button {\n   background: #C5192D;\n  \n   color: #fff;\n   border-radius: 0px;\n}\n\n/* Backside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title, .slide-reveal .btn-reveal-desc {\n  background:#003B5D;\n  \n  color: #fff;\n  border-radius: 0px;\n}\n\n/* Frontside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title {\n  background: #C5192D;\n  color: #fff;\n  border-radius: 0px;\n}\n\n/*Connect Template*/\n.slide-connect .connect-box {\n  font-weight: bold;\n  background:  #fff;\n  border: 3px solid #003B5D;\n  border-radius: 5px;\n  color: #003B5D;\n}\n\n.slide-connect .connect-box.complete {\n  background: #C5192D;\n  border: 3px solid #fff;\n  color: #fff;\n}\n  \n/*Image Gallery Dots (not visited)*/\n.slide-image-gallery .pagination .dot {\n background:#003B5D;\n  border-radius: 2px;\n  color:  #fff;\n}\n\n/*Image Gallery Dots (visited)*/\n.slide-image-gallery .pagination .dot.active {\n  background: #fff;\n  border-radius: 10px;\n  color:  #C5192D;\n    animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*(background is the fill in, color is the outline, opposite for non-active)*/ \n\n\n.slide-image-waypoints .next-wp {\n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n.slide-image-waypoints .prev-wp  { \n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n/*Chat Multiple Choice*/\n/*Left Screen*/\n.slide-chat .chat-msg.pull-left {\n  background:#003B5D;\n  color: #fff;\n}\n\n/*Right Screen*/\n.slide-chat .message--answer {\n  background: #C5192D;\n  color: #fff;\n  border: 2px solid #fff;\n}\n\n.slide-chat.show-msg-true .message--answer.active {\nbackground: #fff;\n  border: 2px solid #C5192D;\ncolor: #C5192D;\n}\n\n/*Incorrect Answer*/ \n.slide-chat.state-complete .chat-msg.incorrect {\n   background: #2b2b2b;\n  color: #fff;\n}\n\n/*Correct Answer*/ \n.slide-chat.state-complete .chat-msg.correct {\n  background: #C5192D;\n  color: #fff;\n  border: 3px solid #fff;\n}\n.slide-chat .message--question:after {\nborder-color: rgba(0, 59, 93,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat .message--answer:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n.slide-chat.state-complete .chat-msg.correct:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-game-true-or-false .game-statement {\n  \tbackground: #C5192D;\n  \n    border-radius: 0px;\n  \tcolor: #fff;\n}\n\n/*External URL*/\n.slide-url .exit-btn {\n  background: #433a6f;\n  color: #fff;\n}\n\n/*Comparison*/\n   /*Bar*/ .slider .slider-knob {\n     background: #C5192D;\n}\n\n/*Knob (top)*/ .slider .slider-knob::before {\n   Background: #fff;\n   Border: 1px solid #C5192D;\nanimation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*Knob (bottom)*/ .slider .slider-knob::after {\n   Background: #fff;\n   Border: 1px solid #C5192D;\n  animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n.quote.quote-dk .quote-bg {\nbackground: #003B5D;\n  opacity: 1;\n}\n\n\n.slide-ratio .ratio-bar-container {\nbackground: #C5192D;\n  color: #C5192D;\n}\n\n/*Memory Game*/\n.slide-game-memory .game-tiles .btn.btn-solid {\nbackground: #C5192D;\nborder: 2px solid #fff;\nborder-radius: 0px;\n  color: #fff;\n}\n\n.slide-game-memory .tile.active .tile-back {\nbackground: #fff;\nborder: 2px solid #C5192D;\nborder-radius: 0px;\ncolor: #003b5d;\n}\n/*LIKERT SURVEY TEMPLATE*/\n/*Numbers under bar*/\n.slide-slider-survey .slider-label {\ncolor: #00313c;\nfont-weight: bold;\n}\n\n.slide-slider-survey .slider-bar{\nbackground: #00313c;\n}\n\n/*Instruction over the bar*/\n.slider-knob-value.text-md.text-nowrap {\nbackground: #C5192D;\n  color: #fff;\nfont-size: 18px;\n}\n\n\n/*Circle*/\n.slide-slider-survey .slider-knob-input {\nbackground: #fff;\n  border: 2px solid #C5192D;\n}\n\n/*Left legend*/\n.slider-label-min.pull-left {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n/*Right legend*/\n.slider-label-max.pull-right {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n.slide-slider-survey .slider-notch::before {\nbackground: #00313c;\n}\n\n.slide-slider-survey .slider-notch::after {\nbackground: #00313c;\n}\n\n\n.slide-speech-bubble .quote.pull-left.quote-dk:after {\n    content: \"\";\n    position: absolute;\n    top: 100%;\n    border-style: solid;\n    border-color: rgba(25,72,106,1) transparent transparent;\n    right: auto;\n    left: 22%;\n    border-width: 20px 20px 20px 0;\n}\n\n@keyframes pulse {\n0% {\ntransform: scale(0.95);\n}\n\n90% {\ntransform: scale(1);\nbox-shadow: 0 0 0 4px #DDA63A;\n}\n\n100% {\ntransform: scale(0.95);\n}\n}\n  \n.slide-video .slide-footer .slide-footer-prompt-content {\ncolor: #fff;\n}",
+		"direction": "ltr",
+		"disableInteractionSummary": true,
+		"disableLessonScore": false,
+		"hasAnswerFeedback": true,
+		"hasScormExitButton": false,
+		"preventLogoutOnExit": false,
+		"indicator": true,
+		"logo": "fit_content_assets/SCE_logowhite_auvz0l.png",
+		"minimumScore": 0,
+		"pageNumbers": true,
+		"pagination": false,
+		"soundDisabled": false,
+		"language": "fr"
+	},
+	"slides": [
+		{
+			"id": "2c5fbd3f-a7d6-4937-a7b2-8c9e24607bfa",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 0,
+			"displayIndex": 1,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "2c5fbd3f-a7d6-4937-a7b2-8c9e24607bfa"
+			},
+			"data": {
+				"prompt": "Faites glisser votre doigt vers le haut pour voir plus",
+				"items": [
+					{
+						"content": "fit_content_assets/school2-1000_dhjoip.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "",
+						"caption": "<h1><strong>Aller à l'école</strong></h1>",
+						"imagePosition": "Cover",
+						"captionStyle": "Default"
+					}
+				],
+				"arrows": true,
+				"doneText": "Continuer",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "86c1ea3b-a4d8-43dd-83d8-d561db4ab2ef",
+			"type": "image-gallery",
+			"subtype": "text-gallery",
+			"name": 1,
+			"displayIndex": 2,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "86c1ea3b-a4d8-43dd-83d8-d561db4ab2ef"
+			},
+			"data": {
+				"prompt": "Faites glisser pour continuer",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": "fit_content_assets/GE_Mod4_ART40_fnuhji.jpg",
+						"caption": "<h1>Avez-vous déjà réfléchi aux raisons pour lesquelles l'école et l'éducation sont si importantes pour les femmes et les filles ?</h1>"
+					}
+				],
+				"doneText": "Continuer",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "4319da78-c147-4103-ba05-c4d5cfccb09d",
+			"type": "title",
+			"subtype": "default",
+			"name": 2,
+			"displayIndex": 3,
+			"templateName": "Title",
+			"templateDescription": "Introduce your lesson",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "4319da78-c147-4103-ba05-c4d5cfccb09d"
+			},
+			"data": {
+				"buttonText": "Regarder",
+				"exitButton": false,
+				"title": "<p>Voyons comment ces deux femmes réfugiées syriennes parlent de leurs aspirations en vivant en Jordanie.</p>",
+				"titleType": "html",
+				"subtitle": "",
+				"subtitleType": "html",
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "d33efcc4-26d1-4c19-b9f4-e1de00caa815",
+			"type": "video",
+			"subtype": "default",
+			"name": 3,
+			"displayIndex": 4,
+			"templateName": "Single video",
+			"templateDescription": "Play a video",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "d33efcc4-26d1-4c19-b9f4-e1de00caa815"
+			},
+			"data": {
+				"prompt": "Regardez la vidéo pour continuer",
+				"url": "fit_content_assets/GE_Mod3_VID01_FR_Compressed_zdyspx.mp4",
+				"streamUrl": null,
+				"showSkipButton": false,
+				"stream": false,
+				"autoplay": false,
+				"autoprogress": false,
+				"duration": 32.403991,
+				"doneText": "Continuer",
+				"title": "Reema et Zaad",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "156d2033-9256-4920-8676-e5b42f7a6d45",
+			"type": "scrolling-media",
+			"subtype": "scrolling-media",
+			"name": 4,
+			"displayIndex": 5,
+			"templateName": "Scrolling mix",
+			"templateDescription": "Display long form content of any type",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "156d2033-9256-4920-8676-e5b42f7a6d45"
+			},
+			"data": {
+				"content": [
+					{
+						"content": "<h2>La plupart des jeunes femmes du camp pensent d'abord à l'éducation. </h2><h2>La plupart des filles ont terminé leurs études secondaires, mais n'obtiennent pas de bourse pour continuer à aller à l'université. </h2><h2>C'est ainsi qu'elles passent de l'autre côté des choses, à savoir le mariage. </h2><h2>La plupart des filles veulent poursuivre leurs études pour ne pas avoir à se marier et à mener la vie habituelle qui consiste à avoir des enfants. </h2><h2>La principale préoccupation est donc de réaliser nos rêves, d'avoir un moyen de les réaliser.</h2>",
+						"contentType": "text"
+					},
+					{
+						"content": "fit_content_assets/GE_Mod3_VID01_p4jtts.mp3",
+						"contentType": "audio"
+					}
+				],
+				"prompt": "Faites défiler pour voir plus",
+				"doneText": "Continuer",
+				"preventFocus": false,
+				"title": "<p><br/>Si vous avez eu du mal à lire les sous-titres, lisez la transcription ici.</p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "730c7166-d36b-4495-b1d3-e2e52e13d365",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 5,
+			"displayIndex": 6,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "",
+							"content": "<p>Quelle est la priorité absolue de Reema et Zaad ?</p>",
+							"questionId": "45c0a82b-ba4f-42c4-af65-2d55a41218ff",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "Poursuivre leurs études",
+								"correct": true,
+								"answerId": "9ede5b06-4cc6-4f94-87f6-62d4093e9515",
+								"type": "text"
+							},
+							{
+								"content": "Voyager",
+								"correct": false,
+								"answerId": "cd7df720-d05e-4329-94af-91947c33b70e",
+								"type": "text"
+							},
+							{
+								"content": "Trouver un beau mari",
+								"correct": false,
+								"answerId": "5e68efe3-e74d-4a19-9b24-101d7534e6d0",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "730c7166-d36b-4495-b1d3-e2e52e13d365"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 1,
+				"randomize": true,
+				"doneText": "Continuer",
+				"answers": [
+					{
+						"id": "713efd6d-6d32-4dba-a54b-e7801f968e92",
+						"content": "Poursuivre leurs études",
+						"correct": true
+					},
+					{
+						"id": "39f32444-227d-487b-8364-88c3d00ea69a",
+						"content": "Voyager",
+						"correct": false
+					},
+					{
+						"id": "4a05d97f-1522-4000-9f61-661f0713518c",
+						"content": "Trouver un beau mari",
+						"correct": false
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Pas tout à fait...",
+					"correct": "C'est correct !",
+					"text": "La plupart des filles du camp souhaitent poursuivre leurs études, mais il est difficile d'obtenir des bourses d'études et beaucoup se marient à la place.",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Sélectionnez la bonne réponse",
+				"title": "<p>Quelle est la priorité absolue de Reema et Zaad ?</p>",
+				"titleType": "text",
+				"subtitle": "",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "e6fcf4fa-d133-4040-9838-49a79c4cf679",
+			"type": "scratch-to-reveal",
+			"subtype": "scratch-to-reveal",
+			"name": 6,
+			"displayIndex": 7,
+			"templateName": "Scratch to reveal",
+			"templateDescription": "Scratch to reveal the content",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "e6fcf4fa-d133-4040-9838-49a79c4cf679"
+			},
+			"data": {
+				"before": {
+					"label": "## Comme mentionné dans la vidéo, un problème clé auquel les filles et les adolescentes sont confrontées dans de nombreux endroits du monde est le mariage forcé et précoce.",
+					"content": "fit_content_assets/GE_Mod3_ART01-600_iyq3zg.jpg",
+					"contentType": "image"
+				},
+				"after": {
+					"label": "<h2>On s’attend également à ce que les filles qui se marient tôt ne poursuivent pas leurs études.</h2>",
+					"content": "## Le mariage précoce a de nombreuses conséquences négatives sur la vie d'une jeune fille, en particulier sur sa santé.",
+					"contentType": "text"
+				},
+				"canvasBackground": null,
+				"prompt": "Grattez pour révéler le contenu",
+				"doneText": "Continuer",
+				"title": "Mariage précoce et éducation",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "8cd11471-f785-4634-bcd5-401ac94bab67",
+			"type": "scratch-to-reveal",
+			"subtype": "scratch-to-reveal",
+			"name": 7,
+			"displayIndex": 8,
+			"templateName": "Scratch to reveal",
+			"templateDescription": "Scratch to reveal the content",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "8cd11471-f785-4634-bcd5-401ac94bab67"
+			},
+			"data": {
+				"before": {
+					"label": "<h2>Un autre défi auquel de nombreuses filles sont confrontées est de devoir participer aux tâches ménagères et prendre soin des membres de leur famille.</h2>",
+					"content": "fit_content_assets/GE_Mod3_ART02_cy0o2k.jpg",
+					"contentType": "image"
+				},
+				"after": {
+					"label": "",
+					"content": "## Il n'est pas rare que des filles soient contraintes d'arrêter d'aller à l'école pour pouvoir rester à la maison et s'occuper des autres.",
+					"contentType": "text"
+				},
+				"canvasBackground": null,
+				"prompt": "Grattez pour révéler le contenu",
+				"doneText": "Continuer",
+				"title": "Personne à charge et éducation",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "31d8c921-6536-43be-8562-90dcae4f024b",
+			"type": "image-gallery",
+			"subtype": "image-gallery",
+			"name": 8,
+			"displayIndex": 9,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "31d8c921-6536-43be-8562-90dcae4f024b"
+			},
+			"data": {
+				"prompt": "Faites glisser pour continuer",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": "fit_content_assets/Gender-kalisum_jofwdk.jpg",
+						"caption": "<h2>Souvent, l'une des premières choses que les femmes souhaitent est l'accès à l'éducation.</h2><h2>Regardez la vidéo pour écouter Kalisum en parler.</h2>"
+					}
+				],
+				"doneText": "Continuer",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "aa6420ee-4f2b-4b18-a9fe-8d4feba70823",
+			"type": "video",
+			"subtype": "default",
+			"name": 9,
+			"displayIndex": 10,
+			"templateName": "Single video",
+			"templateDescription": "Play a video",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "aa6420ee-4f2b-4b18-a9fe-8d4feba70823"
+			},
+			"data": {
+				"prompt": "Regardez la vidéo pour continuer",
+				"url": "fit_content_assets/GE_Mod3_VID02_FR_Compressed_qixcow.mp4",
+				"streamUrl": null,
+				"showSkipButton": false,
+				"stream": false,
+				"autoplay": false,
+				"autoprogress": false,
+				"duration": 41.769342,
+				"doneText": "Continuer",
+				"title": "Kalisum Nanzo",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "5e9e575d-f71e-423d-81c2-56f21a7be62e",
+			"type": "scrolling-media",
+			"subtype": "scrolling-media",
+			"name": 10,
+			"displayIndex": 11,
+			"templateName": "Scrolling mix",
+			"templateDescription": "Display long form content of any type",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "5e9e575d-f71e-423d-81c2-56f21a7be62e"
+			},
+			"data": {
+				"content": [
+					{
+						"content": "<h2>Je m'appelle Kalisum Nanzo. Je viens du village de Molondo, du district de Yumbe, de la localité de Bidibidi. </h2><h2>Je vais parler de nos demandes au monde entier pour les femmes du district de Yumbe. </h2><h2>Tout d'abord, nous avons besoin d'éducation et d'écoles. </h2><h2>Parce que l'école est la clé de tout. </h2><h2>Avant, nous n'étions pas éduquées et nous avons besoin de l'éducation pour ouvrir nos esprits. </h2><h2>Nous avons besoin d'écoles pour ouvrir nos esprits à l'avenir.</h2>",
+						"contentType": "text"
+					},
+					{
+						"content": "fit_content_assets/GE_Mod3_VID02_pcs63s.mp3",
+						"contentType": "audio"
+					}
+				],
+				"prompt": "Faites défiler pour voir plus",
+				"doneText": "Continuer",
+				"preventFocus": false,
+				"title": "<br/>Si vous avez eu du mal à lire les sous-titres, lisez ou écoutez la transcription ici.",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "6b2c784e-b857-4d71-9154-b12bfc8fb247",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 11,
+			"displayIndex": 12,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "",
+							"content": "<p>Pourquoi Kalisum estime-t-elle que l'éducation est si importante pour les femmes ?</p>",
+							"questionId": "6265d80f-82ae-43c0-9b4b-7de242f38605",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "Cela leur ouvre l’esprit à l’avenir.",
+								"correct": true,
+								"answerId": "4e72c434-dc99-4046-87fd-02680c98fd83",
+								"type": "text"
+							},
+							{
+								"content": "<p>En fait, ce n'est pas important et c’est ennuyeux.</p>",
+								"correct": false,
+								"answerId": "fece50e7-ef9a-4747-9cb9-e15e9c89c5ea",
+								"type": "text"
+							},
+							{
+								"content": "Cela les aide à éviter de faire des corvées.",
+								"correct": false,
+								"answerId": "fb913bd2-b2dc-49e5-b290-0a28dcae507e",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "6b2c784e-b857-4d71-9154-b12bfc8fb247"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 1,
+				"randomize": true,
+				"doneText": "Continuer",
+				"answers": [
+					{
+						"id": "2d534470-50dd-4496-a85e-35738293376c",
+						"content": "Cela leur ouvre l’esprit à l’avenir.",
+						"correct": true
+					},
+					{
+						"id": "5d2db3a3-5a50-4774-84fa-e7628542fcfa",
+						"content": "<p>En fait, ce n'est pas important et c’est ennuyeux.</p>",
+						"correct": false
+					},
+					{
+						"id": "4a12003d-5af5-4205-a613-86aba1e818de",
+						"content": "Cela les aide à éviter de faire des corvées.",
+						"correct": false
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Pas tout à fait...",
+					"correct": "C'est correct !",
+					"text": "<p>Kalisum explique que l'éducation est la clé de tout car elle ouvre l'esprit des gens à l'avenir. Aller à l'école et apprendre de nouvelles choses aide les filles et les femmes à voir qu'une vie différente est possible.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Sélectionnez la bonne réponse",
+				"title": "<p>Pourquoi Kalisum estime-t-elle que l'éducation est si importante pour les femmes ?</p>",
+				"titleType": "text",
+				"subtitle": "",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "4717e415-d004-4187-81c5-dc2d791bd3a2",
+			"type": "title",
+			"subtype": "default",
+			"name": 12,
+			"displayIndex": 13,
+			"templateName": "Title",
+			"templateDescription": "Introduce your lesson",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "4717e415-d004-4187-81c5-dc2d791bd3a2"
+			},
+			"data": {
+				"buttonText": "Regarder",
+				"exitButton": false,
+				"title": "<p>Écoutez maintenant Faridah, qui travaille pour le gouvernement ougandais, parler de l'importance de l'éducation pour les filles et femmes réfugiées et déplacées dans la communauté dans laquelle elle travaille.</p>",
+				"titleType": "html",
+				"subtitle": "",
+				"subtitleType": "html",
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "185d9052-12a8-457a-ad56-9edc302dfc23",
+			"type": "video",
+			"subtype": "default",
+			"name": 13,
+			"displayIndex": 14,
+			"templateName": "Single video",
+			"templateDescription": "Play a video",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "185d9052-12a8-457a-ad56-9edc302dfc23"
+			},
+			"data": {
+				"prompt": "Regardez la vidéo pour continuer",
+				"url": "fit_content_assets/GE_Mod3_VID03_FR_Compressed_gigtkf.mp4",
+				"streamUrl": null,
+				"showSkipButton": false,
+				"stream": false,
+				"autoplay": false,
+				"autoprogress": false,
+				"duration": 83.689342,
+				"doneText": "Continuer",
+				"title": "Faridah",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "c9cbe8b3-6fc2-4c5d-9ca3-522625d635e3",
+			"type": "scrolling-media",
+			"subtype": "scrolling-media",
+			"name": 14,
+			"displayIndex": 15,
+			"templateName": "Scrolling mix",
+			"templateDescription": "Display long form content of any type",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "c9cbe8b3-6fc2-4c5d-9ca3-522625d635e3"
+			},
+			"data": {
+				"content": [
+					{
+						"content": "<h2>Les femmes ont plus de besoins en matière de santé, d'éducation et de services communautaires. </h2><h2>Alors maintenant, lorsque nous légiférons à ce niveau, nos législations doivent pouvoir se traduire directement par le bien-être et la prospérité des femmes dans les camps de réfugiés.</h2><h2>Maintenant que la population sud-soudanaise se trouve à Yumbe, en Ouganda, le seul cadeau tangible qu'elle rapportera à son pays est l'éducation. </h2><h2>En tant que Caucus, nous avons des programmes de mentorat dans nos écoles primaires et secondaires dans les colonies de toutes les zones. </h2><h2>Nous allons dans les écoles, nous parlons aux filles, nous parlons aux enseignants les plus expérimentés, nous parlons aux parents eux-mêmes pour qu'ils comprennent que l'éducation des filles est très importante.</h2><h2>L'épine dorsale de l'Ouganda est l'agriculture. C'est le cas de l'Afrique toute entière. </h2><h2>Les réfugiés ont reçu des terres. </h2><h2>Nous avons encouragé la communauté d'accueil à leur donner plus de terres à exploiter. </h2><h2>Ainsi, lorsqu'ils produisent leur nourriture et la consomment, ils sont en bonne santé et l'éducation devient alors très facile. </h2><h2>Telles sont les principales activités que nous menons. </h2><h2>Nous nous occupons généralement du bien-être des femmes dans le district.</h2>",
+						"contentType": "text"
+					},
+					{
+						"content": "fit_content_assets/GE_Mod3_VID03_jap4yt.mp3",
+						"contentType": "audio"
+					}
+				],
+				"prompt": "Faites défiler pour voir plus",
+				"doneText": "Continuer",
+				"preventFocus": false,
+				"title": "<p><br/>Si vous avez eu du mal à lire les sous-titres, lisez la transcription ici.</p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "0826e86c-c415-4b38-8ba0-74221416c7b0",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 15,
+			"displayIndex": 16,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "",
+							"content": "<p>Lequel des points suivants Faridah fait-elle valoir ?</p>",
+							"questionId": "4e54c575-47d5-4d39-9a67-ac0a5c10567d",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "Le seul « cadeau » avec lequel les femmes réfugiées rentreront chez elles est l’éducation.",
+								"correct": true,
+								"answerId": "690326c8-3c9a-48b3-8001-4ed8a2fa111b",
+								"type": "text"
+							},
+							{
+								"content": "Il est nécessaire de parler aux filles, aux parents et aux enseignants de l'importance de l'éducation des filles.",
+								"correct": true,
+								"answerId": "038cddb4-2d25-4f08-b95b-bdbf097eecc3",
+								"type": "text"
+							},
+							{
+								"content": "Les femmes réfugiées accumulent beaucoup de moutons qu’elles ramèneront chez elles.",
+								"correct": false,
+								"answerId": "ccd33232-dfa0-478b-8d3e-87b223db1c1e",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "0826e86c-c415-4b38-8ba0-74221416c7b0"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 2,
+				"randomize": true,
+				"doneText": "Continuer",
+				"answers": [
+					{
+						"id": "0fce7d69-4d83-42fc-bff0-918836af28b1",
+						"content": "Le seul « cadeau » avec lequel les femmes réfugiées rentreront chez elles est l’éducation.",
+						"correct": true
+					},
+					{
+						"id": "60c852e9-88ff-4484-bea0-6a35bfec68d3",
+						"content": "Il est nécessaire de parler aux filles, aux parents et aux enseignants de l'importance de l'éducation des filles.",
+						"correct": true
+					},
+					{
+						"id": "4f5ee895-8414-4942-a0a7-ea57c2f0bdf2",
+						"content": "Les femmes réfugiées accumulent beaucoup de moutons qu’elles ramèneront chez elles.",
+						"correct": false
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Pas tout à fait...",
+					"correct": "C'est correct !",
+					"text": "Faridah décrit l'éducation comme le « seul cadeau tangible » que les femmes réfugiées reçoivent en Ouganda. Elle dit également qu'elle et ses collègues discutent avec les filles, les parents et les enseignants afin que chacun comprenne à quel point il est important que les filles reçoivent une éducation. Elle ne parle pas de moutons !",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Sélectionnez la bonne réponse",
+				"title": "<p>Lequel des points suivants Faridah fait-elle valoir ?</p>",
+				"titleType": "text",
+				"subtitle": "",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "56f04e6f-277b-40cb-9b10-5d378a24fca4",
+			"type": "image-collection",
+			"subtype": "image-collection",
+			"name": 16,
+			"displayIndex": 17,
+			"templateName": "Image collection",
+			"templateDescription": "Select an image to see more detail",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "56f04e6f-277b-40cb-9b10-5d378a24fca4"
+			},
+			"data": {
+				"prompt": "Sélectionnez l'image",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"content": "<h2> « Maintenant que la population sud-soudanaise se trouve à Yumbe, en Ouganda, le seul cadeau tangible qu'elle rapportera à son pays est l'éducation. »<br/>\n—Faridah",
+						"image": "fit_content_assets/gender-GE_Mod3_Faridah_a2uwga.jpg",
+						"narration": null
+					},
+					{
+						"content": "\n",
+						"image": "",
+						"narration": null
+					}
+				],
+				"doneText": "Continuer",
+				"title": "",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "c25263f2-1fa8-459d-9dbb-cb0e9544563c",
+			"type": "exit",
+			"subtype": "default",
+			"name": 17,
+			"displayIndex": 18,
+			"templateName": "Exit Lesson",
+			"templateDescription": "",
+			"permanent": true,
+			"metadata": {
+				"questions": [],
+				"slideId": "c25263f2-1fa8-459d-9dbb-cb0e9544563c"
+			},
+			"data": {
+				"content": "<h2>Nous explorerons le rôle que joue le genre pour la place des femmes sur le marché du travail dans la prochaine leçon.</h2>",
+				"buttonText": "Quitter la leçon",
+				"title": "Excellent !",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": null
+			}
+		}
+	],
+	"title": "Aller à l'école",
+	"index": 0,
+	"scorm": true,
+	"id": "66d61182905a65ae831402c6"
+}

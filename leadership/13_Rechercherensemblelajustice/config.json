@@ -1,0 +1,579 @@
+{
+	"config": {
+		"background": "fit_content_assets/UN_Woman_Background_wvnnci.jpg",
+		"colors": {
+			"background": "#FFFFFF",
+			"experimental": false,
+			"text": "#19486A"
+		},
+		"enableCustomCSS": true,
+		"customCSS": "@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\n/* EDIT THE “MAIN COLORS” BELOW TO APPLY YOUR ORGANISATION’S COLORS */\n/* Add your primary, secondary and tertiary colours by typing colour names such as \"white\" etc. or by replacing the hex color codes below. */\n:root {\n  --primary-palette-colour: #FFFFFF;\n  --secondary-palette-colour: #FFFFFF;\n  --primary-font-colour: #19486A;\n  --secondary-font-colour: #19486A;\n}\n\n/* No need to touch the code below*/\n#slides-view, #slides-view-inner, #lesson-menu {\n  color: var(--secondary-font-colour) !important;\n  background-color: var(--secondary-palette-colour) !important;\n}\n/*/ Buttons /*/\n.btn.btn-muted,\n.btn.btn-solid,\n.btn.btn-primary {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n.btn.btn-muted.__active,\n.btn.btn-muted:hover,\n.btn.btn-solid.__active,\n.btn.btn-solid:hover,\n.btn.btn-primary__active,\n.btn.btn-primary:hover {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n  filter: brightness(90%);\n}\n/* exclude game memory */\n.slide-game-memory .game-tiles .btn.btn-solid {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/ Header & Slides /*/\n/*/ Corner Box /*/\n#lesson-header-nav {\n  background: #00000040;\n  color: #fff;\n}\n/*/ Menu Button /*/\n#lesson-header-nav-menu-btn {\n  border-left: 1px solid var(--secondary-palette-colour);\n}\n/*/ Line at the Top/*/\n#lesson-header-title-content {\n  border-bottom: 1px solid var(--secondary-font-colour);\n  color: var(--secondary-font-colour);\n}\n/*/ Progress Bar /*/\n#indicator {\n  background-color: #00000040;\n  color: var(--primary-palette-colour);\n}\n/*/ Line at the bottom/*/\n#slides {\n  border-bottom: 1px solid var(--secondary-font-colour);\n}\n/*/ Image Background Color When You Zoom in/*/\n.pswp__item {\n  background: var(--primary-palette-colour);\n}\n\n/*/----- Multiple Choice Slides ------/*/\n/*/Multiple Choice Slides Selected Button/*/\n.selectable.active .btn {\n  background-color: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Incorrect/*/\n.slide-multiple-choice-game.state-complete .selectable.incorrect .btn {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Correct/*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/-----------------------------------/*/\n\n/*/Chat Bubble on selected/*/\n.slide-chat.show-msg-true .message--answer.active {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/Chat Bubble, the Pointy Part/*/\n.slide-chat.show-msg-true .message--answer.active:after {\n  border-color: var(--primary-palette-colour) transparent transparent;\n}\n/*/Expandable List/*/\n.slide-expandable-list .item.active .item-button,\n.slide-expandable-list .item.active .item-button:after {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n\n@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\nh1 {\nfont-family: 'Mulish', sans-serif;\n}\n\n\n/*Line at top of the screen*/\n#lesson-header-title-content {\n  border-bottom: 3px solid  transparent;\n  color: #fff;\n}\n\n#lesson-header-nav-menu-btn {\nborder-left: 1px solid #C5192D;\n}\n\n/*Header block colour*/\n#lesson-header  {\n   background: #C5192D;\n   box-shadow: 0px 12px 10px -10px rgba(0,0,0,0.4);\n}\n\n/*Progress Bar*/\n#indicator {\n  background: #19486A;\n  color: #DDA63A;\n}\n  \n/*Top right rectangle*/\n#lesson-header-nav {\n color: #C5192D; \nbackground: #fff;\n  -webkit-clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\n  clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\nfont-size: 85%;\n  height: 120%;\n  width: auto;\n  font-weight: bold;\n  margin-right: 10px;\n   padding: 10px;\n  padding-left: 0px;\n  margin-top: -5px;\n  margin-left: 10px;\nmargin-bottom: -5px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted {\n color: #fff; \n background: #C5192D;\n border-radius: 0px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted:hover {\n color: #19486A; \n background: #DDA63A;\n border-radius: 0px;\n  opacity: 1;\n}\n\n/*Multiple Choice Front Block*/\n/*Also Controls Exit Lesson Button*/\n/*Also Controls Title Slide Button*/\n.btn.btn-solid {\n  background: #0A97D9;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n.btn.btn-solid:hover {\n  background: #19486A;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n/*Multiple Choice Selected Answer*/\n.selectable.active .btn {\n  background: #628086; \n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Multiple Choice Reveal Correct Answer*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background-color: #0A97D9;\n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Image Slider*/\n.slide-image-slider .style-default .caption-content {\n  background: #C5192D;\n\n  color: #fff;\n\n}\n\n.slide-image-slider .style-dark .caption-content {\n  background-color: #19486A; \n  color: #fff;\n  border-radius: 0px;\n \n}\n\n.slide-image-slider .style-light .caption-content {\n  background-color: #DDA63A; \n  color: #fff;\n  border-radius: 0px;\n  \n}\n\n.slide-scratch-to-reveal.state-touched .btn-replay {\n    background: ;\n}\n\n.btn.btn-solid .btn-block {\n  color: #86BC25; \n  background: #ffffff00;\n  border: 5px solid #86BC25;\n  border-radius: 8px;\n}\n\n.slide-expandable-list .item-button:after {\ncolor: #fff;\n}\n\n.slide-expandable-list .item.active .item-button:after {\nbackground: none;\n  color: #fff;\n}\n\n/*Expandable List (Accordion)*/\n.slide-expandable-list .btn.btn-solid {\n   background-color: #DDA63A;\n  \n   color: #fff;\n   border-radius: 0px;\n  margin-bottom: 3px;\n}\n\n/*Expandable List (Accordion)*/\n .slide-expandable-list .item.active .item-button {\n   background: #C5192D;\n  \n   color: #fff;\n   border-radius: 0px;\n}\n\n/* Backside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title, .slide-reveal .btn-reveal-desc {\n  background:#003B5D;\n  \n  color: #fff;\n  border-radius: 0px;\n}\n\n/* Frontside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title {\n  background: #C5192D;\n  color: #fff;\n  border-radius: 0px;\n}\n\n/*Connect Template*/\n.slide-connect .connect-box {\n  font-weight: bold;\n  background:  #fff;\n  border: 3px solid #003B5D;\n  border-radius: 5px;\n  color: #003B5D;\n}\n\n.slide-connect .connect-box.complete {\n  background: #C5192D;\n  border: 3px solid #fff;\n  color: #fff;\n}\n  \n/*Image Gallery Dots (not visited)*/\n.slide-image-gallery .pagination .dot {\n background:#003B5D;\n  border-radius: 2px;\n  color:  #fff;\n}\n\n/*Image Gallery Dots (visited)*/\n.slide-image-gallery .pagination .dot.active {\n  background: #fff;\n  border-radius: 10px;\n  color:  #C5192D;\n    animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*(background is the fill in, color is the outline, opposite for non-active)*/ \n\n\n.slide-image-waypoints .next-wp {\n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n.slide-image-waypoints .prev-wp  { \n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n/*Chat Multiple Choice*/\n/*Left Screen*/\n.slide-chat .chat-msg.pull-left {\n  background:#003B5D;\n  color: #fff;\n}\n\n/*Right Screen*/\n.slide-chat .message--answer {\n  background: #C5192D;\n  color: #fff;\n  border: 2px solid #fff;\n}\n\n.slide-chat.show-msg-true .message--answer.active {\nbackground: #fff;\n  border: 2px solid #C5192D;\ncolor: #C5192D;\n}\n\n/*Incorrect Answer*/ \n.slide-chat.state-complete .chat-msg.incorrect {\n   background: #2b2b2b;\n  color: #fff;\n}\n\n/*Correct Answer*/ \n.slide-chat.state-complete .chat-msg.correct {\n  background: #C5192D;\n  color: #fff;\n  border: 3px solid #fff;\n}\n.slide-chat .message--question:after {\nborder-color: rgba(0, 59, 93,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat .message--answer:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n.slide-chat.state-complete .chat-msg.correct:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-game-true-or-false .game-statement {\n  \tbackground: #C5192D;\n  \n    border-radius: 0px;\n  \tcolor: #fff;\n}\n\n/*External URL*/\n.slide-url .exit-btn {\n  background: #433a6f;\n  color: #fff;\n}\n\n/*Comparison*/\n   /*Bar*/ .slider .slider-knob {\n     background: #C5192D;\n}\n\n/*Knob (top)*/ .slider .slider-knob::before {\n   Background: #fff;\n   Border: 1px solid #C5192D;\nanimation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*Knob (bottom)*/ .slider .slider-knob::after {\n   Background: #fff;\n   Border: 1px solid #C5192D;\n  animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n.quote.quote-dk .quote-bg {\nbackground: #003B5D;\n  opacity: 1;\n}\n\n\n.slide-ratio .ratio-bar-container {\nbackground: #C5192D;\n  color: #C5192D;\n}\n\n/*Memory Game*/\n.slide-game-memory .game-tiles .btn.btn-solid {\nbackground: #C5192D;\nborder: 2px solid #fff;\nborder-radius: 0px;\n  color: #fff;\n}\n\n.slide-game-memory .tile.active .tile-back {\nbackground: #fff;\nborder: 2px solid #C5192D;\nborder-radius: 0px;\ncolor: #003b5d;\n}\n/*LIKERT SURVEY TEMPLATE*/\n/*Numbers under bar*/\n.slide-slider-survey .slider-label {\ncolor: #00313c;\nfont-weight: bold;\n}\n\n.slide-slider-survey .slider-bar{\nbackground: #00313c;\n}\n\n/*Instruction over the bar*/\n.slider-knob-value.text-md.text-nowrap {\nbackground: #C5192D;\n  color: #fff;\nfont-size: 18px;\n}\n\n\n/*Circle*/\n.slide-slider-survey .slider-knob-input {\nbackground: #fff;\n  border: 2px solid #C5192D;\n}\n\n/*Left legend*/\n.slider-label-min.pull-left {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n/*Right legend*/\n.slider-label-max.pull-right {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n.slide-slider-survey .slider-notch::before {\nbackground: #00313c;\n}\n\n.slide-slider-survey .slider-notch::after {\nbackground: #00313c;\n}\n\n\n.slide-speech-bubble .quote.pull-left.quote-dk:after {\n    content: \"\";\n    position: absolute;\n    top: 100%;\n    border-style: solid;\n    border-color: rgba(25,72,106,1) transparent transparent;\n    right: auto;\n    left: 22%;\n    border-width: 20px 20px 20px 0;\n}\n\n@keyframes pulse {\n0% {\ntransform: scale(0.95);\n}\n\n90% {\ntransform: scale(1);\nbox-shadow: 0 0 0 4px #DDA63A;\n}\n\n100% {\ntransform: scale(0.95);\n}\n}\n  \n.slide-video .slide-footer .slide-footer-prompt-content {\ncolor: #fff;\n}",
+		"direction": "ltr",
+		"disableInteractionSummary": true,
+		"disableLessonScore": false,
+		"hasAnswerFeedback": true,
+		"hasScormExitButton": false,
+		"preventLogoutOnExit": false,
+		"indicator": true,
+		"logo": "fit_content_assets/SCE_logowhite_auvz0l.png",
+		"minimumScore": 0,
+		"pageNumbers": true,
+		"pagination": false,
+		"soundDisabled": false,
+		"language": "fr"
+	},
+	"slides": [
+		{
+			"id": "58860152-a57f-48fc-975d-5192588202aa",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 0,
+			"displayIndex": 1,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "58860152-a57f-48fc-975d-5192588202aa"
+			},
+			"data": {
+				"prompt": "Faites glisser votre doigt vers le haut pour voir plus",
+				"items": [
+					{
+						"content": "fit_content_assets/Leadership-Rohingya-group-screencapture_k3xduc.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "",
+						"caption": "# **Rechercher ensemble la justice**",
+						"imagePosition": "Cover",
+						"captionStyle": "Default"
+					}
+				],
+				"arrows": true,
+				"doneText": "Continuer",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "4fbcf7b8-6db2-4e42-9c6d-8daaded32e6e",
+			"type": "title",
+			"subtype": "default",
+			"name": 1,
+			"displayIndex": 2,
+			"templateName": "Title",
+			"templateDescription": "Introduce your lesson",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "4fbcf7b8-6db2-4e42-9c6d-8daaded32e6e"
+			},
+			"data": {
+				"buttonText": "Regarder",
+				"exitButton": false,
+				"title": "<h2>Un groupe de réfugiées rohingyas a réalisé son propre film pour raconter l’histoire de leur organisation de femmes et décrire ce qu'elles ont accompli ensemble.</h2><h2>Après d’immenses souffrances dues au conflit dans leur pays d’origine, elles sont désormais déplacées dans le camp de Kutupalong au Bangladesh.</h2>",
+				"titleType": "html",
+				"subtitle": "",
+				"subtitleType": "html",
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "46e4247d-32a1-4bb9-a64c-0d7d3f0d2a74",
+			"type": "video",
+			"subtype": "default",
+			"name": 2,
+			"displayIndex": 3,
+			"templateName": "Single video",
+			"templateDescription": "Play a video",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "46e4247d-32a1-4bb9-a64c-0d7d3f0d2a74"
+			},
+			"data": {
+				"prompt": "Regardez la vidéo pour continuer",
+				"url": "fit_content_assets/LE_Mod3_VID02_FR_Compressed_tximhf.mp4",
+				"streamUrl": null,
+				"showSkipButton": false,
+				"stream": false,
+				"autoplay": false,
+				"autoprogress": false,
+				"duration": 209.683991,
+				"doneText": "Continuer",
+				"title": "Shanti Mohila – Femmes Rohingyas au Bangladesh",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "fd066708-a83a-43d1-b5b6-695fc83716c6",
+			"type": "scrolling-media",
+			"subtype": "scrolling-media",
+			"name": 3,
+			"displayIndex": 4,
+			"templateName": "Scrolling mix",
+			"templateDescription": "Display long form content of any type",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "fd066708-a83a-43d1-b5b6-695fc83716c6"
+			},
+			"data": {
+				"content": [
+					{
+						"content": "<h2>Nous sommes Shanti Mohila (Femmes de paix), nous vivons au Camp 4, Kutupalong, et voici notre histoire. </h2><h2>Nous avons traversé beaucoup de peines et de problèmes. C’est pourquoi nous sommes venues du Myanmar au Bangladesh. Lorsque nous sommes arrivées, nous avons construit nos maisons avec des bambous et du polyéthylène, et nous avons commencé à nous réunir, en essayant de donner un sens à nos peines, en essayant d’avancer en pleurant et en trouvant le bonheur ensemble. </h2><h2>Après notre arrivée, nous avons pleuré la plupart du temps. Nous n’avions pas de foyer. Nous pleurions dans les rues. Nous discutions ensemble en essayant de nous réconforter l’une l’autre. À cette époque, Eva madame [une avocate] est venue ici et nous a apporté un ordinateur portable. Sur l’ordinateur portable, elle nous a montré des femmes pilotant des avions, des femmes conduisant des voitures. Nous avons vu une femme nommée Tammy. Nous l’avons vue s’engager en politique. Elle est handicapée, mais elle a donné naissance à un enfant, a fondé une famille et dirige même une nation.</h2><h2>En voyant cet exemple motivant, nous nous sommes galvanisées. Nous nous sommes dit : « Nous avons perdu nos parents, nos maisons et nos biens, mais ce n'est pas en pleurant que nous les récupérerons ». Nous nous sommes impliquées dans un groupe appelé Shanti Khana, puis nous avons créé notre groupe, Shanti Mohila. Nous sommes 400 femmes. </h2><h2>Il existe une cour appelée CPI où la justice est égale pour tous et toutes. Nous avons donc recueilli les empreintes digitales de nos 400 femmes et les avons envoyées à la CPI pour demander justice. Nous avons fait appel. Hamida, qui fait partie de notre groupe de 30 Shanti Mohila, s’est rendue à Genève pour nous représenter.</h2><h2>Au nom de notre groupe de femmes, j’ai fait une demande avec 400 empreintes digitales et je l’ai envoyée à la CPI. En tant que membre de la Shanti Mohila, je suis allée à Genève pour parler au nom de nos frères et sœurs rohingyas, pour que nous puissions obtenir justice. Voilà notre action. </h2><h2>En tant que Shanti Mohila, nous allons de quartier en quartier, de porte en porte, pour encourager les gens du camp à soutenir notre demande de justice Nous devons défendre nos droits. Nous avons besoin de leur soutien. Si nous n’agissons pas, nous ne retournerons pas au Myanmar avec des droits. Si vous voulez toutes rentrer, il faut s’exprimer ensemble. </h2><h2>Nous sommes maintenant plus de 2000 femmes, mais faute de place, nous ne pouvons pas convoquer une assemblée générale. Nous avons vraiment besoin d’un espace pour nous réunir. Nous faisons du porte-à-porte d’un camp à l’autre. Nous avons également besoin d'un petit bureau à Thaikkhali/Jamtoli.</h2>",
+						"contentType": "text"
+					},
+					{
+						"content": "fit_content_assets/LE_Mod3_VID02_Charlotte_Garcia_skcxtk.mp3",
+						"contentType": "audio"
+					}
+				],
+				"prompt": "Faites défiler pour voir plus",
+				"doneText": "Continuer",
+				"preventFocus": false,
+				"title": "<br/>Si vous avez eu du mal à lire les sous-titres, lisez ou écoutez la transcription ici.",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "5d47a68f-7ff3-4da4-96e0-cb7754c15690",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 4,
+			"displayIndex": 5,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<p>Choisissez tout ce qui correspond.</p>",
+							"content": "<p class=\"text-sm\"><br>Laquelle des options suivantes décrit le mieux le soutien que ces <br>femmes s'apportent mutuellement ?</p>",
+							"questionId": "9fffbf2e-0730-40ab-a8dc-7a47a7b33e13",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "Elles ont commencé à se réunir et à partager la peine et les émotions négatives qu’elles ressentaient après avoir été déplacées.",
+								"correct": true,
+								"answerId": "b871e323-9d73-4f59-8b8f-a28a800e93ca",
+								"type": "text"
+							},
+							{
+								"content": "Elles ont créé un espace sûr pour se retrouver entre elles.",
+								"correct": true,
+								"answerId": "2d0fa6b4-878d-4d22-9f36-630a91b365c2",
+								"type": "text"
+							},
+							{
+								"content": "Elles se sont organisées pour sensibiliser les organisations internationales à la situation des Rohingyas.",
+								"correct": true,
+								"answerId": "3821cdeb-f55f-4d43-980d-78a538027b3d",
+								"type": "text"
+							},
+							{
+								"content": "Elles ont créé un jardin communautaire.",
+								"correct": false,
+								"answerId": "e8a22e87-8f86-428f-b80b-d78a8106b631",
+								"type": "text"
+							},
+							{
+								"content": "Elles ont fait du porte-à-porte dans leur communauté pour recueillir le soutien de leur communauté.",
+								"correct": true,
+								"answerId": "2e64ce52-2886-4f8b-8642-85c1d6645f5d",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "5d47a68f-7ff3-4da4-96e0-cb7754c15690"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 4,
+				"randomize": true,
+				"doneText": "Continuer",
+				"answers": [
+					{
+						"id": "9b79002b-e379-4fe4-a7f2-232769b37170",
+						"content": "Elles ont commencé à se réunir et à partager la peine et les émotions négatives qu’elles ressentaient après avoir été déplacées.",
+						"correct": true
+					},
+					{
+						"id": "f4076b18-bf53-44f3-849b-c99b751b959e",
+						"content": "Elles ont créé un espace sûr pour se retrouver entre elles.",
+						"correct": true
+					},
+					{
+						"id": "953f9b08-3b43-4c78-bf25-fc996f48904b",
+						"content": "Elles se sont organisées pour sensibiliser les organisations internationales à la situation des Rohingyas.",
+						"correct": true
+					},
+					{
+						"id": "2fe9bb39-7ae3-407d-aea9-503b9b3a3ac7",
+						"content": "Elles ont créé un jardin communautaire.",
+						"correct": false
+					},
+					{
+						"id": "d811d543-fb4c-4c82-9be3-f3efd611fc03",
+						"content": "Elles ont fait du porte-à-porte dans leur communauté pour recueillir le soutien de leur communauté.",
+						"correct": true
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Pas tout à fait...",
+					"correct": "C’est correct !",
+					"text": "Les membres de ce groupe de femmes se sont apporté un soutien psychosocial après avoir vécu des défis très similaires et des situations difficiles avant et pendant leur déplacement. <br/><br/>\nElles ont réussi à s’organiser avec désormais des centaines de membres et ont commencé à réaliser que les femmes étaient capables de faire beaucoup pour améliorer les conditions de leurs communautés.",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Sélectionnez les bonnes réponses",
+				"title": "<p class=\"text-sm\"><br>Laquelle des options suivantes décrit le mieux le soutien que ces <br>femmes s'apportent mutuellement ?</p>",
+				"titleType": "text",
+				"subtitle": "<p>Choisissez tout ce qui correspond.</p>",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "269582a4-78b8-4fa1-a81d-01e43bc64e88",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 5,
+			"displayIndex": 6,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "",
+							"content": "<p class=\"text-sm\"><br>Quels sont les défis rencontrés par les membres de Shanti Mohila ?</p>",
+							"questionId": "13483776-c326-4682-b3d8-6094582c0085",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "Tout ce qui précède.",
+								"correct": true,
+								"answerId": "a937c17e-d0e5-4088-bc62-5ad40f415843",
+								"type": "text"
+							},
+							{
+								"content": "Elles ont été déplacées et ont dû construire leurs maisons avec les matériaux disponibles comme le bambou.",
+								"correct": false,
+								"answerId": "a3956f29-460d-495d-9aac-abc98b918047",
+								"type": "text"
+							},
+							{
+								"content": "Elles ne disposent pas d’un espace suffisamment grand pour accueillir tous les membres du groupe afin qu’elles puissent se réunir toutes ensemble.",
+								"correct": false,
+								"answerId": "65e4f8ed-fd9b-439f-bdf5-96047e53818e",
+								"type": "text"
+							},
+							{
+								"content": "Elles n'étaient pas pleinement conscientes de leurs droits en tant que femmes.",
+								"correct": false,
+								"answerId": "1d48db19-3377-4e4d-8aff-f5991bc5f2b8",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "269582a4-78b8-4fa1-a81d-01e43bc64e88"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 1,
+				"randomize": true,
+				"doneText": "Continuer",
+				"answers": [
+					{
+						"id": "747a2be3-3fa5-4a80-b069-5de2457d9b4c",
+						"content": "Tout ce qui précède.",
+						"correct": true
+					},
+					{
+						"id": "746794fa-616d-47fe-adae-1607a530e322",
+						"content": "Elles ont été déplacées et ont dû construire leurs maisons avec les matériaux disponibles comme le bambou.",
+						"correct": false
+					},
+					{
+						"id": "c5591368-b784-44f8-ad0e-fe4bd5f270af",
+						"content": "Elles ne disposent pas d’un espace suffisamment grand pour accueillir tous les membres du groupe afin qu’elles puissent se réunir toutes ensemble.",
+						"correct": false
+					},
+					{
+						"id": "24e102e8-e100-41f3-a500-28dfe3709f95",
+						"content": "Elles n'étaient pas pleinement conscientes de leurs droits en tant que femmes.",
+						"correct": false
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Pas tout à fait...",
+					"correct": "C’est correct !",
+					"text": "Tout ce qui précède est vrai.",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Sélectionnez la bonne réponse",
+				"title": "<p class=\"text-sm\"><br>Quels sont les défis rencontrés par les membres de Shanti Mohila ?</p>",
+				"titleType": "text",
+				"subtitle": "",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "2241a933-f409-435c-9f8f-b9ed4b9549c2",
+			"type": "image-gallery",
+			"subtype": "image-gallery",
+			"name": 6,
+			"displayIndex": 7,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "2241a933-f409-435c-9f8f-b9ed4b9549c2"
+			},
+			"data": {
+				"prompt": "Faites glisser pour continuer",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": "fit_content_assets/Leadership-Rohingya-screencapture-sitting_nptxfa.jpg",
+						"caption": "<h2>Ce groupe de femmes n'a pas eu accès à l'éducation et ne sait ni lire ni écrire.</h2><h2>Mais elles ont réussi à s'unir et à porter la situation et les besoins de leur communauté à l'attention de la Cour pénale internationale.</h2>"
+					},
+					{
+						"image": "fit_content_assets/Leadership-Rohingya-screencapture_z1s7ql.jpg",
+						"caption": "<h2>Il s’agit d’un exemple de femmes ordinaires, confrontées à des circonstances extrêmement difficiles, qui doivent reconstruire leur vie à partir de zéro, tout en parvenant à accomplir des choses merveilleuses et marquantes.</h2>"
+					}
+				],
+				"doneText": "Continuer",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "488cafff-623e-4671-96fc-7bdc09e198e6",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 7,
+			"displayIndex": 8,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "488cafff-623e-4671-96fc-7bdc09e198e6"
+			},
+			"data": {
+				"prompt": "Faites glisser votre doigt vers le haut pour voir plus",
+				"items": [
+					{
+						"content": "",
+						"contentType": "image",
+						"position": "Middle",
+						"color": "",
+						"caption": "<h2>Après avoir visionné les deux vidéos de femmes s’organisant en groupes, imaginez que vous allez créer une organisation comme elles :</h2>",
+						"imagePosition": "Top",
+						"captionStyle": "Default"
+					},
+					{
+						"content": "fit_content_assets/Leadership-ScreenCapture-EVE2_igcsku.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "#",
+						"caption": "## EVE, le groupe de jeunes étudiantes du camp de réfugiés de Z’aatari en Jordanie ; ou",
+						"imagePosition": "Middle",
+						"captionStyle": "Default"
+					},
+					{
+						"content": "fit_content_assets/Leadership-Rohingya-group-screencapture_k3xduc.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "#",
+						"caption": "<h2>le groupe de femmes Rohingya Shanti Mohila à Cox's Bazaar au Bangladesh.</h2>",
+						"imagePosition": "Middle",
+						"captionStyle": "Default"
+					},
+					{
+						"content": "fit_content_assets/LE_Mod3_ART06_zqddfj.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "#",
+						"caption": "<h2>Réfléchissez aux domaines sur lesquels votre propre organisation se concentrerait.</h2>",
+						"imagePosition": "Top",
+						"captionStyle": "Default"
+					}
+				],
+				"arrows": true,
+				"doneText": "Continuer",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "00eb2bf5-b629-4312-9000-7a81547af994",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 8,
+			"displayIndex": 9,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "00eb2bf5-b629-4312-9000-7a81547af994"
+			},
+			"data": {
+				"prompt": "Faites glisser votre doigt vers le haut pour voir plus",
+				"items": [
+					{
+						"content": "fit_content_assets/UNW-S37_ddz6oq.jpg",
+						"contentType": "image",
+						"position": "Middle",
+						"color": "#ffffff",
+						"caption": "<h1><strong>Réflexion :</strong></h1><h2>Sur quelles priorités choisiriez-<strong>vous</strong> pour votre organisation de se concentrer ?</h2><h2><strong>Vous pouvez vous dessiner à la tête de votre organisation dans votre journal SCE ou y écrire une liste de vos priorités.</strong></h2>",
+						"imagePosition": "Cover",
+						"captionStyle": "Dark"
+					}
+				],
+				"arrows": true,
+				"doneText": "Continuer",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "581ff32d-4b16-48c9-87d3-fc17f4d2d841",
+			"type": "exit",
+			"subtype": "default",
+			"name": 9,
+			"displayIndex": 10,
+			"templateName": "Exit Lesson",
+			"templateDescription": "",
+			"permanent": true,
+			"metadata": {
+				"questions": [],
+				"slideId": "581ff32d-4b16-48c9-87d3-fc17f4d2d841"
+			},
+			"data": {
+				"content": "## Dans la leçon suivante, vous en apprendrez davantage sur le mentorat.",
+				"buttonText": "<p>Quitter la leçon</p>",
+				"title": "Merveilleux progrès !",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": null
+			}
+		}
+	],
+	"title": "Rechercher ensemble la justice",
+	"index": 0,
+	"scorm": true,
+	"id": "66d61184905a65ae83140d32"
+}

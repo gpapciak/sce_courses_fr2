@@ -1,0 +1,902 @@
+{
+	"config": {
+		"background": "fit_content_assets/UN_Woman_Background_wvnnci.jpg",
+		"colors": {
+			"background": "#FFFFFF",
+			"experimental": false,
+			"text": "#19486A"
+		},
+		"enableCustomCSS": true,
+		"customCSS": "@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\n/* EDIT THE “MAIN COLORS” BELOW TO APPLY YOUR ORGANISATION’S COLORS */\n/* Add your primary, secondary and tertiary colours by typing colour names such as \"white\" etc. or by replacing the hex color codes below. */\n:root {\n  --primary-palette-colour: #FFFFFF;\n  --secondary-palette-colour: #FFFFFF;\n  --primary-font-colour: #19486A;\n  --secondary-font-colour: #19486A;\n}\n\n/* No need to touch the code below*/\n#slides-view, #slides-view-inner, #lesson-menu {\n  color: var(--secondary-font-colour) !important;\n  background-color: var(--secondary-palette-colour) !important;\n}\n/*/ Buttons /*/\n.btn.btn-muted,\n.btn.btn-solid,\n.btn.btn-primary {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n.btn.btn-muted.__active,\n.btn.btn-muted:hover,\n.btn.btn-solid.__active,\n.btn.btn-solid:hover,\n.btn.btn-primary__active,\n.btn.btn-primary:hover {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n  filter: brightness(90%);\n}\n/* exclude game memory */\n.slide-game-memory .game-tiles .btn.btn-solid {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/ Header & Slides /*/\n/*/ Corner Box /*/\n#lesson-header-nav {\n  background: #00000040;\n  color: #fff;\n}\n/*/ Menu Button /*/\n#lesson-header-nav-menu-btn {\n  border-left: 1px solid var(--secondary-palette-colour);\n}\n/*/ Line at the Top/*/\n#lesson-header-title-content {\n  border-bottom: 1px solid var(--secondary-font-colour);\n  color: var(--secondary-font-colour);\n}\n/*/ Progress Bar /*/\n#indicator {\n  background-color: #00000040;\n  color: var(--primary-palette-colour);\n}\n/*/ Line at the bottom/*/\n#slides {\n  border-bottom: 1px solid var(--secondary-font-colour);\n}\n/*/ Image Background Color When You Zoom in/*/\n.pswp__item {\n  background: var(--primary-palette-colour);\n}\n\n/*/----- Multiple Choice Slides ------/*/\n/*/Multiple Choice Slides Selected Button/*/\n.selectable.active .btn {\n  background-color: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Incorrect/*/\n.slide-multiple-choice-game.state-complete .selectable.incorrect .btn {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Correct/*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/-----------------------------------/*/\n\n/*/Chat Bubble on selected/*/\n.slide-chat.show-msg-true .message--answer.active {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/Chat Bubble, the Pointy Part/*/\n.slide-chat.show-msg-true .message--answer.active:after {\n  border-color: var(--primary-palette-colour) transparent transparent;\n}\n/*/Expandable List/*/\n.slide-expandable-list .item.active .item-button,\n.slide-expandable-list .item.active .item-button:after {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n\n@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\nh1 {\nfont-family: 'Mulish', sans-serif;\n}\n\n\n/*Line at top of the screen*/\n#lesson-header-title-content {\n  border-bottom: 3px solid  transparent;\n  color: #fff;\n}\n\n#lesson-header-nav-menu-btn {\nborder-left: 1px solid #C5192D;\n}\n\n/*Header block colour*/\n#lesson-header  {\n   background: #C5192D;\n   box-shadow: 0px 12px 10px -10px rgba(0,0,0,0.4);\n}\n\n/*Progress Bar*/\n#indicator {\n  background: #19486A;\n  color: #DDA63A;\n}\n  \n/*Top right rectangle*/\n#lesson-header-nav {\n color: #C5192D; \nbackground: #fff;\n  -webkit-clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\n  clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\nfont-size: 85%;\n  height: 120%;\n  width: auto;\n  font-weight: bold;\n  margin-right: 10px;\n   padding: 10px;\n  padding-left: 0px;\n  margin-top: -5px;\n  margin-left: 10px;\nmargin-bottom: -5px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted {\n color: #fff; \n background: #C5192D;\n border-radius: 0px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted:hover {\n color: #19486A; \n background: #DDA63A;\n border-radius: 0px;\n  opacity: 1;\n}\n\n/*Multiple Choice Front Block*/\n/*Also Controls Exit Lesson Button*/\n/*Also Controls Title Slide Button*/\n.btn.btn-solid {\n  background: #0A97D9;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n.btn.btn-solid:hover {\n  background: #19486A;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n/*Multiple Choice Selected Answer*/\n.selectable.active .btn {\n  background: #628086; \n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Multiple Choice Reveal Correct Answer*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background-color: #0A97D9;\n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Image Slider*/\n.slide-image-slider .style-default .caption-content {\n  background: #C5192D;\n\n  color: #fff;\n\n}\n\n.slide-image-slider .style-dark .caption-content {\n  background-color: #19486A; \n  color: #fff;\n  border-radius: 0px;\n \n}\n\n.slide-image-slider .style-light .caption-content {\n  background-color: #DDA63A; \n  color: #fff;\n  border-radius: 0px;\n  \n}\n\n.slide-scratch-to-reveal.state-touched .btn-replay {\n    background: ;\n}\n\n.btn.btn-solid .btn-block {\n  color: #86BC25; \n  background: #ffffff00;\n  border: 5px solid #86BC25;\n  border-radius: 8px;\n}\n\n.slide-expandable-list .item-button:after {\ncolor: #fff;\n}\n\n.slide-expandable-list .item.active .item-button:after {\nbackground: none;\n  color: #fff;\n}\n\n/*Expandable List (Accordion)*/\n.slide-expandable-list .btn.btn-solid {\n   background-color: #DDA63A;\n  \n   color: #fff;\n   border-radius: 0px;\n  margin-bottom: 3px;\n}\n\n/*Expandable List (Accordion)*/\n .slide-expandable-list .item.active .item-button {\n   background: #C5192D;\n  \n   color: #fff;\n   border-radius: 0px;\n}\n\n/* Backside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title, .slide-reveal .btn-reveal-desc {\n  background:#003B5D;\n  \n  color: #fff;\n  border-radius: 0px;\n}\n\n/* Frontside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title {\n  background: #C5192D;\n  color: #fff;\n  border-radius: 0px;\n}\n\n/*Connect Template*/\n.slide-connect .connect-box {\n  font-weight: bold;\n  background:  #fff;\n  border: 3px solid #003B5D;\n  border-radius: 5px;\n  color: #003B5D;\n}\n\n.slide-connect .connect-box.complete {\n  background: #C5192D;\n  border: 3px solid #fff;\n  color: #fff;\n}\n  \n/*Image Gallery Dots (not visited)*/\n.slide-image-gallery .pagination .dot {\n background:#003B5D;\n  border-radius: 2px;\n  color:  #fff;\n}\n\n/*Image Gallery Dots (visited)*/\n.slide-image-gallery .pagination .dot.active {\n  background: #fff;\n  border-radius: 10px;\n  color:  #C5192D;\n    animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*(background is the fill in, color is the outline, opposite for non-active)*/ \n\n\n.slide-image-waypoints .next-wp {\n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n.slide-image-waypoints .prev-wp  { \n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n/*Chat Multiple Choice*/\n/*Left Screen*/\n.slide-chat .chat-msg.pull-left {\n  background:#003B5D;\n  color: #fff;\n}\n\n/*Right Screen*/\n.slide-chat .message--answer {\n  background: #C5192D;\n  color: #fff;\n  border: 2px solid #fff;\n}\n\n.slide-chat.show-msg-true .message--answer.active {\nbackground: #fff;\n  border: 2px solid #C5192D;\ncolor: #C5192D;\n}\n\n/*Incorrect Answer*/ \n.slide-chat.state-complete .chat-msg.incorrect {\n   background: #2b2b2b;\n  color: #fff;\n}\n\n/*Correct Answer*/ \n.slide-chat.state-complete .chat-msg.correct {\n  background: #C5192D;\n  color: #fff;\n  border: 3px solid #fff;\n}\n.slide-chat .message--question:after {\nborder-color: rgba(0, 59, 93,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat .message--answer:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n.slide-chat.state-complete .chat-msg.correct:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-game-true-or-false .game-statement {\n  \tbackground: #C5192D;\n  \n    border-radius: 0px;\n  \tcolor: #fff;\n}\n\n/*External URL*/\n.slide-url .exit-btn {\n  background: #433a6f;\n  color: #fff;\n}\n\n/*Comparison*/\n   /*Bar*/ .slider .slider-knob {\n     background: #C5192D;\n}\n\n/*Knob (top)*/ .slider .slider-knob::before {\n   Background: #fff;\n   Border: 1px solid #C5192D;\nanimation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*Knob (bottom)*/ .slider .slider-knob::after {\n   Background: #fff;\n   Border: 1px solid #C5192D;\n  animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n.quote.quote-dk .quote-bg {\nbackground: #003B5D;\n  opacity: 1;\n}\n\n\n.slide-ratio .ratio-bar-container {\nbackground: #C5192D;\n  color: #C5192D;\n}\n\n/*Memory Game*/\n.slide-game-memory .game-tiles .btn.btn-solid {\nbackground: #C5192D;\nborder: 2px solid #fff;\nborder-radius: 0px;\n  color: #fff;\n}\n\n.slide-game-memory .tile.active .tile-back {\nbackground: #fff;\nborder: 2px solid #C5192D;\nborder-radius: 0px;\ncolor: #003b5d;\n}\n/*LIKERT SURVEY TEMPLATE*/\n/*Numbers under bar*/\n.slide-slider-survey .slider-label {\ncolor: #00313c;\nfont-weight: bold;\n}\n\n.slide-slider-survey .slider-bar{\nbackground: #00313c;\n}\n\n/*Instruction over the bar*/\n.slider-knob-value.text-md.text-nowrap {\nbackground: #C5192D;\n  color: #fff;\nfont-size: 18px;\n}\n\n\n/*Circle*/\n.slide-slider-survey .slider-knob-input {\nbackground: #fff;\n  border: 2px solid #C5192D;\n}\n\n/*Left legend*/\n.slider-label-min.pull-left {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n/*Right legend*/\n.slider-label-max.pull-right {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n.slide-slider-survey .slider-notch::before {\nbackground: #00313c;\n}\n\n.slide-slider-survey .slider-notch::after {\nbackground: #00313c;\n}\n\n\n.slide-speech-bubble .quote.pull-left.quote-dk:after {\n    content: \"\";\n    position: absolute;\n    top: 100%;\n    border-style: solid;\n    border-color: rgba(25,72,106,1) transparent transparent;\n    right: auto;\n    left: 22%;\n    border-width: 20px 20px 20px 0;\n}\n\n@keyframes pulse {\n0% {\ntransform: scale(0.95);\n}\n\n90% {\ntransform: scale(1);\nbox-shadow: 0 0 0 4px #DDA63A;\n}\n\n100% {\ntransform: scale(0.95);\n}\n}\n  \n.slide-video .slide-footer .slide-footer-prompt-content {\ncolor: #fff;\n}",
+		"direction": "ltr",
+		"disableInteractionSummary": true,
+		"disableLessonScore": false,
+		"hasAnswerFeedback": true,
+		"hasScormExitButton": false,
+		"preventLogoutOnExit": false,
+		"indicator": true,
+		"logo": "fit_content_assets/SCE_logowhite_auvz0l.png",
+		"minimumScore": 0,
+		"pageNumbers": true,
+		"pagination": false,
+		"soundDisabled": false,
+		"language": "fr"
+	},
+	"slides": [
+		{
+			"id": "69cdbc0c-5045-411f-89bd-83e23ee57139",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 0,
+			"displayIndex": 1,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "69cdbc0c-5045-411f-89bd-83e23ee57139"
+			},
+			"data": {
+				"prompt": "Faites glisser votre doigt vers le haut pour voir plus",
+				"items": [
+					{
+						"content": "fit_content_assets/GE_Mod4_AS-gender_xcrehx.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "",
+						"caption": "<h1><strong>L'histoire jusqu'ici </strong></h1>",
+						"imagePosition": "Cover",
+						"captionStyle": "Default"
+					}
+				],
+				"arrows": true,
+				"doneText": "Continuer",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "bbec36fb-ca4c-428f-95cd-a85cbf2782f3",
+			"type": "image-gallery",
+			"subtype": "text-gallery",
+			"name": 1,
+			"displayIndex": 2,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "bbec36fb-ca4c-428f-95cd-a85cbf2782f3"
+			},
+			"data": {
+				"prompt": "Faites glisser pour continuer",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": null,
+						"caption": "# Voici un petit rappel des personnages de l'histoire."
+					}
+				],
+				"doneText": "Continuer",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "12d4b798-440a-48d0-ac06-61ef4186bc9b",
+			"type": "image-map",
+			"subtype": "multiple-regions",
+			"name": 2,
+			"displayIndex": 3,
+			"templateName": "Image map",
+			"templateDescription": "Map out details through a series of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "12d4b798-440a-48d0-ac06-61ef4186bc9b"
+			},
+			"data": {
+				"doneText": "Continuer",
+				"zoom": true,
+				"stickyCaptions": true,
+				"url": "fit_content_assets/GE_Mod4_ART02_bse6ca.jpg",
+				"prompt": "Appuyez sur l'image",
+				"appearance": {
+					"waypointColor": "None"
+				},
+				"lightbox": {
+					"background": "white",
+					"textColor": "Black"
+				},
+				"waypoints": [
+					{
+						"image": "fit_content_assets/GE_Mod4_ART02_wendhj.jpg",
+						"caption": "<h1></h1><p>Animatou a 29 ans. Elle n'est pas allée à l'école secondaire et ne sait ni lire ni écrire. Elle a eu son premier enfant à 16 ans. Elle a fui son domicile quand elle avait 18 ans avec sa petite fille et sa mère, après l'attaque des rebelles sur son village.</p>",
+						"narration": null,
+						"region": {
+							"yMax": 0.9485345458984376,
+							"xMax": 0.8102524770100911,
+							"yMin": 0.04706298828125,
+							"xMin": 0.20590061543782545
+						}
+					}
+				],
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "6bbdd1ec-3d5b-4e14-8d12-a6ec741ee06f",
+			"type": "image-gallery",
+			"subtype": "text-gallery",
+			"name": 3,
+			"displayIndex": 4,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "6bbdd1ec-3d5b-4e14-8d12-a6ec741ee06f"
+			},
+			"data": {
+				"prompt": "Faites glisser pour continuer",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": "fit_content_assets/GE_Mod4_ART02_zqne2e.jpg",
+						"caption": "<h2>Animatou vit depuis cinq ans dans un camp pour personnes déplacées. Son partenaire est absent pendant de longues périodes à la recherche de travail.</h2>"
+					}
+				],
+				"doneText": "Continuer",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "8b9838f1-a559-47b3-8a2f-facd9f512205",
+			"type": "image-map",
+			"subtype": "multiple-regions",
+			"name": 4,
+			"displayIndex": 5,
+			"templateName": "Image map",
+			"templateDescription": "Map out details through a series of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "8b9838f1-a559-47b3-8a2f-facd9f512205"
+			},
+			"data": {
+				"doneText": "Continuer",
+				"zoom": true,
+				"stickyCaptions": true,
+				"url": "fit_content_assets/GE_Mod4_ART03_rzrdai.jpg",
+				"prompt": "Appuyez sur l'image",
+				"appearance": {
+					"waypointColor": "None"
+				},
+				"lightbox": {
+					"background": "white",
+					"textColor": "Black"
+				},
+				"waypoints": [
+					{
+						"image": "fit_content_assets/GE_Mod4_ART03_j8jrrx.jpg",
+						"caption": "<h1></h1><p></p><p>Halima est la fille aînée d'Animatou. Elle a 13 ans. Elle était bébé quand Animatou a fui son village. Elle vit dans le camp de déplacés depuis l'âge de 8 ans. Elle va à l'école mais il y a 110 enfants dans la classe et c'est difficile pour elle d'apprendre.</p>",
+						"narration": null,
+						"region": {
+							"yMax": 0.9485345458984376,
+							"xMax": 0.8102524770100911,
+							"yMin": 0.04706298828125,
+							"xMin": 0.20590061543782545
+						}
+					}
+				],
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "83b8ac3d-e651-4f9d-a632-20d24705deae",
+			"type": "image-map",
+			"subtype": "multiple-regions",
+			"name": 5,
+			"displayIndex": 6,
+			"templateName": "Image map",
+			"templateDescription": "Map out details through a series of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "83b8ac3d-e651-4f9d-a632-20d24705deae"
+			},
+			"data": {
+				"doneText": "Continuer",
+				"zoom": true,
+				"stickyCaptions": true,
+				"url": "fit_content_assets/GE_Mod4_ART04_fsciyp.jpg",
+				"prompt": "Appuyez sur l'image",
+				"appearance": {
+					"waypointColor": "None"
+				},
+				"lightbox": {
+					"background": "white",
+					"textColor": "Black"
+				},
+				"waypoints": [
+					{
+						"image": "fit_content_assets/GE_Mod4_ART04_ilfiie.jpg",
+						"caption": "<h1></h1><p>Fatima est la fille cadette d'Animatou. Elle a 7 ans. Elle vit dans le camp depuis l'âge de 2 ans. Elle est espiègle et aime jouer avec les autres enfants du camp. Elle est bonne au football et joue dans une équipe de filles organisée par une ONG locale.</p>",
+						"narration": null,
+						"region": {
+							"yMax": 0.9485345458984376,
+							"xMax": 0.8102524770100911,
+							"yMin": 0.04706298828125,
+							"xMin": 0.20590061543782545
+						}
+					}
+				],
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "9187e5b3-951b-4752-a99e-86a9c6a4a67b",
+			"type": "image-map",
+			"subtype": "multiple-regions",
+			"name": 6,
+			"displayIndex": 7,
+			"templateName": "Image map",
+			"templateDescription": "Map out details through a series of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "9187e5b3-951b-4752-a99e-86a9c6a4a67b"
+			},
+			"data": {
+				"doneText": "Continuer",
+				"zoom": true,
+				"stickyCaptions": true,
+				"url": "fit_content_assets/GE_Mod4_ART05_zm64w3.jpg",
+				"prompt": "Appuyez sur l'image",
+				"appearance": {
+					"waypointColor": "None"
+				},
+				"lightbox": {
+					"background": "white",
+					"textColor": "Black"
+				},
+				"waypoints": [
+					{
+						"image": "fit_content_assets/GE_Mod4_ART05_nycrne.jpg",
+						"caption": "<h1></h1><p>Bouba est le fils d'Animatou. Il a 5 ans et est né dans le camp. C'est un garçon calme.</p>",
+						"narration": null,
+						"region": {
+							"yMax": 0.9485345458984376,
+							"xMax": 0.8102524770100911,
+							"yMin": 0.04706298828125,
+							"xMin": 0.20590061543782545
+						}
+					}
+				],
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "186a58d5-d5a9-4205-b76b-dcb8a67941b5",
+			"type": "image-map",
+			"subtype": "multiple-regions",
+			"name": 7,
+			"displayIndex": 8,
+			"templateName": "Image map",
+			"templateDescription": "Map out details through a series of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "186a58d5-d5a9-4205-b76b-dcb8a67941b5"
+			},
+			"data": {
+				"doneText": "Continuer",
+				"zoom": true,
+				"stickyCaptions": true,
+				"url": "fit_content_assets/GE_Mod4_ART06_noxkni.jpg",
+				"prompt": "Appuyez sur l'image",
+				"appearance": {
+					"waypointColor": "None"
+				},
+				"lightbox": {
+					"background": "white",
+					"textColor": "Black"
+				},
+				"waypoints": [
+					{
+						"image": "fit_content_assets/GE_Mod4_ART06_biwzgj.jpg",
+						"caption": "<h1></h1><p>Safia est la mère d'Animatou, la grand-mère des enfants. Elle a 52 ans. Elle a une fistule et ne peut pas marcher loin ni voyager loin de chez elle.</p>",
+						"narration": null,
+						"region": {
+							"yMax": 0.9485345458984376,
+							"xMax": 0.8102524770100911,
+							"yMin": 0.04706298828125,
+							"xMin": 0.20590061543782545
+						}
+					}
+				],
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "e2878d21-ad71-457e-b356-78eec6f519be",
+			"type": "image-map",
+			"subtype": "multiple-regions",
+			"name": 8,
+			"displayIndex": 9,
+			"templateName": "Image map",
+			"templateDescription": "Map out details through a series of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "e2878d21-ad71-457e-b356-78eec6f519be"
+			},
+			"data": {
+				"doneText": "Continuer",
+				"zoom": true,
+				"stickyCaptions": true,
+				"url": "fit_content_assets/GE_Mod4_ART07_rnadly.jpg",
+				"prompt": "Appuyez sur l'image",
+				"appearance": {
+					"waypointColor": "None"
+				},
+				"lightbox": {
+					"background": "white",
+					"textColor": "Black"
+				},
+				"waypoints": [
+					{
+						"image": "fit_content_assets/GE_Mod4_ART07_hsjyxs.jpg",
+						"caption": "<h1></h1><p>Moussa est le partenaire d'Animatou et le père de Fatima et Bouba. Il a 35 ans. Il s'absente pendant de longues périodes pour tenter de trouver du travail</p>",
+						"narration": null,
+						"region": {
+							"yMax": 0.9485345458984376,
+							"xMax": 0.8102524770100911,
+							"yMin": 0.04706298828125,
+							"xMin": 0.20590061543782545
+						}
+					}
+				],
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "e60d1941-a56d-4fc7-bcc7-f17c2ab7db62",
+			"type": "image-gallery",
+			"subtype": "text-gallery",
+			"name": 9,
+			"displayIndex": 10,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "e60d1941-a56d-4fc7-bcc7-f17c2ab7db62"
+			},
+			"data": {
+				"prompt": "Faites glisser pour continuer",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": "fit_content_assets/GE_Mod4_ART08_ayhzry.jpg",
+						"caption": "<h2>Lorsque nous avons quitté Animatou à la fin du cours de développement personnel, elle venait de décider de s'inscrire au programme SCE ; malgré les obstacles auxquels elle était confrontée.</h2>"
+					},
+					{
+						"image": "",
+						"caption": "<h2>Examinons à nouveau ces obstacles, en gardant à l'esprit les normes de genre et les rôles de genre. <br><br><strong>En d'autres termes : un homme serait-il confronté aux mêmes obstacles ?</strong></h2>"
+					}
+				],
+				"doneText": "Continuer",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "f1cb6ff5-ef7a-4053-9061-cedec521a2a0",
+			"type": "categorise",
+			"subtype": "true-or-false",
+			"name": 10,
+			"displayIndex": 11,
+			"templateName": "Categorize",
+			"templateDescription": "Drag to the correct category",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "Manque de temps dû à la garde des enfants et au travail domestique",
+							"content": "<p><br>Faites glisser chaque obstacle selon si vous pensez qu'il s'agit plus souvent d'un obstacle pour les femmes ou d'un obstacle pour les hommes.</p>",
+							"questionId": "5efe59d9-ef3e-46c2-b717-58c693aac2d8",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>Obstacle pour les femmes</p>",
+								"correct": true,
+								"answerId": "f7c1098a-5c7d-4381-b7e7-73b388326423",
+								"type": "text"
+							},
+							{
+								"content": "<p>Obstacle pour les hommes</p>",
+								"correct": false,
+								"answerId": "93a88c02-ac5c-432f-ae53-0c570331c3ba",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "f1cb6ff5-ef7a-4053-9061-cedec521a2a0"
+			},
+			"data": {
+				"buttonText": "Manque de temps dû à la garde des enfants et au travail domestique",
+				"categories": [
+					{
+						"text": "<p>Obstacle pour les femmes</p>",
+						"correct": true
+					},
+					{
+						"text": "<p>Obstacle pour les hommes</p>",
+						"correct": false
+					}
+				],
+				"doneText": "Continuer",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Pas tout à fait...",
+					"correct": "C'est correct !",
+					"text": "La plupart des tâches ménagères et domestiques sont effectuées par des femmes, ce qui constitue donc plus souvent un obstacle pour les femmes.",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Faites glisser vers la bonne catégorie",
+				"title": "<p><br>Faites glisser chaque obstacle selon si vous pensez qu'il s'agit plus souvent d'un obstacle pour les femmes ou d'un obstacle pour les hommes.</p>",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "f308bc72-e95c-4f44-baa3-a1b373ac058d",
+			"type": "categorise",
+			"subtype": "true-or-false",
+			"name": 11,
+			"displayIndex": 12,
+			"templateName": "Categorize",
+			"templateDescription": "Drag to the correct category",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<p>Réticence à consacrer du temps à elles-mêmes plutôt qu’à leur famille</p>",
+							"content": "<p><br>Faites glisser chaque obstacle selon si vous pensez qu'il s'agit plus souvent d'un obstacle pour les femmes ou d'un obstacle pour les hommes.</p>",
+							"questionId": "f01e96cb-d680-4a66-9e0f-634e6c66ed7c",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>Obstacle pour les femmes</p>",
+								"correct": true,
+								"answerId": "b59fe964-486f-4d45-afd7-a42c8efa8a90",
+								"type": "text"
+							},
+							{
+								"content": "<p>Obstacle pour les hommes</p>",
+								"correct": false,
+								"answerId": "82caa0a6-f61b-4467-8187-e156261f7a06",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "f308bc72-e95c-4f44-baa3-a1b373ac058d"
+			},
+			"data": {
+				"buttonText": "<p>Réticence à consacrer du temps à elles-mêmes plutôt qu’à leur famille</p>",
+				"categories": [
+					{
+						"text": "<p>Obstacle pour les femmes</p>",
+						"correct": true
+					},
+					{
+						"text": "<p>Obstacle pour les hommes</p>",
+						"correct": false
+					}
+				],
+				"doneText": "Continuer",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Pas tout à fait...",
+					"correct": "C'est correct !",
+					"text": "Les femmes sont souvent incitées à croire que tout leur temps doit être consacré à leur famille, ce qui constitue donc plus souvent un obstacle pour les femmes.",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Faites glisser vers la bonne catégorie",
+				"title": "<p><br>Faites glisser chaque obstacle selon si vous pensez qu'il s'agit plus souvent d'un obstacle pour les femmes ou d'un obstacle pour les hommes.</p>",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "05f08e57-60b2-4a7b-882f-8ebab1e09a70",
+			"type": "categorise",
+			"subtype": "true-or-false",
+			"name": 12,
+			"displayIndex": 13,
+			"templateName": "Categorize",
+			"templateDescription": "Drag to the correct category",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<p>Manque de confiance parce qu'elles ont quitté l'école prématurément en raison d'une une grossesse, d’un mariage précoce, ou autre contraintes liées au genre </p>",
+							"content": "<p><br>Faites glisser chaque obstacle selon si vous pensez qu'il s'agit plus souvent d'un obstacle pour les femmes ou d'un obstacle pour les hommes.</p>",
+							"questionId": "a6e68e00-f71e-45a1-8b77-3859afba63d8",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>Obstacle pour les femmes</p>",
+								"correct": true,
+								"answerId": "b2830e45-2e36-411e-b015-0e1800fe5468",
+								"type": "text"
+							},
+							{
+								"content": "<p>Obstacle pour les hommes</p>",
+								"correct": false,
+								"answerId": "b9109292-028c-4051-90a5-1fb78a634699",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "05f08e57-60b2-4a7b-882f-8ebab1e09a70"
+			},
+			"data": {
+				"buttonText": "<p>Manque de confiance parce qu'elles ont quitté l'école prématurément en raison d'une une grossesse, d’un mariage précoce, ou autre contraintes liées au genre </p>",
+				"categories": [
+					{
+						"text": "<p>Obstacle pour les femmes</p>",
+						"correct": true
+					},
+					{
+						"text": "<p>Obstacle pour les hommes</p>",
+						"correct": false
+					}
+				],
+				"doneText": "Continuer",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Pas tout à fait...",
+					"correct": "C'est correct !",
+					"text": "<p>Les garçons ne portent pas les enfants et ne sont pas mariés autant jeunes que les filles, ceci constitue donc un obstacle pour les femmes et non pas pour les hommes.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Faites glisser vers la bonne catégorie",
+				"title": "<p><br>Faites glisser chaque obstacle selon si vous pensez qu'il s'agit plus souvent d'un obstacle pour les femmes ou d'un obstacle pour les hommes.</p>",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "d6fb6fa1-4fc2-4e91-97e6-5da0cd4e5795",
+			"type": "categorise",
+			"subtype": "true-or-false",
+			"name": 13,
+			"displayIndex": 14,
+			"templateName": "Categorize",
+			"templateDescription": "Drag to the correct category",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "Désapprobation sociale à l’égard du temps passé à l’extérieur de la maison",
+							"content": "<p><br>Faites glisser chaque obstacle selon si vous pensez qu'il s'agit plus souvent d'un obstacle pour les femmes ou d'un obstacle pour les hommes.</p>",
+							"questionId": "e028509f-4a84-4a2a-990e-68dcf187e2ef",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>Obstacle pour les femmes</p>",
+								"correct": true,
+								"answerId": "20c278d5-ca1f-496c-bc10-97c45bd4cd27",
+								"type": "text"
+							},
+							{
+								"content": "<p>Obstacle pour les hommes</p>",
+								"correct": false,
+								"answerId": "11dcdf03-9d34-4538-9745-7b3c7fcf125b",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "d6fb6fa1-4fc2-4e91-97e6-5da0cd4e5795"
+			},
+			"data": {
+				"buttonText": "Désapprobation sociale à l’égard du temps passé à l’extérieur de la maison",
+				"categories": [
+					{
+						"text": "<p>Obstacle pour les femmes</p>",
+						"correct": true
+					},
+					{
+						"text": "<p>Obstacle pour les hommes</p>",
+						"correct": false
+					}
+				],
+				"doneText": "Continuer",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Pas tout à fait...",
+					"correct": "C'est correct !",
+					"text": "<p>Il est généralement tout à fait acceptable que les hommes passent du temps à l'extérieur de la maison, à travailler, à socialiser ou à suivre une formation. C'est donc un obstacle pour les femmes.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Faites glisser vers la bonne catégorie",
+				"title": "<p><br>Faites glisser chaque obstacle selon si vous pensez qu'il s'agit plus souvent d'un obstacle pour les femmes ou d'un obstacle pour les hommes.</p>",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "38665e86-98ff-4d1c-b5a6-11aacdfef34f",
+			"type": "categorise",
+			"subtype": "true-or-false",
+			"name": 14,
+			"displayIndex": 15,
+			"templateName": "Categorize",
+			"templateDescription": "Drag to the correct category",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<p>Manque de temps du a la responsabilité de pourvoir les ressources financières du foyer</p>",
+							"content": "<p><br>Faites glisser chaque obstacle selon si vous pensez qu'il s'agit plus souvent d'un obstacle pour les femmes ou d'un obstacle pour les hommes.</p>",
+							"questionId": "9f66ebc1-5a7b-4048-8852-614e8b94d5c4",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>Obstacle pour les femmes</p>",
+								"correct": false,
+								"answerId": "45956755-aa04-49a3-b46b-5029d821befb",
+								"type": "text"
+							},
+							{
+								"content": "<p>Obstacle pour les hommes</p>",
+								"correct": true,
+								"answerId": "b2df57c6-cfde-43d6-a04a-2cd132008b68",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "38665e86-98ff-4d1c-b5a6-11aacdfef34f"
+			},
+			"data": {
+				"buttonText": "<p>Manque de temps du a la responsabilité de pourvoir les ressources financières du foyer</p>",
+				"categories": [
+					{
+						"text": "<p>Obstacle pour les femmes</p>",
+						"correct": false
+					},
+					{
+						"text": "<p>Obstacle pour les hommes</p>",
+						"correct": true
+					}
+				],
+				"doneText": "Continuer",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Pas tout à fait...",
+					"correct": "C'est correct !",
+					"text": "<p>Les hommes estiment souvent qu'ils doivent être les principaux soutiens financiers et qu'ils doivent  « subvenir aux besoins » finnciers  de leur famille, ce qui constitue donc souvent un obstacle pour les hommes.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Faites glisser vers la bonne catégorie",
+				"title": "<p><br>Faites glisser chaque obstacle selon si vous pensez qu'il s'agit plus souvent d'un obstacle pour les femmes ou d'un obstacle pour les hommes.</p>",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "5feb2fdd-5a7b-4eeb-ad18-37543519e1df",
+			"type": "exit",
+			"subtype": "default",
+			"name": 15,
+			"displayIndex": 16,
+			"templateName": "Exit Lesson",
+			"templateDescription": "",
+			"permanent": true,
+			"metadata": {
+				"questions": [],
+				"slideId": "5feb2fdd-5a7b-4eeb-ad18-37543519e1df"
+			},
+			"data": {
+				"content": "<h2>Ensuite, nous reviendrons sur l'histoire d'Animatou.</h2>",
+				"buttonText": "Quitter la leçon",
+				"title": "Incroyable !",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": null
+			}
+		}
+	],
+	"title": "L'histoire jusqu'ici",
+	"index": 0,
+	"scorm": true,
+	"id": "66d61182905a65ae831402c9"
+}

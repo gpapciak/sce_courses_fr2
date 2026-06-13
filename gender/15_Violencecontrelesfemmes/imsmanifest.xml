@@ -1,0 +1,92 @@
+<manifest xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2" xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1" xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p1p2 imscp_rootv1p1p2.xsd http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd http://www.adlnet.org/xsd/adlcp_rootv1p2 adlcp_rootv1p2.xsd" identifier="com.edapp.66d61182905a65ae831402d1">
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>1.2</schemaversion>
+  </metadata>
+  <organizations default="ed_app">
+    <organization identifier="ed_app">
+      <title>Violence contre les femmes</title>
+      <item identifier="item_1" identifierref="resource_1" isvisible="true">
+        <title>Violence contre les femmes</title>
+      </item>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="resource_1" type="webcontent" adlcp:scormtype="sco" href="index.html">
+      <file href="fit_content_assets/UN_Woman_Background_wvnnci.jpg"/>
+      <file href="fit_content_assets/SCE_logowhite_auvz0l.png"/>
+      <file href="fit_content_assets/IND_Classroom_UN_Women-Priya_Naresh_and_Aniket_Kolkar_1_-1000_kyjpvw.jpg"/>
+      <file href="fit_content_assets/GE_Mod2_VID05_toyfrs.mp3"/>
+      <file href="fit_content_assets/GE_Mod2_VID06_e2jwbe.mp3"/>
+      <file href="fit_content_assets/GE_Mod2_VID07_nbxqil.mp3"/>
+      <file href="fit_content_assets/GE_Mod2_VID05_FR_Compressed_mo9tol.mp4"/>
+      <file href="fit_content_assets/GE_Mod2_VID06_FR_Compressed_thtk5l.mp4"/>
+      <file href="fit_content_assets/GE_Mod2_VID07_FR_Compressed_pnxnim.mp4"/>
+      <file href="adlcp_rootv1p2.xsd"/>
+      <file href="ims_xml.xsd"/>
+      <file href="imscp_rootv1p1p2.xsd"/>
+      <file href="imsmd_rootv1p2p1.xsd"/>
+      <file href="app.b3dfbc645b8ca5012857.js"/>
+      <file href="app.b3dfbc645b8ca5012857.js.LICENSE.txt"/>
+      <file href="app.c442d71f7d8faf46cc07.css"/>
+      <file href="app.ec8f888f8f47371ee405.js"/>
+      <file href="app.ec8f888f8f47371ee405.js.LICENSE.txt"/>
+      <file href="assets/NotoSans-Italic.91cde006b5de37ee12ec.woff"/>
+      <file href="assets/NotoSans-Regular.6d37c002a25b7ad65b4e.woff"/>
+      <file href="assets/NotoSans-SemiBold.bf6497f69273001ff70c.woff"/>
+      <file href="assets/expand-icon.040ea3770f5908d45a04.png"/>
+      <file href="assets/icons.1599c29b3981ceefc8ca.woff"/>
+      <file href="assets/loader.b1f5cf633ea2061c1a26.gif"/>
+      <file href="assets/rotate-device.316ddcd0a968699c6411.png"/>
+      <file href="audio/achievement.mp3"/>
+      <file href="audio/correct.mp3"/>
+      <file href="audio/game-music-slow.mp3"/>
+      <file href="audio/go.mp3"/>
+      <file href="audio/incorrect.mp3"/>
+      <file href="audio/new-star.mp3"/>
+      <file href="audio/ready.mp3"/>
+      <file href="audio/spin-fail.mp3"/>
+      <file href="audio/spin-stop.mp3"/>
+      <file href="audio/spin-success.mp3"/>
+      <file href="audio/spin-win.mp3"/>
+      <file href="audio/spinning.mp3"/>
+      <file href="audio/tally-score.mp3"/>
+      <file href="audio/welcome.mp3"/>
+      <file href="font/NotoSans-Italic.woff"/>
+      <file href="font/NotoSans-Regular.woff"/>
+      <file href="font/NotoSans-SemiBold.woff"/>
+      <file href="font/icons.woff"/>
+      <file href="img/examples/flow-1.png"/>
+      <file href="img/examples/flow-2.png"/>
+      <file href="img/examples/parallax-1.png"/>
+      <file href="img/examples/parallax-2.png"/>
+      <file href="img/examples/parallax-3.png"/>
+      <file href="img/examples/product-1-xl.png"/>
+      <file href="img/examples/product-1.png"/>
+      <file href="img/examples/product-2.png"/>
+      <file href="img/examples/product-3.png"/>
+      <file href="img/examples/product-laptop.png"/>
+      <file href="img/examples/product-phone.png"/>
+      <file href="img/examples/product-tablet.png"/>
+      <file href="img/expand-browser.png"/>
+      <file href="img/expand-icon.png"/>
+      <file href="img/rotate-device.png"/>
+      <file href="img/templates/loader-light.gif"/>
+      <file href="img/templates/loader.gif"/>
+      <file href="img/templates/star-default.png"/>
+      <file href="img/templates/star-earned.png"/>
+      <file href="img/templates/star-light.png"/>
+      <file href="img/video/empty.png"/>
+      <file href="index.html"/>
+      <file href="modules.dace2f7f78df09f7850e.js"/>
+      <file href="modules.dace2f7f78df09f7850e.js.LICENSE.txt"/>
+      <file href="modules.fdc830cfe3bc9a77aedc.css"/>
+      <file href="player.html"/>
+      <file href="runtime.b0688cac257044731b51.js"/>
+      <file href="vendors.dcbaee41586dd0276b31.js"/>
+      <file href="vendors.dcbaee41586dd0276b31.js.LICENSE.txt"/>
+      <file href="video/example.mp4"/>
+      <file href="config.json"/>
+    </resource>
+  </resources>
+</manifest>

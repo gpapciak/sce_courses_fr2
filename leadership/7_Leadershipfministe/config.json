@@ -1,0 +1,711 @@
+{
+	"config": {
+		"background": "fit_content_assets/UN_Woman_Background_wvnnci.jpg",
+		"colors": {
+			"background": "#FFFFFF",
+			"experimental": false,
+			"text": "#19486A"
+		},
+		"enableCustomCSS": true,
+		"customCSS": "@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\n/* EDIT THE “MAIN COLORS” BELOW TO APPLY YOUR ORGANISATION’S COLORS */\n/* Add your primary, secondary and tertiary colours by typing colour names such as \"white\" etc. or by replacing the hex color codes below. */\n:root {\n  --primary-palette-colour: #FFFFFF;\n  --secondary-palette-colour: #FFFFFF;\n  --primary-font-colour: #19486A;\n  --secondary-font-colour: #19486A;\n}\n\n/* No need to touch the code below*/\n#slides-view, #slides-view-inner, #lesson-menu {\n  color: var(--secondary-font-colour) !important;\n  background-color: var(--secondary-palette-colour) !important;\n}\n/*/ Buttons /*/\n.btn.btn-muted,\n.btn.btn-solid,\n.btn.btn-primary {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n.btn.btn-muted.__active,\n.btn.btn-muted:hover,\n.btn.btn-solid.__active,\n.btn.btn-solid:hover,\n.btn.btn-primary__active,\n.btn.btn-primary:hover {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n  filter: brightness(90%);\n}\n/* exclude game memory */\n.slide-game-memory .game-tiles .btn.btn-solid {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/ Header & Slides /*/\n/*/ Corner Box /*/\n#lesson-header-nav {\n  background: #00000040;\n  color: #fff;\n}\n/*/ Menu Button /*/\n#lesson-header-nav-menu-btn {\n  border-left: 1px solid var(--secondary-palette-colour);\n}\n/*/ Line at the Top/*/\n#lesson-header-title-content {\n  border-bottom: 1px solid var(--secondary-font-colour);\n  color: var(--secondary-font-colour);\n}\n/*/ Progress Bar /*/\n#indicator {\n  background-color: #00000040;\n  color: var(--primary-palette-colour);\n}\n/*/ Line at the bottom/*/\n#slides {\n  border-bottom: 1px solid var(--secondary-font-colour);\n}\n/*/ Image Background Color When You Zoom in/*/\n.pswp__item {\n  background: var(--primary-palette-colour);\n}\n\n/*/----- Multiple Choice Slides ------/*/\n/*/Multiple Choice Slides Selected Button/*/\n.selectable.active .btn {\n  background-color: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Incorrect/*/\n.slide-multiple-choice-game.state-complete .selectable.incorrect .btn {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Correct/*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/-----------------------------------/*/\n\n/*/Chat Bubble on selected/*/\n.slide-chat.show-msg-true .message--answer.active {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/Chat Bubble, the Pointy Part/*/\n.slide-chat.show-msg-true .message--answer.active:after {\n  border-color: var(--primary-palette-colour) transparent transparent;\n}\n/*/Expandable List/*/\n.slide-expandable-list .item.active .item-button,\n.slide-expandable-list .item.active .item-button:after {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n\n@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\nh1 {\nfont-family: 'Mulish', sans-serif;\n}\n\n\n/*Line at top of the screen*/\n#lesson-header-title-content {\n  border-bottom: 3px solid  transparent;\n  color: #fff;\n}\n\n#lesson-header-nav-menu-btn {\nborder-left: 1px solid #C5192D;\n}\n\n/*Header block colour*/\n#lesson-header  {\n   background: #C5192D;\n   box-shadow: 0px 12px 10px -10px rgba(0,0,0,0.4);\n}\n\n/*Progress Bar*/\n#indicator {\n  background: #19486A;\n  color: #DDA63A;\n}\n  \n/*Top right rectangle*/\n#lesson-header-nav {\n color: #C5192D; \nbackground: #fff;\n  -webkit-clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\n  clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\nfont-size: 85%;\n  height: 120%;\n  width: auto;\n  font-weight: bold;\n  margin-right: 10px;\n   padding: 10px;\n  padding-left: 0px;\n  margin-top: -5px;\n  margin-left: 10px;\nmargin-bottom: -5px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted {\n color: #fff; \n background: #C5192D;\n border-radius: 0px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted:hover {\n color: #19486A; \n background: #DDA63A;\n border-radius: 0px;\n  opacity: 1;\n}\n\n/*Multiple Choice Front Block*/\n/*Also Controls Exit Lesson Button*/\n/*Also Controls Title Slide Button*/\n.btn.btn-solid {\n  background: #0A97D9;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n.btn.btn-solid:hover {\n  background: #19486A;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n/*Multiple Choice Selected Answer*/\n.selectable.active .btn {\n  background: #628086; \n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Multiple Choice Reveal Correct Answer*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background-color: #0A97D9;\n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Image Slider*/\n.slide-image-slider .style-default .caption-content {\n  background: #C5192D;\n\n  color: #fff;\n\n}\n\n.slide-image-slider .style-dark .caption-content {\n  background-color: #19486A; \n  color: #fff;\n  border-radius: 0px;\n \n}\n\n.slide-image-slider .style-light .caption-content {\n  background-color: #DDA63A; \n  color: #fff;\n  border-radius: 0px;\n  \n}\n\n.slide-scratch-to-reveal.state-touched .btn-replay {\n    background: ;\n}\n\n.btn.btn-solid .btn-block {\n  color: #86BC25; \n  background: #ffffff00;\n  border: 5px solid #86BC25;\n  border-radius: 8px;\n}\n\n.slide-expandable-list .item-button:after {\ncolor: #fff;\n}\n\n.slide-expandable-list .item.active .item-button:after {\nbackground: none;\n  color: #fff;\n}\n\n/*Expandable List (Accordion)*/\n.slide-expandable-list .btn.btn-solid {\n   background-color: #DDA63A;\n  \n   color: #fff;\n   border-radius: 0px;\n  margin-bottom: 3px;\n}\n\n/*Expandable List (Accordion)*/\n .slide-expandable-list .item.active .item-button {\n   background: #C5192D;\n  \n   color: #fff;\n   border-radius: 0px;\n}\n\n/* Backside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title, .slide-reveal .btn-reveal-desc {\n  background:#003B5D;\n  \n  color: #fff;\n  border-radius: 0px;\n}\n\n/* Frontside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title {\n  background: #C5192D;\n  color: #fff;\n  border-radius: 0px;\n}\n\n/*Connect Template*/\n.slide-connect .connect-box {\n  font-weight: bold;\n  background:  #fff;\n  border: 3px solid #003B5D;\n  border-radius: 5px;\n  color: #003B5D;\n}\n\n.slide-connect .connect-box.complete {\n  background: #C5192D;\n  border: 3px solid #fff;\n  color: #fff;\n}\n  \n/*Image Gallery Dots (not visited)*/\n.slide-image-gallery .pagination .dot {\n background:#003B5D;\n  border-radius: 2px;\n  color:  #fff;\n}\n\n/*Image Gallery Dots (visited)*/\n.slide-image-gallery .pagination .dot.active {\n  background: #fff;\n  border-radius: 10px;\n  color:  #C5192D;\n    animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*(background is the fill in, color is the outline, opposite for non-active)*/ \n\n\n.slide-image-waypoints .next-wp {\n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n.slide-image-waypoints .prev-wp  { \n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n/*Chat Multiple Choice*/\n/*Left Screen*/\n.slide-chat .chat-msg.pull-left {\n  background:#003B5D;\n  color: #fff;\n}\n\n/*Right Screen*/\n.slide-chat .message--answer {\n  background: #C5192D;\n  color: #fff;\n  border: 2px solid #fff;\n}\n\n.slide-chat.show-msg-true .message--answer.active {\nbackground: #fff;\n  border: 2px solid #C5192D;\ncolor: #C5192D;\n}\n\n/*Incorrect Answer*/ \n.slide-chat.state-complete .chat-msg.incorrect {\n   background: #2b2b2b;\n  color: #fff;\n}\n\n/*Correct Answer*/ \n.slide-chat.state-complete .chat-msg.correct {\n  background: #C5192D;\n  color: #fff;\n  border: 3px solid #fff;\n}\n.slide-chat .message--question:after {\nborder-color: rgba(0, 59, 93,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat .message--answer:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n.slide-chat.state-complete .chat-msg.correct:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-game-true-or-false .game-statement {\n  \tbackground: #C5192D;\n  \n    border-radius: 0px;\n  \tcolor: #fff;\n}\n\n/*External URL*/\n.slide-url .exit-btn {\n  background: #433a6f;\n  color: #fff;\n}\n\n/*Comparison*/\n   /*Bar*/ .slider .slider-knob {\n     background: #C5192D;\n}\n\n/*Knob (top)*/ .slider .slider-knob::before {\n   Background: #fff;\n   Border: 1px solid #C5192D;\nanimation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*Knob (bottom)*/ .slider .slider-knob::after {\n   Background: #fff;\n   Border: 1px solid #C5192D;\n  animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n.quote.quote-dk .quote-bg {\nbackground: #003B5D;\n  opacity: 1;\n}\n\n\n.slide-ratio .ratio-bar-container {\nbackground: #C5192D;\n  color: #C5192D;\n}\n\n/*Memory Game*/\n.slide-game-memory .game-tiles .btn.btn-solid {\nbackground: #C5192D;\nborder: 2px solid #fff;\nborder-radius: 0px;\n  color: #fff;\n}\n\n.slide-game-memory .tile.active .tile-back {\nbackground: #fff;\nborder: 2px solid #C5192D;\nborder-radius: 0px;\ncolor: #003b5d;\n}\n/*LIKERT SURVEY TEMPLATE*/\n/*Numbers under bar*/\n.slide-slider-survey .slider-label {\ncolor: #00313c;\nfont-weight: bold;\n}\n\n.slide-slider-survey .slider-bar{\nbackground: #00313c;\n}\n\n/*Instruction over the bar*/\n.slider-knob-value.text-md.text-nowrap {\nbackground: #C5192D;\n  color: #fff;\nfont-size: 18px;\n}\n\n\n/*Circle*/\n.slide-slider-survey .slider-knob-input {\nbackground: #fff;\n  border: 2px solid #C5192D;\n}\n\n/*Left legend*/\n.slider-label-min.pull-left {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n/*Right legend*/\n.slider-label-max.pull-right {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n.slide-slider-survey .slider-notch::before {\nbackground: #00313c;\n}\n\n.slide-slider-survey .slider-notch::after {\nbackground: #00313c;\n}\n\n\n.slide-speech-bubble .quote.pull-left.quote-dk:after {\n    content: \"\";\n    position: absolute;\n    top: 100%;\n    border-style: solid;\n    border-color: rgba(25,72,106,1) transparent transparent;\n    right: auto;\n    left: 22%;\n    border-width: 20px 20px 20px 0;\n}\n\n@keyframes pulse {\n0% {\ntransform: scale(0.95);\n}\n\n90% {\ntransform: scale(1);\nbox-shadow: 0 0 0 4px #DDA63A;\n}\n\n100% {\ntransform: scale(0.95);\n}\n}\n  \n.slide-video .slide-footer .slide-footer-prompt-content {\ncolor: #fff;\n}",
+		"direction": "ltr",
+		"disableInteractionSummary": true,
+		"disableLessonScore": false,
+		"hasAnswerFeedback": true,
+		"hasScormExitButton": false,
+		"preventLogoutOnExit": false,
+		"indicator": true,
+		"logo": "fit_content_assets/SCE_logowhite_auvz0l.png",
+		"minimumScore": 0,
+		"pageNumbers": true,
+		"pagination": false,
+		"soundDisabled": false,
+		"language": "fr"
+	},
+	"slides": [
+		{
+			"id": "603bce5e-9280-4d0a-b070-998a98e5d92a",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 0,
+			"displayIndex": 1,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "603bce5e-9280-4d0a-b070-998a98e5d92a"
+			},
+			"data": {
+				"prompt": "Faites glisser votre doigt vers le haut pour voir plus",
+				"items": [
+					{
+						"content": "fit_content_assets/IND_Hira_Chatiya_UN_Women_Ruhani_Kaur_1_-1000_rrmfve.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "",
+						"caption": "# **Leadership féministe**",
+						"imagePosition": "Cover",
+						"captionStyle": "Default"
+					}
+				],
+				"arrows": true,
+				"doneText": "Continuer",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "a120bda0-d758-47e0-bbe6-27c3b456ef8d",
+			"type": "image-map",
+			"subtype": "multiple-regions",
+			"name": 1,
+			"displayIndex": 2,
+			"templateName": "Image map",
+			"templateDescription": "Map out details through a series of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "a120bda0-d758-47e0-bbe6-27c3b456ef8d"
+			},
+			"data": {
+				"doneText": "Continuer",
+				"zoom": true,
+				"stickyCaptions": true,
+				"url": "fit_content_assets/LE_Mod2_Art01_b1qtmx.jpg",
+				"prompt": "Explorez chaque recoin de l’image",
+				"appearance": {
+					"waypointColor": "White"
+				},
+				"lightbox": {
+					"background": "#DDA63A",
+					"textColor": "Black"
+				},
+				"waypoints": [
+					{
+						"image": "fit_content_assets/UNW-L67_d7rbb3.jpg",
+						"caption": "<h2>Le leadership féministe favorise l'égalité des genres.</h2><h2>Il remet en question les normes sociales patriarcales ainsi que les rôles et les stéréotypes liés au genre.</h2><h2>Il accepte la nécessité de styles de leadership différents en raison du fait que les femmes ont beaucoup moins de pouvoir que les hommes.</h2><h2>Il intègre réellement l'égalité de genre dans tous les aspects de son objectif.</h2>",
+						"narration": "",
+						"region": {
+							"yMax": 0.6429628078416846,
+							"xMax": 0.46644091796874987,
+							"yMin": 0.07097798665364584,
+							"xMin": 0.0037239990234374906
+						}
+					},
+					{
+						"image": "fit_content_assets/UNW-L67_d7rbb3.jpg",
+						"caption": "<h2>Nous pouvons tous être des leadeuses féministes en utilisant notre pouvoir et nos privilèges de manière collaborative pour le changement social et en s'attaquant à des problèmes tels que l’inégalité et la discrimination.</h2>",
+						"narration": "",
+						"region": {
+							"yMax": 0.6434027099609374,
+							"xMax": 1,
+							"yMin": 0.06989288330078125,
+							"xMin": 0.526484375
+						}
+					}
+				],
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "99e67ce5-655c-49d5-9842-c129ac505e21",
+			"type": "scrolling-media",
+			"subtype": "scrolling-media",
+			"name": 2,
+			"displayIndex": 3,
+			"templateName": "Scrolling mix",
+			"templateDescription": "Display long form content of any type",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "99e67ce5-655c-49d5-9842-c129ac505e21"
+			},
+			"data": {
+				"content": [
+					{
+						"content": "# <p style=\"text-align: center;\">Vous pouvez écouter les versions audio de ce que vous venez de lire ici :</p>",
+						"contentType": "text"
+					},
+					{
+						"content": "fit_content_assets/LE_Mod2_AUD02_Charlotte_Garcia_t5qf30.mp3",
+						"contentType": "audio"
+					},
+					{
+						"content": "fit_content_assets/LE_Mod2_AUD03_Charlotte_Garcia_pqk4a1.mp3",
+						"contentType": "audio"
+					}
+				],
+				"prompt": "Faites défiler pour voir plus",
+				"doneText": "Continuer",
+				"preventFocus": false,
+				"title": "",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "6a0439eb-e614-4eab-88bd-6a0761710e8d",
+			"type": "image-map",
+			"subtype": "multiple-regions",
+			"name": 3,
+			"displayIndex": 4,
+			"templateName": "Image map",
+			"templateDescription": "Map out details through a series of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "6a0439eb-e614-4eab-88bd-6a0761710e8d"
+			},
+			"data": {
+				"doneText": "Continuer",
+				"zoom": true,
+				"stickyCaptions": true,
+				"url": "fit_content_assets/LE_Mod2_IMG02__thokce.jpg",
+				"prompt": "Explorez chaque recoin de l’image",
+				"appearance": {
+					"waypointColor": "Black"
+				},
+				"lightbox": {
+					"background": "#DDA63A",
+					"textColor": "Black"
+				},
+				"waypoints": [
+					{
+						"image": "fit_content_assets/UNW-L68_gnslte.png",
+						"caption": "<h2>Ce type de leadership favorise la prise en charge de soi et des autres. </h2><h2>Il plaide en faveur d’un environnement flexible et favorable, en particulier pour les aidants.</h2>",
+						"narration": "",
+						"region": {
+							"yMax": 1,
+							"xMax": 0.5362662186686198,
+							"yMin": 0.3413629150390625,
+							"xMin": 0.01707291666666668
+						}
+					},
+					{
+						"image": "fit_content_assets/UNW-L69_oc1sex.png",
+						"caption": "<h2>Pour les féministes, tout ce qui fait partie du processus de leadership est aussi important que les objectifs. </h2><h2>Le leadership féministe se concentre sur l’établissement de relations et la création d’un vaste réseau de soutien.</h2>",
+						"narration": "fit_content_assets/LE_Mod2_Audio04_fcyney.mp3",
+						"region": {
+							"yMax": 0.35270548502604165,
+							"xMax": 0.6028842749023438,
+							"yMin": 0.022526143391927083,
+							"xMin": 0.17911687174479166
+						}
+					},
+					{
+						"image": "fit_content_assets/UNW-L70_v92dvk.png",
+						"caption": "<h2>Ce type de leadership autorise les erreurs, adopte de nouvelles idées et donne la priorité au bien-être émotionnel et physique.</h2>",
+						"narration": "fit_content_assets/LE_Mod2_Audio05_bsxmzv.mp3",
+						"region": {
+							"yMax": 0.9776908365885416,
+							"xMax": 0.9175910937500004,
+							"yMin": 0.31229136149088543,
+							"xMin": 0.5298815462239586
+						}
+					}
+				],
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "31cb9b89-1e7c-44b2-812b-dedec0612973",
+			"type": "scrolling-media",
+			"subtype": "scrolling-media",
+			"name": 4,
+			"displayIndex": 5,
+			"templateName": "Scrolling mix",
+			"templateDescription": "Display long form content of any type",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "31cb9b89-1e7c-44b2-812b-dedec0612973"
+			},
+			"data": {
+				"content": [
+					{
+						"content": "# <p style=\"text-align: center;\">Vous pouvez écouter les versions audio de ce que vous venez de lire ici :</p>",
+						"contentType": "text"
+					},
+					{
+						"content": "fit_content_assets/LE_Mod2_AUD04_Charlotte_Garcia_glgw89.mp3",
+						"contentType": "audio"
+					},
+					{
+						"content": "fit_content_assets/LE_Mod2_AUD05_Charlotte_Garcia_zjyn2x.mp3",
+						"contentType": "audio"
+					},
+					{
+						"content": "fit_content_assets/LE_Mod2_AUD06_Charlotte_Garcia_soqmyl.mp3",
+						"contentType": "audio"
+					}
+				],
+				"prompt": "Faites défiler pour voir plus",
+				"doneText": "Continuer",
+				"preventFocus": false,
+				"title": "",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "f3819fcf-b11b-4458-a5ec-61065fdcdd51",
+			"type": "image-waypoints",
+			"subtype": "guided",
+			"name": 5,
+			"displayIndex": 6,
+			"templateName": "Image waypoints",
+			"templateDescription": "Highlight important details in an image",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "f3819fcf-b11b-4458-a5ec-61065fdcdd51"
+			},
+			"data": {
+				"guided": true,
+				"doneText": "Continuer",
+				"url": "fit_content_assets/LE_Mod2_IMG03__lc3tmz.jpg",
+				"prompt": "<p></p>",
+				"appearance": {
+					"waypointColor": "White"
+				},
+				"lightbox": {
+					"background": "#19486A",
+					"textColor": "White"
+				},
+				"waypoints": [
+					{
+						"image": null,
+						"caption": "<h2>Cliquez pour en savoir plus sur ce qui différencie le leadership féminin. </h2><h2>Vous pouvez écouter les versions audio sur la diapositive suivante.</h2>",
+						"narration": "",
+						"region": {
+							"yMax": 0.9991176350911458,
+							"xMax": 1,
+							"yMin": 0,
+							"xMin": 0
+						}
+					},
+					{
+						"image": null,
+						"caption": "<p>Le leadership féministe n'a rien à voir avec l'autorité et le contrôle, avec le fait d'être le patron. Il s'agit plutôt d'autonomisation et d'inclusion : Cette approche soutient le partage du pouvoir et du leadership.</p><p>Le soutien aux jeunes leadeuses et leaders et la formation au leadership sont très importants pour les dirigeantes féministes qui essaient souvent de créer des opportunités pour que d'autres puissent diriger.</p>",
+						"narration": "",
+						"region": {
+							"yMax": 0.9999711100260417,
+							"xMax": 0.8007267621527777,
+							"yMin": 0.9369501749674479,
+							"xMin": 0.19832218098958335
+						}
+					},
+					{
+						"image": null,
+						"caption": "<h2>Ce type de leadership cherche à mettre en avant les voix marginalisées. </h2><h2>Il construit des équipes diversifiées et inclusives.</h2>",
+						"narration": "",
+						"region": {
+							"yMax": 0.5250867716471355,
+							"xMax": 1,
+							"yMin": 0,
+							"xMin": 0.4922761610243056
+						}
+					},
+					{
+						"image": null,
+						"caption": "<h2>Le leadership féministe reconnaît des formes de pouvoir plus dures a détécter et moins valorisées, comme le savoir et l'empathie.</h2><h2>Le pouvoir invisible façonne l'image de soi, les attitudes et les normes sociales, par exemple par le biais des médias et de la publicité.</h2>",
+						"narration": "",
+						"region": {
+							"yMax": 0.6872859700520834,
+							"xMax": 0.3614714388020833,
+							"yMin": 0,
+							"xMin": 0.06670222222222223
+						}
+					}
+				],
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "10d868fe-882d-4608-9462-68d3bf2ccf98",
+			"type": "scrolling-media",
+			"subtype": "scrolling-media",
+			"name": 6,
+			"displayIndex": 7,
+			"templateName": "Scrolling mix",
+			"templateDescription": "Display long form content of any type",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "10d868fe-882d-4608-9462-68d3bf2ccf98"
+			},
+			"data": {
+				"content": [
+					{
+						"content": "# <p style=\"text-align: center;\">Vous pouvez écouter les versions audio de ce que vous venez de lire ici :</p>",
+						"contentType": "text"
+					},
+					{
+						"content": "fit_content_assets/LE_Mod2_AUD07_Charlotte_Garcia_mz6l6p.mp3",
+						"contentType": "audio"
+					},
+					{
+						"content": "fit_content_assets/LE_Mod2_AUD08_Charlotte_Garcia_lwtrog.mp3",
+						"contentType": "audio"
+					},
+					{
+						"content": "fit_content_assets/LE_Mod2_AUD09_Charlotte_Garcia_xxexwi.mp3",
+						"contentType": "audio"
+					}
+				],
+				"prompt": "Faites défiler pour voir plus",
+				"doneText": "Continuer",
+				"preventFocus": false,
+				"title": "",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "89c3a5fb-ea41-4c60-8b00-1403bb595b94",
+			"type": "comparison",
+			"subtype": "compare-two",
+			"name": 7,
+			"displayIndex": 8,
+			"templateName": "Comparison",
+			"templateDescription": "Juxtapose two items in a slider",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "89c3a5fb-ea41-4c60-8b00-1403bb595b94"
+			},
+			"data": {
+				"before": {
+					"contentType": "image",
+					"content": "fit_content_assets/UN_Women_Christopher_Herwig_9_1_-600_p8sd68.jpg",
+					"label": ""
+				},
+				"after": {
+					"contentType": "text",
+					"content": "<ul><li><p>La prise de décision est transparente, claire et opportune.</p></li><li><p>Les mauvaises performances sont traitées de manière équitable. Les commentaires constructifs sont recherchés, donnés et valorisés. Cela encourage l'introspection et l'examen critique des leadeuses en question.</p></li></ul>",
+					"label": "\n"
+				},
+				"startPosition": "Before - Start with the first section visible",
+				"prompt": "Faites glisser pour comparer le contenu",
+				"doneText": "Continuer",
+				"title": "Pour les leadeuses féministes...",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "3d4b36b2-c41f-4110-ba84-23fa64705e7a",
+			"type": "scratch-to-reveal",
+			"subtype": "scratch-to-reveal",
+			"name": 8,
+			"displayIndex": 9,
+			"templateName": "Scratch to reveal",
+			"templateDescription": "Scratch to reveal the content",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "3d4b36b2-c41f-4110-ba84-23fa64705e7a"
+			},
+			"data": {
+				"before": {
+					"label": "\n",
+					"content": "fit_content_assets/H10_cby6oo.jpg",
+					"contentType": "image"
+				},
+				"after": {
+					"label": "",
+					"content": "<h2>…exige une conduite sans harcèlement et ne tolère aucune discrimination ni abus de pouvoir. Il demande à chacun de prendre en compte ses propres préjugés, conscients et inconscients.e</h2>",
+					"contentType": "text"
+				},
+				"canvasBackground": null,
+				"prompt": "Grattez pour révéler le contenu",
+				"doneText": "Continuer",
+				"title": "<p>Le leadership féministe</p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "b54b2195-05a8-4b62-b758-1d42d0e9ed9b",
+			"type": "circle-the-answer",
+			"subtype": "circle-the-answer",
+			"name": 9,
+			"displayIndex": 10,
+			"templateName": "Circle the answer",
+			"templateDescription": "",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"content": "Vrai ou faux ? N’importe qui peut être une leadeuse féministe.",
+							"questionId": "b4d76d4c-082b-4f60-9682-004b226f4a18",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "## Faux",
+								"correct": false,
+								"answerId": "09033bf7-03f6-4214-873b-417a22362f95",
+								"type": "text"
+							},
+							{
+								"content": "## Vrai",
+								"correct": true,
+								"answerId": "ec7811da-6303-4eb7-815c-d94328cb9b8f",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "b54b2195-05a8-4b62-b758-1d42d0e9ed9b"
+			},
+			"data": {
+				"answers": {
+					"correct": "## Vrai",
+					"incorrect": [
+						"## Faux"
+					]
+				},
+				"doneText": "Continuer",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "<p>Non, c'est vrai !</p>",
+					"correct": "C’est correct !",
+					"text": "<p><strong>N’importe qui</strong> peut être une leadeuse féministe ; vous y compris !</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Entourez la bonne réponse",
+				"title": "Vrai ou faux ? N’importe qui peut être une leadeuse féministe.",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "95d5b32e-fc0e-422c-9812-6d28797ceec5",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 10,
+			"displayIndex": 11,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<br/>Choisissez tout ce qui correspond.",
+							"content": "Le leadership féministe se concentre sur lequel des éléments suivants ?",
+							"questionId": "06b22432-9255-4a1a-99dd-b510e2f949e2",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "établir des relations",
+								"correct": true,
+								"answerId": "7bad7d3e-2694-42c2-89e4-adfddb9cca33",
+								"type": "text"
+							},
+							{
+								"content": "créer un vaste réseau de soutien",
+								"correct": true,
+								"answerId": "ec2f8a69-8e5f-4016-8b42-55f9777ef0df",
+								"type": "text"
+							},
+							{
+								"content": "contrôler les autres",
+								"correct": false,
+								"answerId": "2a46d167-9120-4cd0-a2fa-1d29951b51df",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "95d5b32e-fc0e-422c-9812-6d28797ceec5"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 3,
+				"randomize": true,
+				"doneText": "Continuer",
+				"answers": [
+					{
+						"id": "dab2c656-9a59-432d-9c5a-cb401668b980",
+						"content": "établir des relations",
+						"correct": true
+					},
+					{
+						"id": "d81c5121-adc4-4473-9ecc-0866adb3c761",
+						"content": "créer un vaste réseau de soutien",
+						"correct": true
+					},
+					{
+						"id": "9504f724-fed5-4b2c-a3d1-0266b5e878bc",
+						"content": "contrôler les autres",
+						"correct": false
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Pas tout à fait...",
+					"correct": "C’est correct !",
+					"text": "Le leadership féministe se concentre sur **l’établissement de relations et la création d’un vaste réseau de soutien.**\n<br/><br/>\nLe leadership féministe n’est pas une question d’autorité et de contrôle, mais plutôt une question d’autonomisation et d’inclusion.",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Sélectionnez la bonne réponse",
+				"title": "Le leadership féministe se concentre sur lequel des éléments suivants ?",
+				"titleType": "text",
+				"subtitle": "<br/>Choisissez tout ce qui correspond.",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "7d062a5a-7280-472d-87aa-d74bc5a712b2",
+			"type": "exit",
+			"subtype": "default",
+			"name": 11,
+			"displayIndex": 12,
+			"templateName": "Exit Lesson",
+			"templateDescription": "",
+			"permanent": true,
+			"metadata": {
+				"questions": [],
+				"slideId": "7d062a5a-7280-472d-87aa-d74bc5a712b2"
+			},
+			"data": {
+				"content": "<h2>Dans la leçon suivante, rencontrez Ana Rosa, une dirigeante féministe déplacée à l'intérieur du pays en Colombie.</h2>",
+				"buttonText": "Quitter la leçon",
+				"title": "Excellent travail !",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": null
+			}
+		}
+	],
+	"title": "Leadership féministe",
+	"index": 0,
+	"scorm": true,
+	"id": "66d61184905a65ae83140d2c"
+}

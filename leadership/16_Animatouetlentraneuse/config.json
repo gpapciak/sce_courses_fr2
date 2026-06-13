@@ -1,0 +1,651 @@
+{
+	"config": {
+		"background": "fit_content_assets/UN_Woman_Background_wvnnci.jpg",
+		"colors": {
+			"background": "#FFFFFF",
+			"experimental": false,
+			"text": "#19486A"
+		},
+		"enableCustomCSS": true,
+		"customCSS": "@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\n/* EDIT THE “MAIN COLORS” BELOW TO APPLY YOUR ORGANISATION’S COLORS */\n/* Add your primary, secondary and tertiary colours by typing colour names such as \"white\" etc. or by replacing the hex color codes below. */\n:root {\n  --primary-palette-colour: #FFFFFF;\n  --secondary-palette-colour: #FFFFFF;\n  --primary-font-colour: #19486A;\n  --secondary-font-colour: #19486A;\n}\n\n/* No need to touch the code below*/\n#slides-view, #slides-view-inner, #lesson-menu {\n  color: var(--secondary-font-colour) !important;\n  background-color: var(--secondary-palette-colour) !important;\n}\n/*/ Buttons /*/\n.btn.btn-muted,\n.btn.btn-solid,\n.btn.btn-primary {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n.btn.btn-muted.__active,\n.btn.btn-muted:hover,\n.btn.btn-solid.__active,\n.btn.btn-solid:hover,\n.btn.btn-primary__active,\n.btn.btn-primary:hover {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n  filter: brightness(90%);\n}\n/* exclude game memory */\n.slide-game-memory .game-tiles .btn.btn-solid {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/ Header & Slides /*/\n/*/ Corner Box /*/\n#lesson-header-nav {\n  background: #00000040;\n  color: #fff;\n}\n/*/ Menu Button /*/\n#lesson-header-nav-menu-btn {\n  border-left: 1px solid var(--secondary-palette-colour);\n}\n/*/ Line at the Top/*/\n#lesson-header-title-content {\n  border-bottom: 1px solid var(--secondary-font-colour);\n  color: var(--secondary-font-colour);\n}\n/*/ Progress Bar /*/\n#indicator {\n  background-color: #00000040;\n  color: var(--primary-palette-colour);\n}\n/*/ Line at the bottom/*/\n#slides {\n  border-bottom: 1px solid var(--secondary-font-colour);\n}\n/*/ Image Background Color When You Zoom in/*/\n.pswp__item {\n  background: var(--primary-palette-colour);\n}\n\n/*/----- Multiple Choice Slides ------/*/\n/*/Multiple Choice Slides Selected Button/*/\n.selectable.active .btn {\n  background-color: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Incorrect/*/\n.slide-multiple-choice-game.state-complete .selectable.incorrect .btn {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Correct/*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/-----------------------------------/*/\n\n/*/Chat Bubble on selected/*/\n.slide-chat.show-msg-true .message--answer.active {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/Chat Bubble, the Pointy Part/*/\n.slide-chat.show-msg-true .message--answer.active:after {\n  border-color: var(--primary-palette-colour) transparent transparent;\n}\n/*/Expandable List/*/\n.slide-expandable-list .item.active .item-button,\n.slide-expandable-list .item.active .item-button:after {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n\n@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\nh1 {\nfont-family: 'Mulish', sans-serif;\n}\n\n\n/*Line at top of the screen*/\n#lesson-header-title-content {\n  border-bottom: 3px solid  transparent;\n  color: #fff;\n}\n\n#lesson-header-nav-menu-btn {\nborder-left: 1px solid #C5192D;\n}\n\n/*Header block colour*/\n#lesson-header  {\n   background: #C5192D;\n   box-shadow: 0px 12px 10px -10px rgba(0,0,0,0.4);\n}\n\n/*Progress Bar*/\n#indicator {\n  background: #19486A;\n  color: #DDA63A;\n}\n  \n/*Top right rectangle*/\n#lesson-header-nav {\n color: #C5192D; \nbackground: #fff;\n  -webkit-clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\n  clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\nfont-size: 85%;\n  height: 120%;\n  width: auto;\n  font-weight: bold;\n  margin-right: 10px;\n   padding: 10px;\n  padding-left: 0px;\n  margin-top: -5px;\n  margin-left: 10px;\nmargin-bottom: -5px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted {\n color: #fff; \n background: #C5192D;\n border-radius: 0px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted:hover {\n color: #19486A; \n background: #DDA63A;\n border-radius: 0px;\n  opacity: 1;\n}\n\n/*Multiple Choice Front Block*/\n/*Also Controls Exit Lesson Button*/\n/*Also Controls Title Slide Button*/\n.btn.btn-solid {\n  background: #0A97D9;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n.btn.btn-solid:hover {\n  background: #19486A;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n/*Multiple Choice Selected Answer*/\n.selectable.active .btn {\n  background: #628086; \n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Multiple Choice Reveal Correct Answer*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background-color: #0A97D9;\n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Image Slider*/\n.slide-image-slider .style-default .caption-content {\n  background: #C5192D;\n\n  color: #fff;\n\n}\n\n.slide-image-slider .style-dark .caption-content {\n  background-color: #19486A; \n  color: #fff;\n  border-radius: 0px;\n \n}\n\n.slide-image-slider .style-light .caption-content {\n  background-color: #DDA63A; \n  color: #fff;\n  border-radius: 0px;\n  \n}\n\n.slide-scratch-to-reveal.state-touched .btn-replay {\n    background: ;\n}\n\n.btn.btn-solid .btn-block {\n  color: #86BC25; \n  background: #ffffff00;\n  border: 5px solid #86BC25;\n  border-radius: 8px;\n}\n\n.slide-expandable-list .item-button:after {\ncolor: #fff;\n}\n\n.slide-expandable-list .item.active .item-button:after {\nbackground: none;\n  color: #fff;\n}\n\n/*Expandable List (Accordion)*/\n.slide-expandable-list .btn.btn-solid {\n   background-color: #DDA63A;\n  \n   color: #fff;\n   border-radius: 0px;\n  margin-bottom: 3px;\n}\n\n/*Expandable List (Accordion)*/\n .slide-expandable-list .item.active .item-button {\n   background: #C5192D;\n  \n   color: #fff;\n   border-radius: 0px;\n}\n\n/* Backside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title, .slide-reveal .btn-reveal-desc {\n  background:#003B5D;\n  \n  color: #fff;\n  border-radius: 0px;\n}\n\n/* Frontside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title {\n  background: #C5192D;\n  color: #fff;\n  border-radius: 0px;\n}\n\n/*Connect Template*/\n.slide-connect .connect-box {\n  font-weight: bold;\n  background:  #fff;\n  border: 3px solid #003B5D;\n  border-radius: 5px;\n  color: #003B5D;\n}\n\n.slide-connect .connect-box.complete {\n  background: #C5192D;\n  border: 3px solid #fff;\n  color: #fff;\n}\n  \n/*Image Gallery Dots (not visited)*/\n.slide-image-gallery .pagination .dot {\n background:#003B5D;\n  border-radius: 2px;\n  color:  #fff;\n}\n\n/*Image Gallery Dots (visited)*/\n.slide-image-gallery .pagination .dot.active {\n  background: #fff;\n  border-radius: 10px;\n  color:  #C5192D;\n    animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*(background is the fill in, color is the outline, opposite for non-active)*/ \n\n\n.slide-image-waypoints .next-wp {\n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n.slide-image-waypoints .prev-wp  { \n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n/*Chat Multiple Choice*/\n/*Left Screen*/\n.slide-chat .chat-msg.pull-left {\n  background:#003B5D;\n  color: #fff;\n}\n\n/*Right Screen*/\n.slide-chat .message--answer {\n  background: #C5192D;\n  color: #fff;\n  border: 2px solid #fff;\n}\n\n.slide-chat.show-msg-true .message--answer.active {\nbackground: #fff;\n  border: 2px solid #C5192D;\ncolor: #C5192D;\n}\n\n/*Incorrect Answer*/ \n.slide-chat.state-complete .chat-msg.incorrect {\n   background: #2b2b2b;\n  color: #fff;\n}\n\n/*Correct Answer*/ \n.slide-chat.state-complete .chat-msg.correct {\n  background: #C5192D;\n  color: #fff;\n  border: 3px solid #fff;\n}\n.slide-chat .message--question:after {\nborder-color: rgba(0, 59, 93,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat .message--answer:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n.slide-chat.state-complete .chat-msg.correct:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-game-true-or-false .game-statement {\n  \tbackground: #C5192D;\n  \n    border-radius: 0px;\n  \tcolor: #fff;\n}\n\n/*External URL*/\n.slide-url .exit-btn {\n  background: #433a6f;\n  color: #fff;\n}\n\n/*Comparison*/\n   /*Bar*/ .slider .slider-knob {\n     background: #C5192D;\n}\n\n/*Knob (top)*/ .slider .slider-knob::before {\n   Background: #fff;\n   Border: 1px solid #C5192D;\nanimation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*Knob (bottom)*/ .slider .slider-knob::after {\n   Background: #fff;\n   Border: 1px solid #C5192D;\n  animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n.quote.quote-dk .quote-bg {\nbackground: #003B5D;\n  opacity: 1;\n}\n\n\n.slide-ratio .ratio-bar-container {\nbackground: #C5192D;\n  color: #C5192D;\n}\n\n/*Memory Game*/\n.slide-game-memory .game-tiles .btn.btn-solid {\nbackground: #C5192D;\nborder: 2px solid #fff;\nborder-radius: 0px;\n  color: #fff;\n}\n\n.slide-game-memory .tile.active .tile-back {\nbackground: #fff;\nborder: 2px solid #C5192D;\nborder-radius: 0px;\ncolor: #003b5d;\n}\n/*LIKERT SURVEY TEMPLATE*/\n/*Numbers under bar*/\n.slide-slider-survey .slider-label {\ncolor: #00313c;\nfont-weight: bold;\n}\n\n.slide-slider-survey .slider-bar{\nbackground: #00313c;\n}\n\n/*Instruction over the bar*/\n.slider-knob-value.text-md.text-nowrap {\nbackground: #C5192D;\n  color: #fff;\nfont-size: 18px;\n}\n\n\n/*Circle*/\n.slide-slider-survey .slider-knob-input {\nbackground: #fff;\n  border: 2px solid #C5192D;\n}\n\n/*Left legend*/\n.slider-label-min.pull-left {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n/*Right legend*/\n.slider-label-max.pull-right {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n.slide-slider-survey .slider-notch::before {\nbackground: #00313c;\n}\n\n.slide-slider-survey .slider-notch::after {\nbackground: #00313c;\n}\n\n\n.slide-speech-bubble .quote.pull-left.quote-dk:after {\n    content: \"\";\n    position: absolute;\n    top: 100%;\n    border-style: solid;\n    border-color: rgba(25,72,106,1) transparent transparent;\n    right: auto;\n    left: 22%;\n    border-width: 20px 20px 20px 0;\n}\n\n@keyframes pulse {\n0% {\ntransform: scale(0.95);\n}\n\n90% {\ntransform: scale(1);\nbox-shadow: 0 0 0 4px #DDA63A;\n}\n\n100% {\ntransform: scale(0.95);\n}\n}\n  \n.slide-video .slide-footer .slide-footer-prompt-content {\ncolor: #fff;\n}",
+		"direction": "ltr",
+		"disableInteractionSummary": true,
+		"disableLessonScore": false,
+		"hasAnswerFeedback": true,
+		"hasScormExitButton": false,
+		"preventLogoutOnExit": false,
+		"indicator": true,
+		"logo": "fit_content_assets/SCE_logowhite_auvz0l.png",
+		"minimumScore": 0,
+		"pageNumbers": true,
+		"pagination": false,
+		"soundDisabled": false,
+		"language": "fr"
+	},
+	"slides": [
+		{
+			"id": "2e4c78a1-eea1-4a4a-bb17-196c42400cca",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 0,
+			"displayIndex": 1,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "2e4c78a1-eea1-4a4a-bb17-196c42400cca"
+			},
+			"data": {
+				"prompt": "Faites glisser votre doigt vers le haut pour voir plus",
+				"items": [
+					{
+						"content": "fit_content_assets/LE_Mod4_ART01_r8paxb.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "",
+						"caption": "<h1><strong>Animatou et l'entraîneuse</strong></h1>",
+						"imagePosition": "Cover",
+						"captionStyle": "Default"
+					}
+				],
+				"arrows": true,
+				"doneText": "Continuer",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "4cd1776b-fd5a-48e8-aa03-a4d684b3bb38",
+			"type": "image-gallery",
+			"subtype": "text-gallery",
+			"name": 1,
+			"displayIndex": 2,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "4cd1776b-fd5a-48e8-aa03-a4d684b3bb38"
+			},
+			"data": {
+				"prompt": "Faites glisser pour continuer",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": null,
+						"caption": "<h1>Récapitulons ce qui est arrivé à Animatou depuis le cours sur le genre.</h1>"
+					},
+					{
+						"image": "fit_content_assets/Leadership-LE_Mod4_Halima_-_harassment_ytxzwu.jpg",
+						"caption": "<h2>Animatou était sur le point de rencontrer les leadeurs de la communauté pour discuter du problème de harcèlement d'Halima et d'autres filles sur le chemin de l'école.</h2>"
+					},
+					{
+						"image": "fit_content_assets/Leadership-LE_Mod4_Asta-question_marks_facbmd.jpg",
+						"caption": "<h2>Animatou se sentait à la fois excitée et nerveuse. Elle savait qu'elle devait préparer quoi dire et comment le dire.</h2>"
+					}
+				],
+				"doneText": "Continuer",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "0abadd63-32a7-4111-b160-60f894f83004",
+			"type": "text-sequence",
+			"subtype": "text-sequence",
+			"name": 2,
+			"displayIndex": 3,
+			"templateName": "Sequence",
+			"templateDescription": "Display a sequence of text",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "0abadd63-32a7-4111-b160-60f894f83004"
+			},
+			"data": {
+				"prompt": "En savoir plus",
+				"label": "",
+				"canGoBack": true,
+				"doneText": "Continuer",
+				"content": [
+					"## Elle revient sur la réunion et sur toute la préparation qu’elle a effectuée.",
+					"<h2>Elle avait préparé et répéter un court discours.</h2>",
+					"## Elle a géré ses nerfs et son anxiété avec des exercices de respiration et en sachant exactement ce qu’elle allait dire.",
+					"## Elle avait des solutions pratiques à proposer car elle avait discuté avec d’autres femmes et apporté leurs meilleures idées.",
+					"## Elle se sentait profondément concernée par le problème et croyait en sa solution, ce qui lui a donné confiance en elle.",
+					"## Elle s’est assurée d’avoir le soutien de deux amies qui sont allées à la réunion avec elle.",
+					"## Elle a suggéré un rôle pour les hommes, ce à quoi ils ont répondu avec enthousiasme ; ils voulaient aussi faire quelque chose, et ne pas laisser tout le travail aux femmes.",
+					"## **Et, devinez quoi, les leaders ont approuvé son idée d’organiser des patrouilles pour accompagner les filles à l’école et les raccompagner à la maison.**"
+				],
+				"title": "Elle a maintenant eu le rendez-vous !",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "f94f1aaf-a0ff-463d-bdbe-ac68714a3352",
+			"type": "image-collection",
+			"subtype": "image-collection",
+			"name": 3,
+			"displayIndex": 4,
+			"templateName": "Image collection",
+			"templateDescription": "Select an image to see more detail",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "f94f1aaf-a0ff-463d-bdbe-ac68714a3352"
+			},
+			"data": {
+				"prompt": "Sélectionnez chaque image pour plus de détails",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"content": "<h2> Toute sa vie, elle a pensé que ses opinions n’avaient pas d’importance, que ce sont les autres qui ont les idées et font bouger les choses. <br/> <br/> Maintenant, les gens l'ont écoutée. Elle met quelque chose en marche et change les choses pour le mieux.",
+						"image": "fit_content_assets/Leadership-LE_Mod4_IMG05_usdga0.jpg",
+						"narration": null
+					},
+					{
+						"content": "",
+						"image": "",
+						"narration": null
+					}
+				],
+				"doneText": "Continuer",
+				"title": "<br/> Elle se sent bien !",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "4fd21c3b-8647-416a-8478-b2af73a9ab25",
+			"type": "image-collection",
+			"subtype": "image-collection",
+			"name": 4,
+			"displayIndex": 5,
+			"templateName": "Image collection",
+			"templateDescription": "Select an image to see more detail",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "4fd21c3b-8647-416a-8478-b2af73a9ab25"
+			},
+			"data": {
+				"prompt": "Sélectionnez chaque image pour plus de détails",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"content": "<h2> Elle se souvient qu’au début, certains hommes se demandaient pourquoi elle était là, alors qu’il n’y avait généralement que des hommes à la réunion. \n<br/><br/>**Eh bien, elle pense qu’ils ont maintenant leur réponse. **",
+						"image": "fit_content_assets/LE_Mod4_ART05_pr90m8.jpg",
+						"narration": null
+					},
+					{
+						"content": "\n",
+						"image": "",
+						"narration": null
+					}
+				],
+				"doneText": "Continuer",
+				"title": "<br/> Elle est vraiment fière de ce qu’elle a fait.",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "8aa4d817-b228-4834-8117-22ad6de24d18",
+			"type": "image-gallery",
+			"subtype": "image-gallery",
+			"name": 5,
+			"displayIndex": 6,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "8aa4d817-b228-4834-8117-22ad6de24d18"
+			},
+			"data": {
+				"prompt": "Faites glisser pour continuer",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": "fit_content_assets/LeadershipLE_Mod4_teenage-coach_upvq4v.jpg",
+						"caption": "<h2>Un jour, une adolescente apparaît chez Animatou.</h2><h2>Elle raconte à Animatou qu'elle a vu Fatima jouer au football avec les garçons et qu'elle souhaite la recruter dans son équipe, pour jouer dans un petit tournoi.</h2>"
+					},
+					{
+						"image": "fit_content_assets/Leadership-LE_Mod4_Asta-question_marks_facbmd.jpg",
+						"caption": "<h2>Animatou est un peu surprise et sceptique : cette adolescente peut-elle vraiment diriger une équipe ?</h2><h2>Elle est sûrement trop jeune ?</h2>"
+					},
+					{
+						"image": "fit_content_assets/leadership-LE_NEW_Mod4_AS2_w4lc74.jpg",
+						"caption": "## Mais Fatima rejoint l’équipe et adore ça. Elle adore la jeune entraîneuse."
+					}
+				],
+				"doneText": "Continuer",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "68d6e90b-481f-403b-b0d2-df3c0bbc5317",
+			"type": "comparison",
+			"subtype": "compare-two",
+			"name": 6,
+			"displayIndex": 7,
+			"templateName": "Comparison",
+			"templateDescription": "Juxtapose two items in a slider",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "68d6e90b-481f-403b-b0d2-df3c0bbc5317"
+			},
+			"data": {
+				"before": {
+					"contentType": "image",
+					"content": "fit_content_assets/LE_Mod4_ART09_wgeikb.jpg",
+					"label": "<h2> L’entraîneuse adolescente :\n* Encourage et soutient.\n* Les enfants adorent être près d’elle et l’écouter.\n* Communique calmement et écoute.\n* Inspire les enfants à jouer de leur mieux.\n* Un bon modèle."
+				},
+				"after": {
+					"contentType": "image",
+					"content": "fit_content_assets/LeadershipMean-coach-LE_Mod4_IMG06_rgbvhy.jpg",
+					"label": "<h2> L’entraîneuse qui crie :\n* Commande et domine.\n* Rend les enfants craintifs.\n* Elle a l’air et semble en colère.\n* Elle ne remarque pas son impact sur les autres ; peu d'empathie.\n* Les enfants veulent être le plus loin possible d’elle."
+				},
+				"startPosition": "Before - Start with the first section visible",
+				"prompt": "Faites glisser pour comparer le contenu",
+				"doneText": "Continuer",
+				"title": "<p><br>Animatou remarque les différences entre le jeune entraîneuse et l'entraîneuse d'une autre équipe.</p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "2142f71e-50d9-4a74-8b75-83c30ce6a658",
+			"type": "image-collection",
+			"subtype": "image-collection",
+			"name": 7,
+			"displayIndex": 8,
+			"templateName": "Image collection",
+			"templateDescription": "Select an image to see more detail",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "2142f71e-50d9-4a74-8b75-83c30ce6a658"
+			},
+			"data": {
+				"prompt": "Sélectionnez chaque image pour plus de détails",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"content": "<h2>L'entraîneuse adolescente encourage et soutient les filles, ce qui leur donnera envie de bien jouer. <br>Il est probable qu'elle soit la leadeuse la plus efficace si elle les amène à bien jouer en équipe et aide chacune  d'entre elles à s'épanouir en tant qu'individu. <br><br><strong>Un leadeuse transformatrice !</strong></h2>",
+						"image": "fit_content_assets/LeadershipLE_Mod4_teenage-coach_upvq4v.jpg",
+						"narration": null
+					},
+					{
+						"content": "<h3> L'entraîneuse criarde semble fonctionner en donnant des ordres et en criant après les filles. <br/><br/>Il semble peu probable qu’elles jouent bien alors qu’elles ont autant peur de leur entraîneuse. <br/><br/>On a l’impression qu’elle ne s’intéresse pas beaucoup aux joueuses individuelles, seulement à la victoire. Ce n’est pas un style de leadership efficace !",
+						"image": "fit_content_assets/Leadership-LE_Mod4_shouty_coach_bo47g5.jpg",
+						"narration": null
+					}
+				],
+				"doneText": "Continuer",
+				"title": "<br/> Selon vous, qui est la plus efficace en tant que leadeuse ?",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "d3b63465-5866-4e52-9038-1b83c0936a59",
+			"type": "image-gallery",
+			"subtype": "image-gallery",
+			"name": 8,
+			"displayIndex": 9,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "d3b63465-5866-4e52-9038-1b83c0936a59"
+			},
+			"data": {
+				"prompt": "Faites glisser pour continuer",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": "fit_content_assets/LE_Mod4_ART01_hocrfp.jpg",
+						"caption": "<h2>Animatou revient sur ses premières perceptions de l'entraîneuse adolescente.</h2>"
+					},
+					{
+						"image": "",
+						"caption": "<h2>Elle se rend compte qu'elle portait des jugements uniquement basés sur l'âge. <br><br>Elle se dit qu'à l'avenir elle jugera les leadeuses selon leur comportement et l'impact qu'elles ont sur les gens, et non selon leur âge ou leur position !</h2>"
+					},
+					{
+						"image": "fit_content_assets/PersGrowth-portrait-NEW_PG_Mod4_fatima_xdl35t.jpg",
+						"caption": "<h2> Elle est contente que Fatima fasse du football parce que cela lui donne beaucoup plus confiance en elle."
+					}
+				],
+				"doneText": "Continuer",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "f1f4de35-bc23-49a0-b282-9b0638d688ba",
+			"type": "drag-to-match",
+			"subtype": "classify-three",
+			"name": 9,
+			"displayIndex": 10,
+			"templateName": "Drag to match",
+			"templateDescription": "",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<br/>Parmi les propositions suivantes, lesquelles s’appliquent à quelle entraîneuse ?",
+							"content": "fit_content_assets/LeadershipMean-coach-LE_Mod4_IMG06_rgbvhy.jpg",
+							"questionId": "6d6a0b85-f129-454b-a8ec-6b8c994d878e",
+							"type": "image"
+						},
+						"answers": [
+							{
+								"content": "* Encourage et soutient\n* Communique calmement et écoute",
+								"correct": false,
+								"answerId": "3867d680-8425-42b3-bbba-671ccdae05ce",
+								"type": "text"
+							},
+							{
+								"content": "* Commande et domine\n* Rend les enfants craintifs",
+								"correct": true,
+								"answerId": "4b8dc88c-8878-4044-82ca-3dc6abb0e99e",
+								"type": "text"
+							}
+						]
+					},
+					{
+						"question": {
+							"category": "<br/>Parmi les propositions suivantes, lesquelles s’appliquent à quelle entraîneuse ?",
+							"content": "fit_content_assets/LE_Mod4_ART09_nri8ol.jpg",
+							"questionId": "b8236bc3-dc62-40d4-bf2f-b12c8730b0fa",
+							"type": "image"
+						},
+						"answers": [
+							{
+								"content": "* Commande et domine\n* Rend les enfants craintifs",
+								"correct": false,
+								"answerId": "5eb46cb5-3171-4b47-b8cc-f452a102e46e",
+								"type": "text"
+							},
+							{
+								"content": "* Encourage et soutient\n* Communique calmement et écoute",
+								"correct": true,
+								"answerId": "6213261b-2a0f-4f92-9c5f-43ecb6132b50",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "f1f4de35-bc23-49a0-b282-9b0638d688ba"
+			},
+			"data": {
+				"reject": false,
+				"list": [
+					{
+						"name": "* Commande et domine\n* Rend les enfants craintifs",
+						"nameType": "text",
+						"image": "fit_content_assets/LeadershipMean-coach-LE_Mod4_IMG06_rgbvhy.jpg",
+						"imageType": "text"
+					},
+					{
+						"name": "* Encourage et soutient\n* Communique calmement et écoute",
+						"nameType": "text",
+						"image": "fit_content_assets/LE_Mod4_ART09_nri8ol.jpg",
+						"imageType": "text"
+					}
+				],
+				"doneText": "Continuer",
+				"answer": {
+					"takeaway": "\n",
+					"incorrect": "Pas tout à fait...",
+					"correct": "C’est correct !",
+					"text": "L’entraîneuse qui crie :\n* Commande et domine\n* Rend les enfants craintifs\n\n\nL’entraîneuse adolescente :\n* Encourage et soutient\n* Communique calmement et écoute",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Faites glisser les images vers leurs descriptions",
+				"title": "<br/>Parmi les propositions suivantes, lesquelles s’appliquent à quelle entraîneuse ?",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "53b02dea-69bc-42f7-ae5e-e22c1b428e6d",
+			"type": "categorise",
+			"subtype": "true-or-false",
+			"name": 10,
+			"displayIndex": 11,
+			"templateName": "Categorize",
+			"templateDescription": "Drag to the correct category",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<p>Les jeunes ne sont jamais de bonnes leadeuses.</p>",
+							"content": "La déclaration suivante est-elle vraie ou fausse ?",
+							"questionId": "160ffebe-6d46-4aaf-98dd-2499b0908367",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "Vrai",
+								"correct": false,
+								"answerId": "b04181ef-3f04-43f4-9850-3cc4067e40bd",
+								"type": "text"
+							},
+							{
+								"content": "Faux",
+								"correct": true,
+								"answerId": "1b9c79e2-22d9-455e-8452-ac2abd6ad1eb",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "53b02dea-69bc-42f7-ae5e-e22c1b428e6d"
+			},
+			"data": {
+				"buttonText": "<p>Les jeunes ne sont jamais de bonnes leadeuses.</p>",
+				"categories": [
+					{
+						"text": "Vrai",
+						"correct": false
+					},
+					{
+						"text": "Faux",
+						"correct": true
+					}
+				],
+				"doneText": "Continuer",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Pas tout à fait...",
+					"correct": "C’est correct !",
+					"text": "C’est faux. Comme Asta l’a appris avec l’entraîneuse de Fatima, il s’agit du comportement des leaders et de l’influence qu'ils ont sur les gens, et non de leur âge ou de leur position !",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Faites glisser vers la bonne catégorie",
+				"title": "La déclaration suivante est-elle vraie ou fausse ?",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "cfebaef1-798d-423a-9123-43cc4c594d4a",
+			"type": "exit",
+			"subtype": "default",
+			"name": 11,
+			"displayIndex": 12,
+			"templateName": "Exit Lesson",
+			"templateDescription": "",
+			"permanent": true,
+			"metadata": {
+				"questions": [],
+				"slideId": "cfebaef1-798d-423a-9123-43cc4c594d4a"
+			},
+			"data": {
+				"content": "<h2>Nous entendrons ensuite une autre histoire d'Animatou.</h2>",
+				"buttonText": "Quitter la leçon",
+				"title": "Super travail !",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": null
+			}
+		}
+	],
+	"title": "Animatou et l’entraîneuse",
+	"index": 0,
+	"scorm": true,
+	"id": "66d61184905a65ae83140d35"
+}
